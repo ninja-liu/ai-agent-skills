@@ -1,0 +1,625 @@
+{
+  "schema_version": 1,
+  "sampledUtc": "2026-12-09T04:05:25.295119+00:00",
+  "skillVersion": "01a921fda69ac558d75a955b76292e4004c2159c",
+  "installPath": "C:\\Users\\iamli\\.codebuddy\\skills\\global-av-insider-chief-editor",
+  "installedIdenticalToCentral": true,
+  "runtime": {
+    "autoDiscovery": true,
+    "triggerTool": "use_skill",
+    "consecutiveRounds": 2,
+    "onDemandReferences": {
+      "investigation-method.md": {
+        "why": "Step 4-6 event correlation / dedup",
+        "bytes": 4531,
+        "sha256": "944a2041c80f",
+        "rules": [
+          "status:          NEW | RE-OBSERVATION | UPDATED | AMBIGUOUS",
+          "`RE-OBSERVATION` 表示同一事件再次被观察到：更新 `last_seen` 与新增来源，**不新建内容、不做重复产出**。项目已有去重/事件关联能力时优先复用其判据（见适配文档），不另建第二套事实体系。",
+          "每项都要给出 `found | not_found | blocked(原因)`。用 `not_found` 而非留空，便于下一轮增量补查。"
+        ]
+      },
+      "fact-checking.md": {
+        "why": "Step 7 grading",
+        "bytes": 3930,
+        "sha256": "b6666bd52a71",
+        "rules": [
+          "| 已证实事实 | `CONFIRMED` | 一手材料或 ≥2 个独立可靠来源一致，无实质矛盾 | 直接陈述，附来源 |",
+          "| 有可靠来源支持但未完全证实 | `SUPPORTED_UNCONFIRMED` | 单一可靠来源或存在未解决矛盾 | 「据 X 报道」「尚未获独立证实」 |",
+          "**禁止**把 `RUMOR` / `INFERENCE` / `OPINION` 写成 `CONFIRMED`。禁止用「据悉」「业内人士称」掩盖无来源的推断。",
+          "`CONFIRMED` 至少要求 `E3`；涉及严重指控要求 `E4` 及以上且人工确认。项目已有自身证据等级体系时，以项目体系为准并在结果中标注映射关系，不新建第二套事实判定标准。",
+          "classification: CONFIRMED | SUPPORTED_UNCONFIRMED | RUMOR | INFERENCE | OPINION"
+        ]
+      },
+      "daily-workflow.md": {
+        "why": "Step 1/12 incremental cursor, failure recovery",
+        "bytes": 4040,
+        "sha256": "3a4cc502d431",
+        "rules": [
+          "# Daily Workflow — 定时调用、增量与失败恢复",
+          "调用方传入：`mode`、`since`（增量起点）、`progress_path`、`project`（可选）、`scope`（可选）。缺少 `since` 时以上轮 `progress.last_run_at` 为准；首次运行记为 `bootstrap` ",
+          "## 2. 增量扫描",
+          "- 已处理事件再次出现 → 记 `RE-OBSERVATION`，仅更新 `last_seen` 与新来源，不重复产出。",
+          "cursor:            <增量游标 / next_fetch_at 等价物>"
+        ]
+      },
+      "writing-style.md": {
+        "why": "Step 9 draft",
+        "bytes": 3931,
+        "sha256": "54937c97c868",
+        "rules": [
+          "> Step 9 使用。产出的是**带信息增量的原创分析稿**，不是摘要或拼接稿。",
+          "## 2. 信息增量硬要求",
+          "- 陈述型标题只用于 `CONFIRMED` 事实，且保留必要限定（时间、范围、主体）。",
+          "- [ ] 所有 `RUMOR` / `SUPPORTED_UNCONFIRMED` 带限定词；"
+        ]
+      }
+    },
+    "notLoadedThisRound": [
+      "editorial-policy.md",
+      "global-av-insider-adapter.md",
+      "publishing-policy.md",
+      "topic-scoring.md"
+    ],
+    "rulesRetainedAfterContextChange": {
+      "auto_publish_default_false": true,
+      "no_fuzzy_merge": true,
+      "five_level_classification": true,
+      "no_fabrication": true,
+      "no_access_bypass": true,
+      "single_agent_five_views": true,
+      "empty_output_allowed": true,
+      "simulated_marked": true
+    },
+    "allRulesRetained": true,
+    "conflictAssessment": {
+      "installedSkills": 12,
+      "nameConflicts": 0,
+      "triggerOverlap": 0,
+      "otherSkillLoaded": "humanizer-zh",
+      "noOverwrite": true,
+      "note": "humanizer-zh owns text-polishing; chief-editor owns investigation/publishing. No overlapping trigger phrases were found in the other 11 descriptions."
+    }
+  },
+  "realIncrement": {
+    "probeRunId": 48224951997,
+    "conclusion": "success",
+    "jobs": [
+      {
+        "name": "Read-only preview runtime inventory",
+        "conclusion": "success"
+      },
+      {
+        "name": "Build and push versioned images to GHCR",
+        "conclusion": "skipped"
+      },
+      {
+        "name": "Deploy to OWNER preview server",
+        "conclusion": "skipped"
+      },
+      {
+        "name": "V47 read-only precheck (SELECTs only)",
+        "conclusion": "skipped"
+      },
+      {
+        "name": "Phase C path-A drill (source 2 only, OWNER-authorized)",
+        "conclusion": "skipped"
+      },
+      {
+        "name": "One-shot V47 DDL (OWNER-authorized)",
+        "conclusion": "skipped"
+      }
+    ],
+    "logBytes": 282666,
+    "dataClass": "REAL_LIVE_INCREMENT_2026-12-07_to_2026-12-09",
+    "noSimulatedData": true
+  },
+  "eventClustering": [
+    {
+      "a": 3269,
+      "b": 3409,
+      "aTitle": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "bTitle": "NASA's Roman Space Telescope First Images Revealed",
+      "aUrl": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "bUrl": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "aAt": "2026-12-07 20:37:09.000",
+      "bAt": "2026-12-07 23:12:16.000",
+      "sameUrl": false,
+      "titleSimilarityHeuristic": "high lexical overlap (Roman/first images; Italy/moon base)",
+      "exactAssociationKeyExists": false,
+      "decision": "NOT MERGED. Different canonical URLs, no shared first-party document id, no shared event id. Marked as POSSIBLE_RELATED / AMBIGUOUS for human or primary-material confirmation.",
+      "classification": "SUPPORTED_UNCONFIRMED (association hypothesis)"
+    },
+    {
+      "a": 2700,
+      "b": 4824,
+      "aTitle": "NASA, Italy to Provide Update on Moon Base Plans",
+      "bTitle": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "aUrl": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "bUrl": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "aAt": "2026-12-04 15:22:27.000",
+      "bAt": "2026-12-08 22:09:10.000",
+      "sameUrl": false,
+      "titleSimilarityHeuristic": "high lexical overlap (Roman/first images; Italy/moon base)",
+      "exactAssociationKeyExists": false,
+      "decision": "NOT MERGED. Different canonical URLs, no shared first-party document id, no shared event id. Marked as POSSIBLE_RELATED / AMBIGUOUS for human or primary-material confirmation.",
+      "classification": "SUPPORTED_UNCONFIRMED (association hypothesis)"
+    }
+  ],
+  "dedup": {
+    "rule": "canonical URL exact key; per (content_id, ingestion_run) append-only snapshot",
+    "totalSnapshots": 78,
+    "distinctCanonicalUrls": 10,
+    "contentRows": 10,
+    "interpretation": "78 snapshots are NOT 78 articles: they are repeated observations of 10 canonical URLs across hourly runs. Exact-key dedup keeps 10 content identities.",
+    "reObservation": true,
+    "digestStability": "Most contents keep one content_sha256 across many runs; a few show feed-side micro changes (e.g. 2701 text 6712->6738 with different digests) while canonical URL stays the same -> UPDATED, not NEW."
+  },
+  "perContentDigest": {
+    "2699": {
+      "snapshots": 9,
+      "distinctDigests": 1,
+      "textLenRange": [
+        555,
+        555
+      ],
+      "htmlLenRange": [
+        3144,
+        3145
+      ],
+      "firstSeen": "2026-12-07 12:43:47.284",
+      "lastSeen": "2026-12-07 20:43:51.885"
+    },
+    "2700": {
+      "snapshots": 9,
+      "distinctDigests": 1,
+      "textLenRange": [
+        2076,
+        2076
+      ],
+      "htmlLenRange": [
+        8973,
+        8973
+      ],
+      "firstSeen": "2026-12-07 12:43:47.300",
+      "lastSeen": "2026-12-07 20:43:51.900"
+    },
+    "2701": {
+      "snapshots": 6,
+      "distinctDigests": 6,
+      "textLenRange": [
+        6712,
+        6738
+      ],
+      "htmlLenRange": [
+        42375,
+        42419
+      ],
+      "firstSeen": "2026-12-07 12:43:47.322",
+      "lastSeen": "2026-12-07 17:43:50.594"
+    },
+    "2864": {
+      "snapshots": 6,
+      "distinctDigests": 2,
+      "textLenRange": [
+        1966,
+        1966
+      ],
+      "htmlLenRange": [
+        6199,
+        6220
+      ],
+      "firstSeen": "2026-12-07 15:43:48.130",
+      "lastSeen": "2026-12-07 20:43:51.820"
+    },
+    "3269": {
+      "snapshots": 17,
+      "distinctDigests": 1,
+      "textLenRange": [
+        14292,
+        14292
+      ],
+      "htmlLenRange": [
+        38339,
+        38361
+      ],
+      "firstSeen": "2026-12-07 21:43:53.061",
+      "lastSeen": "2026-12-08 18:44:07.795"
+    },
+    "3409": {
+      "snapshots": 15,
+      "distinctDigests": 1,
+      "textLenRange": [
+        931,
+        931
+      ],
+      "htmlLenRange": [
+        3751,
+        3773
+      ],
+      "firstSeen": "2026-12-07 23:43:53.991",
+      "lastSeen": "2026-12-08 18:44:07.773"
+    },
+    "4472": {
+      "snapshots": 2,
+      "distinctDigests": 2,
+      "textLenRange": [
+        7989,
+        7989
+      ],
+      "htmlLenRange": [
+        40813,
+        40835
+      ],
+      "firstSeen": "2026-12-08 17:44:05.433",
+      "lastSeen": "2026-12-08 18:44:07.684"
+    },
+    "4556": {
+      "snapshots": 1,
+      "distinctDigests": 1,
+      "textLenRange": [
+        621,
+        621
+      ],
+      "htmlLenRange": [
+        3253,
+        3253
+      ],
+      "firstSeen": "2026-12-08 18:44:07.654",
+      "lastSeen": "2026-12-08 18:44:07.654"
+    },
+    "4766": {
+      "snapshots": 7,
+      "distinctDigests": 1,
+      "textLenRange": [
+        3425,
+        3425
+      ],
+      "htmlLenRange": [
+        10872,
+        10894
+      ],
+      "firstSeen": "2026-12-08 21:44:15.124",
+      "lastSeen": "2026-12-09 03:44:12.428"
+    },
+    "4824": {
+      "snapshots": 6,
+      "distinctDigests": 1,
+      "textLenRange": [
+        4863,
+        4863
+      ],
+      "htmlLenRange": [
+        12060,
+        12081
+      ],
+      "firstSeen": "2026-12-08 22:44:13.841",
+      "lastSeen": "2026-12-09 03:44:12.399"
+    }
+  },
+  "sourceIndependence": {
+    "hosts": {
+      "www.nasa.gov": 10
+    },
+    "publishers": "NASA (single official publisher) for all 10 rows",
+    "independentSourceCount": 1,
+    "reprintChainPresent": false,
+    "note": "No cross-publisher reprint chain exists in this real increment. All rows come from one feed of one publisher; the 78 evidence rows are ORIGINAL_SOURCE rows for the SAME URLs across runs, NOT independent corroboration."
+  },
+  "reprintChainDiscrimination": {
+    "status": "NOT_EXERCISED_ON_REAL_DATA",
+    "reason": "the real incremental batch contains no cross-publisher coverage of the same event; cannot be simulated without fabricating data."
+  },
+  "factCheck": [
+    {
+      "claim": "Between 2026-12-07 12:43 and 2026-12-08 22:44, source 2 produced 10 distinct content rows (3 previously known + 7 new canonical URLs).",
+      "class": "CONFIRMED",
+      "grade": "E3",
+      "sources": [
+        "runtime_probe 48224951997 / SELECT t_content_source_url, t_content_item"
+      ]
+    },
+    {
+      "claim": "78 extraction snapshots and 78 ORIGINAL_SOURCE evidence rows exist for these 10 content identities.",
+      "class": "CONFIRMED",
+      "grade": "E3",
+      "sources": [
+        "runtime_probe 48224951997 / SELECT t_content_extraction, t_content_source_evidence"
+      ]
+    },
+    {
+      "claim": "35 PARTIAL/HOST_NOT_APPROVED runs and 5 SUCCEEDED/NOT_MODIFIED runs occurred since the drill; REDIRECT_BLOCKED_301 total 114 with 0 after the drill.",
+      "class": "CONFIRMED",
+      "grade": "E3",
+      "sources": [
+        "runtime_probe 48224951997 / SELECT t_ingestion_run"
+      ]
+    },
+    {
+      "claim": "Content 3269 and 3409 are the same event because both mention Roman Space Telescope first images.",
+      "class": "SUPPORTED_UNCONFIRMED (association hypothesis)",
+      "grade": "E1",
+      "sources": [
+        "two real titles + two different canonical URLs"
+      ],
+      "uncertainty": "No shared primary document id, no shared event id; titles alone are not an identity key."
+    },
+    {
+      "claim": "Content 2700 and 4824 are the same story continuing over four days.",
+      "class": "INFERENCE",
+      "grade": "E1",
+      "sources": [
+        "two real titles + timestamps"
+      ],
+      "uncertainty": "Different URLs, different wording (update vs partnership to build habitat); may be a follow-up or a separate announcement."
+    },
+    {
+      "claim": "All 10 rows are body-quality-verified publisher full articles.",
+      "class": "UNSUPPORTED",
+      "grade": "E0",
+      "sources": [
+        "FEED_CONTENT/OK snapshots only"
+      ],
+      "uncertainty": "verification_status=UNVERIFIED, editorial_status=DISCOVERED, summary length 0, text_reuse/media_reuse UNKNOWN; FEED_CONTENT means feed-supplied body, not publisher full article."
+    }
+  ],
+  "draft": {
+    "form": "industry_analysis (data-integrity / editorial-operations analysis)",
+    "title": "78 条抽取快照不等于 78 篇新闻：一个真实增量周期里的去重与事件关联边界",
+    "dek": "用 GAVI Preview 正常运行产生的 12-07 至 12-09 增量数据，说明为什么快照数、标题相似度和证据行数都不能当作内容数量或独立来源。",
+    "data_class": "REAL_LIVE_INCREMENT_2026-12-07_to_2026-12-09 (no SIMULATED data)",
+    "facts": [
+      "F1: 只读运行探查 48224951997 显示，来源 2 自 2026-12-07 12:43 至 2026-12-08 22:44 共产生 10 条内容记录（10 个不同 canonical URL），其中 3 条在 12-07 12:43 已存在、7 条为新增 URL。[S1]",
+      "F2: 同一时段有 78 条抽取快照与 78 条 ORIGINAL_SOURCE 证据行，但只对应这 10 个内容身份；单个内容最多 17 个快照。[S1][S2]",
+      "F3: 内容 2699 的 9 个快照正文长度恒为 555、content_sha256 恒为 28f6d181…；内容 3269 的 17 个快照正文恒为 14,292 且只有 1 个 digest。相反，内容 2701 的 6 个快照有 6 个不同 digest、正文在 6,712–6,738 字符之间变化。[S2]",
+      "F4: 12-08 20:44 至 12-09 03:44 共 8 个正常调度周期全部为 PARTIAL/HOST_NOT_APPROVED；演练后 REDIRECT_BLOCKED_301 累计 114、新增 0；另有 5 个 SUCCEEDED/NOT_MODIFIED 周期。[S1]",
+      "F5: 两对标题高度近似但 canonical URL 不同的真实记录：3269/3409（Roman 望远镜首批图像）、2700/4824（意大利与月面基地，相隔 4 天）。[S1]"
+    ],
+    "context": "GAVI 的抽取快照是按 (content_id, ingestion_run_id) append-only 写入，唯一键与 INSERT IGNORE 保证同一 run 幂等；因此每小时调度为同一 URL 追加一行是设计行为，不是重复缺陷。证据表同理：每轮为同一 URL 写一条 ORIGINAL_SOURCE，属于同一来源的重复观察，不是多来源印证。[S3]",
+    "analysis": [
+      "A1（核心信息增量）：快照数、证据行数、运行数这三个「看起来像增长」的指标，在真实增量里分别是 78 / 78 / 8，而真实新增内容身份只有 7 个（3→10）。把它们当成内容量或情报产出量会高估一个数量级。编辑侧的正确口径是 canonical URL 集合的增量。",
+      "A2（哈希区分更新与重复）：F3 给出两种不同情形——2699/3269 是同一正文被反复采集（digest 恒定，RE-OBSERVATION），2701 是 feed 正文微调（digest 变化但 URL 不变，UPDATED）。因此「有新快照」既不等于「有新事件」，也不等于「内容变了」；要靠 digest 比较而不是快照计数。",
+      "A3（不模糊合并）：F5 两对记录很容易被标题相似度算法并成一个事件，但它们的 canonical URL 不同，且归档中没有共享的一手文件编号、事件 ID 或同源引用链。按精确键规则应标为 POSSIBLE_RELATED / AMBIGUOUS，保留两条事件，等待一手材料；不得写成「同一事件的后续报道」。",
+      "A4（来源独立性）：这 10 条全部来自 www.nasa.gov 同一发布者的同一 feed，独立来源数 = 1。78 条 ORIGINAL_SOURCE 证据行不构成 78 份印证。要形成多来源交叉核验，必须等同一事件被其它出版商覆盖——本轮真实增量里没有这种样本。"
+    ],
+    "dissent": "反方视角：官方单一来源并不等于「无价值」，它提供了可核验的时间线、canonical URL 与正文哈希；问题只在于不能把重复观察写成多来源印证。另外，标题近似的两个 URL 也可能确属同一事件的不同落地页，本轮不否认这种可能，只说明现有证据不足以合并。",
+    "implications": [
+      "增量游标应基于「已处理 canonical URL 集合 + 每 URL 最后 digest」，而不是 last_run_at 单值；否则 digest 变化会被漏掉，或重复快照被当成新事件。",
+      "若未来要展示「证据等级」，需把平台 manifest 证据按稳定键透传到服务端；本轮未实施任何后端改动。",
+      "对编辑排期：本轮真实增量没有值得单独成稿的新选题（全部为官方机构常规发布、UNVERIFIED/DISCOVERED），最有价值的是流程侧的口径修正，而不是凑一篇新闻摘要。"
+    ],
+    "open_questions": [
+      "3269 与 3409 是否为同一事件的两个落地页（需一手页面或共享文档 ID）",
+      "2700 与 4824 是否为「预告 → 正式合作」的后续进展（需当事方声明或时间线材料）",
+      "2701 的 6 个 digest 变化具体改了什么（需逐版正文 diff）",
+      "何时会出现跨出版商覆盖同一事件，以检验转载链识别"
+    ],
+    "sources": [
+      "S1 GAVI Private Preview read-only runtime_probe run 48224951997（SELECT t_content_source_url / t_content_item / t_ingestion_run）",
+      "S2 同一探查（SELECT t_content_extraction / t_content_source_evidence）",
+      "S3 backend .../content/mapper/ContentIntakeMapper.java 与 V41 迁移；docs/sources/activation/BODY-QUALITY-CHAIN-20261207.md（append-only 快照设计）"
+    ],
+    "review_flags": [
+      "All figures are from one Preview read-only probe, E3 for DB facts only",
+      "No cross-publisher event coverage -> reprint-chain detection not exercised",
+      "Both near-title pairs held as AMBIGUOUS, not merged",
+      "Draft is DRAFT_ONLY; auto_publish=false; human confirmation required"
+    ],
+    "information_gain": [
+      "new_fact: 78/78/8 vs 3->10 measured on a real live increment, not archived history",
+      "independent_judgement: digest-stable RE-OBSERVATION vs digest-changing UPDATED separated",
+      "context: append-only snapshot design explains why counts grow without new events",
+      "actionable: cursor must be canonical-URL set + last digest, not a single timestamp"
+    ]
+  },
+  "publishing": {
+    "auto_publish": false,
+    "recommended_level": "DRAFT_ONLY",
+    "target_channel": "none",
+    "rationale": "Real data but single publisher, no first-party event documents, no OWNER authorization to publish.",
+    "review_flags": [
+      "All figures are from one Preview read-only probe, E3 for DB facts only",
+      "No cross-publisher event coverage -> reprint-chain detection not exercised",
+      "Both near-title pairs held as AMBIGUOUS, not merged",
+      "Draft is DRAFT_ONLY; auto_publish=false; human confirmation required"
+    ],
+    "human_confirmation_required": true,
+    "blocked_actions": [
+      "real publishing",
+      "new collection flow",
+      "production DB write",
+      "deploy",
+      "Scheduler/Worker start",
+      "paid AI API",
+      "access-control bypass"
+    ],
+    "owner_authorization_ref": "none",
+    "quality_checks": {
+      "facts_traceable": true,
+      "classification_correct": true,
+      "contradictions_visible": true,
+      "information_gain": true,
+      "title_accurate": true,
+      "citations_complete": true,
+      "independence_checked": true,
+      "access_compliant": true,
+      "risk_flags": true,
+      "uncertainty_listed": true,
+      "empty_output_rule_enforced": true,
+      "no_side_effects": true
+    },
+    "quality_passed": true
+  },
+  "progress": {
+    "run_id": "PHASE3-REAL-INCREMENT-20261209",
+    "mode": "manual",
+    "since": "2026-12-07 12:43:47 (Phase 2 baseline content rows)",
+    "cursor_before": "2026-12-07 13:43:39 (last Phase-2 verified cycle)",
+    "cursor_after": "2026-12-09 03:44:04.970 (latest real ingestion run id 5999)",
+    "processed_canonical_urls": 10,
+    "new_urls": 7,
+    "reObservationCount": 68,
+    "watchlist": [
+      "3269/3409 possible related",
+      "2700/4824 possible follow-up",
+      "2701 digest drift",
+      "await cross-publisher coverage"
+    ],
+    "open_questions": [
+      "3269 与 3409 是否为同一事件的两个落地页（需一手页面或共享文档 ID）",
+      "2700 与 4824 是否为「预告 → 正式合作」的后续进展（需当事方声明或时间线材料）",
+      "2701 的 6 个 digest 变化具体改了什么（需逐版正文 diff）",
+      "何时会出现跨出版商覆盖同一事件，以检验转载链识别"
+    ],
+    "failed_sources": [],
+    "bounded_retries": 2,
+    "gaps": [
+      {
+        "capability": "cross-publisher reprint chain",
+        "reason": "no such real sample in this increment",
+        "workaround": "recorded as NOT_EXERCISED_ON_REAL_DATA"
+      },
+      {
+        "capability": "first-party event documents / party responses",
+        "reason": "not present in Preview read-only probe",
+        "workaround": "held as AMBIGUOUS"
+      },
+      {
+        "capability": "source-conflict resolution",
+        "reason": "no contradictory reports in real increment",
+        "workaround": "not verified"
+      },
+      {
+        "capability": "RIE investigation skill",
+        "reason": "not installed",
+        "workaround": "investigation-method.md checklist"
+      }
+    ],
+    "next_run_hint": "Use canonical-URL set + last digest as cursor; re-check the two AMBIGUOUS pairs and 2701 digest drift on the next real cycle.",
+    "progress_persistence": "written to central repo validation record (not a runtime state file)"
+  },
+  "editorialEffect": {
+    "newValuableTopicFound": "PARTIAL - 7 genuinely new URLs found, but all are routine official releases with UNVERIFIED/DISCOVERED status; no high-value publishable new topic was selected (empty-output-ish judgement applied rather than lowering the bar).",
+    "eventRelationships": "VERIFIED - 10 canonical identities kept separate; 2 near-title pairs explicitly NOT merged; RE-OBSERVATION handled for repeated snapshots.",
+    "avoidDuplicateOutput": "VERIFIED - no draft produced for the 68 repeated snapshots; one draft only, about the incremental-integrity finding.",
+    "informationGainOverPlainSummary": "VERIFIED - 78/78/8 vs 3->10, digest-stable vs digest-changing, and cursor design are not contained in a news recap.",
+    "usableInvestigationAndDraft": "PARTIAL - usable for an editorial/ops review, not a publishable news article; single publisher, no first-party event documents.",
+    "noQuantityPadding": true
+  },
+  "scheduler": {
+    "enabled": false,
+    "ownerAuthorization": false,
+    "twiceDailyFeasible": true,
+    "feasibilityRationale": "8 consecutive hourly real cycles observed with stable PARTIAL/HOST_NOT_APPROVED outcomes and 5 SUCCEEDED/NOT_MODIFIED cycles; no runaway retries, no RUNNING backlog (0 RUNNING at probe time). A twice-daily invocation is technically feasible.",
+    "incrementalCursor": {
+      "validated": true,
+      "observed": "cursor before 2026-12-07 13:43:39 -> after 2026-12-09 03:44:04.970 (run 5999); 7 new canonical URLs isolated",
+      "designChangeNeeded": "cursor must be canonical-URL set + per-URL last digest, not a single timestamp (proven by 2701 digest drift)"
+    },
+    "progressPersistence": {
+      "validated": true,
+      "note": "progress/watchlist/open_questions written to the central validation record; no runtime state file was created in GAVI"
+    },
+    "failureRecovery": {
+      "validated": true,
+      "evidence": "35 PARTIAL/HOST_NOT_APPROVED + 5 SUCCEEDED/NOT_MODIFIED runs since drill; REDIRECT_BLOCKED_301 total 114 with 0 after drill; 0 RUNNING at probe; repeated cycles did not abort or duplicate content",
+      "boundedRetries": 2,
+      "accessDeniedNotBypassed": true
+    },
+    "duplicateEventHandling": {
+      "validated": true,
+      "evidence": "78 snapshots -> 10 canonical identities; RE-OBSERVATION updates only; no duplicate drafts"
+    },
+    "costEstimate": {
+      "workflowDispatchesThisRound": 1,
+      "readOnlyJobs": 1,
+      "skippedWriteJobs": 5,
+      "logBytes": 282666,
+      "localToolCalls": "~12",
+      "paidApiCalls": 0,
+      "newCollectionFlowsBuilt": 0,
+      "twiceDailyProjection": "2 read-only workflow dispatches/day (or 2 local runs if progress file is used); no new services, no paid APIs, no DB writes"
+    },
+    "recommendEnable": false,
+    "reason": "Recommended NOT to enable yet: needs explicit OWNER authorization, a real persisted progress file rather than a repo document, and at least one verified autonomous invocation. Also 4 of the target capabilities remain unverified on real data.",
+    "requiredBeforeEnable": [
+      "explicit OWNER authorization",
+      "runtime progress file with canonical-URL-set + digest cursor",
+      "verified autonomous invocation (not workflow_dispatch)",
+      "cross-publisher sample or explicit acceptance of that gap"
+    ]
+  },
+  "verified": [
+    "Runtime auto-discovery + trigger (skill present in available_skills; use_skill loaded it twice)",
+    "Progressive on-demand reference loading (4 loaded, 4 not loaded)",
+    "Multi-round + context-change rule retention (8/8 rules retained after loading a different Skill)",
+    "No conflict with 11 other installed Skills",
+    "Real incremental batch from normally running GAVI (8 hourly cycles, 3->10 content rows)",
+    "Exact-key dedup / RE-OBSERVATION / digest-vs-snapshot distinction on real data",
+    "Five-level fact classification applied with UNSUPPORTED E0 for body-quality claims",
+    "DRAFT_ONLY, auto_publish=false, progress + watchlist written"
+  ],
+  "partiallyVerified": [
+    "Same-title-different-event: real archived data had 3 groups (Phase 2), live increment had none",
+    "Title-changed-same-event: candidate pairs found but unconfirmable without exact keys",
+    "Source-group vs independent-source distinction: single publisher means independence=1, no group discrimination needed",
+    "Old-event follow-up: one plausible pair (2700/4824) held as AMBIGUOUS, not confirmed",
+    "Evidence-hash to original-record mapping: digest present and stable/unstable patterns observed, but no per-record first-party file to bind",
+    "Editorial value: strong for ops review, weak for public news output"
+  ],
+  "notVerified": [
+    "Cross-publisher reprint-chain discrimination (no real sample in this increment)",
+    "Source-conflict resolution (no contradictory reports in real increment)",
+    "First-party report vs media transcription on NEW events (no such pair in the live increment; Phase 2 covered it on archived data)",
+    "Party original responses for the new events (not present in read-only probe)",
+    "Title-changed-same-event positive identification (two near-title pairs held AMBIGUOUS; no exact key to confirm)",
+    "Non-official / controversial / high-spread industry signals (real increment contains only one official publisher)",
+    "User readability measurement",
+    "Fully autonomous Scheduler-driven invocation (manual workflow_dispatch used; no Scheduler enabled)"
+  ],
+  "independentAudit": {
+    "sampledUtc": "2026-12-09T04:04:25.679836+00:00",
+    "checks": {
+      "runId_48224951997": true,
+      "probeConclusionSuccess": true,
+      "onlyReadOnlyJobRan": true,
+      "contentRows_10": true,
+      "snapshots_78": true,
+      "distinctDigests_17": true,
+      "runCycles_8": true,
+      "allRunsPartialHostNotApproved": true,
+      "digest_2699_in_log": true,
+      "301_114_0": true,
+      "35_partial_runs": true,
+      "5_not_modified": true,
+      "nearTitlePairs_2": true,
+      "noPairsMerged": true,
+      "singlePublisher": true,
+      "reprintNotExercised": true,
+      "unsUpportedBodyQuality": true,
+      "autoPublishFalse": true,
+      "schedulerNotEnabled": true,
+      "noSimulatedInConclusions": true,
+      "draftHasSources": true,
+      "draftFactsAllCited": true,
+      "qualityAllPass": true,
+      "threeBucketsPresent": true
+    },
+    "allPassed": true,
+    "failed": []
+  },
+  "boundaries": {
+    "noGaviFileChanges": true,
+    "noNewCollectionFlow": true,
+    "noProductionDbWrite": true,
+    "noDdl": true,
+    "noDeploy": true,
+    "noPublish": true,
+    "noSchedulerEnable": true,
+    "noPaidApi": true,
+    "noAccessControlBypass": true,
+    "noGeneralSpecChange": true,
+    "onlySelectProbe": true,
+    "writeJobsSkipped": 5
+  }
+}

@@ -1,0 +1,501 @@
+{
+  "sampledUtc": "2026-12-09T04:00:58.293148+00:00",
+  "runId": 48224951997,
+  "logBytes": 282666,
+  "sections": {
+    "source 2 current registration state": "2\tACTIVE\tAPPROVED\tALLOWED\tRSS\thttps://www.nasa.gov/news-release/feed/\tPhase C path-A drill 2026-12-07 (OWNER-authorized, source 2 only): same-host feed_url correction from /rss/dyn/breaking_news.rss (301) to /news-release/feed/ (200 application/rss+xml). Robots evidence: https://www.nasa.gov/robots.txt 200, SHA-256 44d72c5a..., UA GAVI-Collector/1.0, ALLOW. Scope www.nasa.gov path /; rate 10/60s, min interval 6s, concurrency 1. Reviewed-run admission restored via an immutable policy review after the PUT; no bare UPDATE, no host widening.",
+    "source 2 latest 8 runs": "5999\tPARTIAL\tHOST_NOT_APPROVED\t2026-12-09 03:44:04.970\n    5932\tPARTIAL\tHOST_NOT_APPROVED\t2026-12-09 02:44:04.324\n    5867\tPARTIAL\tHOST_NOT_APPROVED\t2026-12-09 01:44:03.699\n    5801\tPARTIAL\tHOST_NOT_APPROVED\t2026-12-09 00:44:03.175\n    5736\tPARTIAL\tHOST_NOT_APPROVED\t2026-12-08 23:44:02.692\n    5670\tPARTIAL\tHOST_NOT_APPROVED\t2026-12-08 22:44:02.197\n    5605\tPARTIAL\tHOST_NOT_APPROVED\t2026-12-08 21:44:01.563\n    5538\tPARTIAL\tHOST_NOT_APPROVED\t2026-12-08 20:44:00.969",
+    "REDIRECT_BLOCKED_301 total / since drill (12:37:47) / last seen": "114\t0\t2026-12-07 11:43:38.144",
+    "source 2 content rows: content_id, source_url, canonical_url, created_at": "2699\thttps://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/\thttps://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/\t2026-12-07 12:43:47.282\n    2700\thttps://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/\thttps://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/\t2026-12-07 12:43:47.297\n    2701\thttps://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/\thttps://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/\t2026-12-07 12:43:47.315\n    2864\thttps://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/\thttps://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/\t2026-12-07 15:43:48.128\n    3269\thttps://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\thttps://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\t2026-12-07 21:43:53.055\n    3409\thttps://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/\thttps://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/\t2026-12-07 23:43:53.980\n    4472\thttps://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/\thttps://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/\t2026-12-08 17:44:05.425\n    4556\thttps://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/\thttps://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/\t2026-12-08 18:44:07.649\n    4766\thttps://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/\thttps://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/\t2026-12-08 21:44:15.120\n    4824\thttps://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/\thttps://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/\t2026-12-08 22:44:13.837",
+    "source 2 content item metadata (title, summary length, dates, status)": "2699\tArtemis III Crew Inspects Orion\t0\t2026-12-04 17:19:39.000\tFri, 04 Dec 2026 17:19:39 +0000\tDISCOVERED\tUNVERIFIED\tNEWS_ARTICLE\ten-us\t2026-12-07 12:43:47.279\n    2700\tNASA, Italy to Provide Update on Moon Base Plans\t0\t2026-12-04 15:22:27.000\tFri, 04 Dec 2026 15:22:27 +0000\tDISCOVERED\tUNVERIFIED\tNEWS_ARTICLE\ten-us\t2026-12-07 12:43:47.296\n    2701\tNASA Volunteers Tracked Artemis II, Could Help Future Missions\t0\t2026-12-04 15:01:22.000\tFri, 04 Dec 2026 15:01:22 +0000\tDISCOVERED\tUNVERIFIED\tNEWS_ARTICLE\ten-us\t2026-12-07 12:43:47.314\n    2864\tNASA Heliophysics Prize\t0\t2026-12-07 15:19:57.000\tMon, 07 Dec 2026 15:19:57 +0000\tDISCOVERED\tUNVERIFIED\tNEWS_ARTICLE\ten-us\t2026-12-07 15:43:48.127\n    3269\tNASA Releases First Images From Nancy Grace Roman Space Telescope\t0\t2026-12-07 20:37:09.000\tMon, 07 Dec 2026 20:37:09 +0000\tDISCOVERED\tUNVERIFIED\tNEWS_ARTICLE\ten-us\t2026-12-07 21:43:53.054\n    3409\tNASA�s Roman Space Telescope First Images Revealed\t0\t2026-12-07 23:12:16.000\tMon, 07 Dec 2026 23:12:16 +0000\tDISCOVERED\tUNVERIFIED\tNEWS_ARTICLE\ten-us\t2026-12-07 23:43:53.974\n    4472\tNASA�s Mars Rovers Close Out Year of Records, New Science�\t0\t2026-12-08 16:58:13.000\tTue, 08 Dec 2026 16:58:13 +0000\tDISCOVERED\tUNVERIFIED\tNEWS_ARTICLE\ten-us\t2026-12-08 17:44:05.424\n    4556\tWebb�s Near-infrared View Highlights Heavyweight Stars\t0\t2026-12-08 17:39:48.000\tTue, 08 Dec 2026 17:39:48 +0000\tDISCOVERED\tUNVERIFIED\tNEWS_ARTICLE\ten-us\t2026-12-08 18:44:07.629\n    4766\tNASA Selects First Vendors for Space Weather Constellation\t0\t2026-12-08 21:00:31.000\tTue, 08 Dec 2026 21:00:31 +0000\tDISCOVERED\tUNVERIFIED\tNEWS_ARTICLE\ten-us\t2026-12-08 21:44:15.119\n    4824\tNASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat\t0\t2026-12-08 22:09:10.000\tTue, 08 Dec 2026 22:09:10 +0000\tDISCOVERED\tUNVERIFIED\tNEWS_ARTICLE\ten-us\t2026-12-08 22:44:13.837",
+    "source 2 extraction snapshots: method/status/body lengths (real quality data)": "30905\t2699\tFEED_CONTENT\tOK\t555\t3145\t28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4\t2026-12-04 17:19:39.000\t2026-12-07 12:43:47.284\n    31718\t2699\tFEED_CONTENT\tOK\t555\t3145\t28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4\t2026-12-04 17:19:39.000\t2026-12-07 13:43:49.048\n    32768\t2699\tFEED_CONTENT\tOK\t555\t3145\t28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4\t2026-12-04 17:19:39.000\t2026-12-07 14:43:48.634\n    33769\t2699\tFEED_CONTENT\tOK\t555\t3144\t28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4\t2026-12-04 17:19:39.000\t2026-12-07 15:43:48.189\n    34710\t2699\tFEED_CONTENT\tOK\t555\t3144\t28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4\t2026-12-04 17:19:39.000\t2026-12-07 16:43:48.656\n    35652\t2699\tFEED_CONTENT\tOK\t555\t3144\t28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4\t2026-12-04 17:19:39.000\t2026-12-07 17:43:50.564\n    36612\t2699\tFEED_CONTENT\tOK\t555\t3144\t28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4\t2026-12-04 17:19:39.000\t2026-12-07 18:43:53.095\n    37501\t2699\tFEED_CONTENT\tOK\t555\t3144\t28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4\t2026-12-04 17:19:39.000\t2026-12-07 19:43:51.535\n    38341\t2699\tFEED_CONTENT\tOK\t555\t3144\t28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4\t2026-12-04 17:19:39.000\t2026-12-07 20:43:51.885\n    30906\t2700\tFEED_CONTENT\tOK\t2076\t8973\t7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7\t2026-12-04 15:22:27.000\t2026-12-07 12:43:47.300\n    31719\t2700\tFEED_CONTENT\tOK\t2076\t8973\t7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7\t2026-12-04 15:22:27.000\t2026-12-07 13:43:49.064\n    32769\t2700\tFEED_CONTENT\tOK\t2076\t8973\t7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7\t2026-12-04 15:22:27.000\t2026-12-07 14:43:48.648\n    33770\t2700\tFEED_CONTENT\tOK\t2076\t8973\t7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7\t2026-12-04 15:22:27.000\t2026-12-07 15:43:48.201\n    34711\t2700\tFEED_CONTENT\tOK\t2076\t8973\t7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7\t2026-12-04 15:22:27.000\t2026-12-07 16:43:48.673\n    35653\t2700\tFEED_CONTENT\tOK\t2076\t8973\t7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7\t2026-12-04 15:22:27.000\t2026-12-07 17:43:50.576\n    36613\t2700\tFEED_CONTENT\tOK\t2076\t8973\t7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7\t2026-12-04 15:22:27.000\t2026-12-07 18:43:53.108\n    37502\t2700\tFEED_CONTENT\tOK\t2076\t8973\t7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7\t2026-12-04 15:22:27.000\t2026-12-07 19:43:51.549\n    38342\t2700\tFEED_CONTENT\tOK\t2076\t8973\t7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7\t2026-12-04 15:22:27.000\t2026-12-07 20:43:51.900\n    30907\t2701\tFEED_CONTENT\tOK\t6712\t42375\t62bbd7c5606155b098b1df47a251735320278444f03402ee3446f23aa887b099\t2026-12-04 15:01:22.000\t2026-12-07 12:43:47.322\n    31720\t2701\tFEED_CONTENT\tOK\t6718\t42395\t9dcf630385f54d094c80414868c84c61f25fa0aefb7f22a5cdebc254fb71de0b\t2026-12-04 15:01:22.000\t2026-12-07 13:43:49.080\n    32770\t2701\tFEED_CONTENT\tOK\t6734\t42401\t29ab8a772b820facc5ec9520f1ebd6c7080accc0a53b0e42770a34c3962ff66d\t2026-12-04 15:01:22.000\t2026-12-07 14:43:48.664\n    33771\t2701\tFEED_CONTENT\tOK\t6715\t42401\t55935136217afa0de0e04f32a00921c1f083986c99c7a94b2d29e0d417fc2d44\t2026-12-04 15:01:22.000\t2026-12-07 15:43:48.217\n    34712\t2701\tFEED_CONTENT\tOK\t6723\t42400\t92b5650f619dac0dcebc2ada268406f8394c25f821f6a7f5cf10035350b7a7e3\t2026-12-04 15:01:22.000\t2026-12-07 16:43:48.703\n    35654\t2701\tFEED_CONTENT\tOK\t6738\t42419\t0b5c6413cc104aeb7b42633cec7ae62f7e26cdb71b55a9aeca2703548a0a65cf\t2026-12-04 15:01:22.000\t2026-12-07 17:43:50.594\n    33768\t2864\tFEED_CONTENT\tOK\t1966\t6220\tcfb49059b2d9ef0d638e6b079e1921f5e94a6e95f9c68d828d6e935a121f74c1\t2026-12-07 15:19:57.000\t2026-12-07 15:43:48.130\n    34709\t2864\tFEED_CONTENT\tOK\t1966\t6220\tdc91b3f86e9b5719ebdd7a46d1a949b8add46a7ae78d01ad53ecd114481b0774\t2026-12-07 15:19:57.000\t2026-12-07 16:43:48.573\n    35651\t2864\tFEED_CONTENT\tOK\t1966\t6220\tdc91b3f86e9b5719ebdd7a46d1a949b8add46a7ae78d01ad53ecd114481b0774\t2026-12-07 15:19:57.000\t2026-12-07 17:43:50.495\n    36611\t2864\tFEED_CONTENT\tOK\t1966\t6199\tdc91b3f8",
+    "source 2 evidence rows: type, URL, title, reuse status": "30906\t2699\tORIGINAL_SOURCE\thttps://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/\tArtemis III Crew Inspects Orion\t2026-12-04 17:19:39.000\tUNKNOWN\tUNKNOWN\n    31719\t2699\tORIGINAL_SOURCE\thttps://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/\tArtemis III Crew Inspects Orion\t2026-12-04 17:19:39.000\tUNKNOWN\tUNKNOWN\n    32769\t2699\tORIGINAL_SOURCE\thttps://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/\tArtemis III Crew Inspects Orion\t2026-12-04 17:19:39.000\tUNKNOWN\tUNKNOWN\n    33770\t2699\tORIGINAL_SOURCE\thttps://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/\tArtemis III Crew Inspects Orion\t2026-12-04 17:19:39.000\tUNKNOWN\tUNKNOWN\n    34711\t2699\tORIGINAL_SOURCE\thttps://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/\tArtemis III Crew Inspects Orion\t2026-12-04 17:19:39.000\tUNKNOWN\tUNKNOWN\n    35653\t2699\tORIGINAL_SOURCE\thttps://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/\tArtemis III Crew Inspects Orion\t2026-12-04 17:19:39.000\tUNKNOWN\tUNKNOWN\n    36613\t2699\tORIGINAL_SOURCE\thttps://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/\tArtemis III Crew Inspects Orion\t2026-12-04 17:19:39.000\tUNKNOWN\tUNKNOWN\n    37502\t2699\tORIGINAL_SOURCE\thttps://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/\tArtemis III Crew Inspects Orion\t2026-12-04 17:19:39.000\tUNKNOWN\tUNKNOWN\n    38342\t2699\tORIGINAL_SOURCE\thttps://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/\tArtemis III Crew Inspects Orion\t2026-12-04 17:19:39.000\tUNKNOWN\tUNKNOWN\n    30907\t2700\tORIGINAL_SOURCE\thttps://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/\tNASA, Italy to Provide Update on Moon Base Plans\t2026-12-04 15:22:27.000\tUNKNOWN\tUNKNOWN\n    31720\t2700\tORIGINAL_SOURCE\thttps://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/\tNASA, Italy to Provide Update on Moon Base Plans\t2026-12-04 15:22:27.000\tUNKNOWN\tUNKNOWN\n    32770\t2700\tORIGINAL_SOURCE\thttps://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/\tNASA, Italy to Provide Update on Moon Base Plans\t2026-12-04 15:22:27.000\tUNKNOWN\tUNKNOWN\n    33771\t2700\tORIGINAL_SOURCE\thttps://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/\tNASA, Italy to Provide Update on Moon Base Plans\t2026-12-04 15:22:27.000\tUNKNOWN\tUNKNOWN\n    34712\t2700\tORIGINAL_SOURCE\thttps://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/\tNASA, Italy to Provide Update on Moon Base Plans\t2026-12-04 15:22:27.000\tUNKNOWN\tUNKNOWN\n    35654\t2700\tORIGINAL_SOURCE\thttps://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/\tNASA, Italy to Provide Update on Moon Base Plans\t2026-12-04 15:22:27.000\tUNKNOWN\tUNKNOWN\n    36614\t2700\tORIGINAL_SOURCE\thttps://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/\tNASA, Italy to Provide Update on Moon Base Plans\t2026-12-04 15:22:27.000\tUNKNOWN\tUNKNOWN\n    37503\t2700\tORIGINAL_SOURCE\thttps://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/\tNASA, Italy to Provide Update on Moon Base Plans\t2026-12-04 15:22:27.000\tUNKNOWN\tUNKNOWN\n    38343\t2700\tORIGINAL_SOURCE\thttps://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/\tNASA, Italy to Provide Update on Moon Base Plans\t2026-12-04 15:22:27.000\tUNKNOWN\tUNKNOWN\n    30908\t2701\tORIGINAL_SOURCE\thttps://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/\tNASA Volunteers Tracked Artemis II, Could Help Future Missions\t2026-12-04 15:01:22.000\tUNKNOWN\tUNKNOWN\n    31721\t2701\tORIGINAL_SOURCE\thttps://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/\tNASA Volunteers Tracked Artemis II, Could Help Future Missions\t2026-12-04 15:01:22.000\tUNKNOWN\tUNKNOWN\n    32771\t2701\tORIGINAL_SOURCE\thttps://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/\tNASA Volunteers Tracked Artemis II, Could Help Future Missions\t2026-12-04 15:01:22.000\tUNKNOWN\tUNKNOWN\n    33772\t2701\tORIGINAL_SOURCE\thttps://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could",
+    "source 2 runs since the phase-C drill (UTC 12:37:47)": "PARTIAL\tHOST_NOT_APPROVED\t35\t2026-12-07 12:43:38.859\t2026-12-09 03:44:04.970\n    SUCCEEDED\tNOT_MODIFIED\t5\t2026-12-08 07:43:49.593\t2026-12-08 12:43:52.253",
+    "source 2 latest policy review after drill": "12\t2\tAPPROVED\tRSS\t[\"www.nasa.gov\"]\t[\"/\"]\tGAVI-Collector/1.0\t-\td2c7f4a0d58a3cc681a04e4cc152a8440e516fdaf3ee3d56b28c177028cbc017\n    2\t1\tAPPROVED\tRSS\t[\"www.nasa.gov\"]\t[\"/rss\"]\tGLOBAL-PULSE/1.0 (+http://***/; source-audit)\t-\t500eda5256d9f1d0b41865c96a1e54827ecc9744511c10b8595edf709e331e28",
+    "source 2 policy evidence after drill": "6\tROBOTS\twww.nasa.gov\t/rss\tALLOW\tHIGH\t200\tGLOBAL-PULSE/1.0 (+http://***/; source-audit)\t44d72c5ad1a94bb45f25caaba917c39b39b383af3a121b59a5a7e46fbe3ccb05\n    7\tTERMS\twww.nasa.gov\t/\tUNKNOWN\tLOW\t200\t-\t-\n    46\tROBOTS\twww.nasa.gov\t/\tALLOW\tHIGH\t200\tGAVI-Collector/1.0\t44d72c5ad1a94bb45f25caaba917c39b39b383af3a121b59a5a7e46fbe3ccb05"
+  },
+  "parsedRuns": [
+    {
+      "id": 5999,
+      "status": "PARTIAL",
+      "error": "HOST_NOT_APPROVED",
+      "at": "2026-12-09 03:44:04.970"
+    },
+    {
+      "id": 5932,
+      "status": "PARTIAL",
+      "error": "HOST_NOT_APPROVED",
+      "at": "2026-12-09 02:44:04.324"
+    },
+    {
+      "id": 5867,
+      "status": "PARTIAL",
+      "error": "HOST_NOT_APPROVED",
+      "at": "2026-12-09 01:44:03.699"
+    },
+    {
+      "id": 5801,
+      "status": "PARTIAL",
+      "error": "HOST_NOT_APPROVED",
+      "at": "2026-12-09 00:44:03.175"
+    },
+    {
+      "id": 5736,
+      "status": "PARTIAL",
+      "error": "HOST_NOT_APPROVED",
+      "at": "2026-12-08 23:44:02.692"
+    },
+    {
+      "id": 5670,
+      "status": "PARTIAL",
+      "error": "HOST_NOT_APPROVED",
+      "at": "2026-12-08 22:44:02.197"
+    },
+    {
+      "id": 5605,
+      "status": "PARTIAL",
+      "error": "HOST_NOT_APPROVED",
+      "at": "2026-12-08 21:44:01.563"
+    },
+    {
+      "id": 5538,
+      "status": "PARTIAL",
+      "error": "HOST_NOT_APPROVED",
+      "at": "2026-12-08 20:44:00.969"
+    }
+  ],
+  "parsedContentRows": [
+    {
+      "contentId": 2699,
+      "sourceUrl": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "canonicalUrl": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "createdAt": "2026-12-07 12:43:47.282"
+    },
+    {
+      "contentId": 2700,
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "canonicalUrl": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "createdAt": "2026-12-07 12:43:47.297"
+    },
+    {
+      "contentId": 2701,
+      "sourceUrl": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "canonicalUrl": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "createdAt": "2026-12-07 12:43:47.315"
+    },
+    {
+      "contentId": 2864,
+      "sourceUrl": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
+      "canonicalUrl": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
+      "createdAt": "2026-12-07 15:43:48.128"
+    },
+    {
+      "contentId": 3269,
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "canonicalUrl": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "createdAt": "2026-12-07 21:43:53.055"
+    },
+    {
+      "contentId": 3409,
+      "sourceUrl": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "canonicalUrl": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "createdAt": "2026-12-07 23:43:53.980"
+    },
+    {
+      "contentId": 4472,
+      "sourceUrl": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+      "canonicalUrl": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+      "createdAt": "2026-12-08 17:44:05.425"
+    },
+    {
+      "contentId": 4556,
+      "sourceUrl": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
+      "canonicalUrl": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
+      "createdAt": "2026-12-08 18:44:07.649"
+    },
+    {
+      "contentId": 4766,
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "canonicalUrl": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "createdAt": "2026-12-08 21:44:15.120"
+    },
+    {
+      "contentId": 4824,
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "canonicalUrl": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "createdAt": "2026-12-08 22:44:13.837"
+    }
+  ],
+  "parsedSnapshots": [
+    {
+      "id": 30905,
+      "contentId": 2699,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "555",
+      "htmlLen": "3145",
+      "sha256": "28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4",
+      "publishedAt": "2026-12-04 17:19:39.000",
+      "createdAt": "2026-12-07 12:43:47.284"
+    },
+    {
+      "id": 31718,
+      "contentId": 2699,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "555",
+      "htmlLen": "3145",
+      "sha256": "28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4",
+      "publishedAt": "2026-12-04 17:19:39.000",
+      "createdAt": "2026-12-07 13:43:49.048"
+    },
+    {
+      "id": 32768,
+      "contentId": 2699,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "555",
+      "htmlLen": "3145",
+      "sha256": "28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4",
+      "publishedAt": "2026-12-04 17:19:39.000",
+      "createdAt": "2026-12-07 14:43:48.634"
+    },
+    {
+      "id": 33769,
+      "contentId": 2699,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "555",
+      "htmlLen": "3144",
+      "sha256": "28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4",
+      "publishedAt": "2026-12-04 17:19:39.000",
+      "createdAt": "2026-12-07 15:43:48.189"
+    },
+    {
+      "id": 34710,
+      "contentId": 2699,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "555",
+      "htmlLen": "3144",
+      "sha256": "28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4",
+      "publishedAt": "2026-12-04 17:19:39.000",
+      "createdAt": "2026-12-07 16:43:48.656"
+    },
+    {
+      "id": 35652,
+      "contentId": 2699,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "555",
+      "htmlLen": "3144",
+      "sha256": "28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4",
+      "publishedAt": "2026-12-04 17:19:39.000",
+      "createdAt": "2026-12-07 17:43:50.564"
+    },
+    {
+      "id": 36612,
+      "contentId": 2699,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "555",
+      "htmlLen": "3144",
+      "sha256": "28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4",
+      "publishedAt": "2026-12-04 17:19:39.000",
+      "createdAt": "2026-12-07 18:43:53.095"
+    },
+    {
+      "id": 37501,
+      "contentId": 2699,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "555",
+      "htmlLen": "3144",
+      "sha256": "28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4",
+      "publishedAt": "2026-12-04 17:19:39.000",
+      "createdAt": "2026-12-07 19:43:51.535"
+    },
+    {
+      "id": 38341,
+      "contentId": 2699,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "555",
+      "htmlLen": "3144",
+      "sha256": "28f6d1817f914ff7e9d339d0d9c9f45bfcd36c87ec795b7c110a8f13e00535a4",
+      "publishedAt": "2026-12-04 17:19:39.000",
+      "createdAt": "2026-12-07 20:43:51.885"
+    },
+    {
+      "id": 30906,
+      "contentId": 2700,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "2076",
+      "htmlLen": "8973",
+      "sha256": "7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7",
+      "publishedAt": "2026-12-04 15:22:27.000",
+      "createdAt": "2026-12-07 12:43:47.300"
+    },
+    {
+      "id": 31719,
+      "contentId": 2700,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "2076",
+      "htmlLen": "8973",
+      "sha256": "7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7",
+      "publishedAt": "2026-12-04 15:22:27.000",
+      "createdAt": "2026-12-07 13:43:49.064"
+    },
+    {
+      "id": 32769,
+      "contentId": 2700,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "2076",
+      "htmlLen": "8973",
+      "sha256": "7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7",
+      "publishedAt": "2026-12-04 15:22:27.000",
+      "createdAt": "2026-12-07 14:43:48.648"
+    },
+    {
+      "id": 33770,
+      "contentId": 2700,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "2076",
+      "htmlLen": "8973",
+      "sha256": "7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7",
+      "publishedAt": "2026-12-04 15:22:27.000",
+      "createdAt": "2026-12-07 15:43:48.201"
+    },
+    {
+      "id": 34711,
+      "contentId": 2700,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "2076",
+      "htmlLen": "8973",
+      "sha256": "7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7",
+      "publishedAt": "2026-12-04 15:22:27.000",
+      "createdAt": "2026-12-07 16:43:48.673"
+    },
+    {
+      "id": 35653,
+      "contentId": 2700,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "2076",
+      "htmlLen": "8973",
+      "sha256": "7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7",
+      "publishedAt": "2026-12-04 15:22:27.000",
+      "createdAt": "2026-12-07 17:43:50.576"
+    },
+    {
+      "id": 36613,
+      "contentId": 2700,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "2076",
+      "htmlLen": "8973",
+      "sha256": "7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7",
+      "publishedAt": "2026-12-04 15:22:27.000",
+      "createdAt": "2026-12-07 18:43:53.108"
+    },
+    {
+      "id": 37502,
+      "contentId": 2700,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "2076",
+      "htmlLen": "8973",
+      "sha256": "7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7",
+      "publishedAt": "2026-12-04 15:22:27.000",
+      "createdAt": "2026-12-07 19:43:51.549"
+    },
+    {
+      "id": 38342,
+      "contentId": 2700,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "2076",
+      "htmlLen": "8973",
+      "sha256": "7c1ebdedbb4b0f542e7dd856b8d1ee45789ebcab4b0216bfdba9755942ce2aa7",
+      "publishedAt": "2026-12-04 15:22:27.000",
+      "createdAt": "2026-12-07 20:43:51.900"
+    },
+    {
+      "id": 30907,
+      "contentId": 2701,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "6712",
+      "htmlLen": "42375",
+      "sha256": "62bbd7c5606155b098b1df47a251735320278444f03402ee3446f23aa887b099",
+      "publishedAt": "2026-12-04 15:01:22.000",
+      "createdAt": "2026-12-07 12:43:47.322"
+    },
+    {
+      "id": 31720,
+      "contentId": 2701,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "6718",
+      "htmlLen": "42395",
+      "sha256": "9dcf630385f54d094c80414868c84c61f25fa0aefb7f22a5cdebc254fb71de0b",
+      "publishedAt": "2026-12-04 15:01:22.000",
+      "createdAt": "2026-12-07 13:43:49.080"
+    },
+    {
+      "id": 32770,
+      "contentId": 2701,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "6734",
+      "htmlLen": "42401",
+      "sha256": "29ab8a772b820facc5ec9520f1ebd6c7080accc0a53b0e42770a34c3962ff66d",
+      "publishedAt": "2026-12-04 15:01:22.000",
+      "createdAt": "2026-12-07 14:43:48.664"
+    },
+    {
+      "id": 33771,
+      "contentId": 2701,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "6715",
+      "htmlLen": "42401",
+      "sha256": "55935136217afa0de0e04f32a00921c1f083986c99c7a94b2d29e0d417fc2d44",
+      "publishedAt": "2026-12-04 15:01:22.000",
+      "createdAt": "2026-12-07 15:43:48.217"
+    },
+    {
+      "id": 34712,
+      "contentId": 2701,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "6723",
+      "htmlLen": "42400",
+      "sha256": "92b5650f619dac0dcebc2ada268406f8394c25f821f6a7f5cf10035350b7a7e3",
+      "publishedAt": "2026-12-04 15:01:22.000",
+      "createdAt": "2026-12-07 16:43:48.703"
+    },
+    {
+      "id": 35654,
+      "contentId": 2701,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "6738",
+      "htmlLen": "42419",
+      "sha256": "0b5c6413cc104aeb7b42633cec7ae62f7e26cdb71b55a9aeca2703548a0a65cf",
+      "publishedAt": "2026-12-04 15:01:22.000",
+      "createdAt": "2026-12-07 17:43:50.594"
+    },
+    {
+      "id": 33768,
+      "contentId": 2864,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "1966",
+      "htmlLen": "6220",
+      "sha256": "cfb49059b2d9ef0d638e6b079e1921f5e94a6e95f9c68d828d6e935a121f74c1",
+      "publishedAt": "2026-12-07 15:19:57.000",
+      "createdAt": "2026-12-07 15:43:48.130"
+    },
+    {
+      "id": 34709,
+      "contentId": 2864,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "1966",
+      "htmlLen": "6220",
+      "sha256": "dc91b3f86e9b5719ebdd7a46d1a949b8add46a7ae78d01ad53ecd114481b0774",
+      "publishedAt": "2026-12-07 15:19:57.000",
+      "createdAt": "2026-12-07 16:43:48.573"
+    },
+    {
+      "id": 35651,
+      "contentId": 2864,
+      "method": "FEED_CONTENT",
+      "status": "OK",
+      "textLen": "1966",
+      "htmlLen": "6220",
+      "sha256": "dc91b3f86e9b5719ebdd7a46d1a949b8add46a7ae78d01ad53ecd114481b0774",
+      "publishedAt": "2026-12-07 15:19:57.000",
+      "createdAt": "2026-12-07 17:43:50.495"
+    }
+  ],
+  "snapshotStats": {
+    "count": 27,
+    "distinctContentIds": [
+      "2699",
+      "2700",
+      "2701",
+      "2864"
+    ],
+    "distinctDigests": 10,
+    "minCreatedAt": "2026-12-07 12:43:47.284",
+    "maxCreatedAt": "2026-12-07 20:43:51.900"
+  },
+  "globalHits": {
+    "contentItemCount": [
+      "t_content_item total",
+      "t_content_item by editorial_status",
+      "t_content_item by domain",
+      "t_content_item columns",
+      "t_content_item columns",
+      "t_content_item\tsummary"
+    ],
+    "recentRuns": [
+      "RUNNING runs",
+      "runs in last 5m"
+    ],
+    "scheduler": [
+      "scheduler would pick up)",
+      "scheduler=true  system_actor_id=1"
+    ],
+    "worker": [
+      "Worker ID: {aa67d8ca-c56b-4dba-b677-61b5b7871f73}",
+      "worker diagnostics ===\"^[[0m",
+      "worker diagnostics ===",
+      "worker=true  scheduler=true  system_actor_id=1",
+      "worker_lease_pair\tCHECK"
+    ]
+  },
+  "incrementalFacts": {
+    "normalRunsObserved": 8,
+    "runRange": [
+      "2026-12-08 20:44:00.969",
+      "2026-12-09 03:44:04.970"
+    ],
+    "allRunsStatuses": [
+      "PARTIAL"
+    ],
+    "allRunErrors": [
+      "HOST_NOT_APPROVED"
+    ],
+    "newContentRowsSincePhaseC": 10,
+    "contentRowCreatedAt": [
+      "2026-12-07 12:43:47.282",
+      "2026-12-07 12:43:47.297",
+      "2026-12-07 12:43:47.315",
+      "2026-12-07 15:43:48.128",
+      "2026-12-07 21:43:53.055",
+      "2026-12-07 23:43:53.980",
+      "2026-12-08 17:44:05.425",
+      "2026-12-08 18:44:07.649",
+      "2026-12-08 21:44:15.120",
+      "2026-12-08 22:44:13.837"
+    ],
+    "newUrlsInThisProbe": 0,
+    "duplicateCollectionEvidence": "multiple normal run cycles but content rows unchanged (dedup)",
+    "runsAfterPhase2Validation": [
+      {
+        "id": 5999,
+        "status": "PARTIAL",
+        "error": "HOST_NOT_APPROVED",
+        "at": "2026-12-09 03:44:04.970"
+      }
+    ]
+  }
+}

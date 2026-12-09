@@ -1,0 +1,360 @@
+{
+  "sampledUtc": "2026-12-09T03:56:27.199168+00:00",
+  "currentSessionAvailableSkillsContainsChiefEditor": true,
+  "runtimeTriggerEvidence": "use_skill tool returned the full loaded SKILL.md body from C:\\Users\\iamli\\.codebuddy\\skills\\global-av-insider-chief-editor",
+  "central": {
+    "head": {
+      "rc": 0,
+      "out": "01a921fda69ac558d75a955b76292e4004c2159c",
+      "err": ""
+    },
+    "branch": {
+      "rc": 0,
+      "out": "main",
+      "err": ""
+    },
+    "status": {
+      "rc": 0,
+      "out": "",
+      "err": ""
+    },
+    "log": {
+      "rc": 0,
+      "out": "01a921f docs: record Phase 2 real Agent install + real-data business validation\n1f0e50d feat: add WorkBuddy skill packaging mechanism\n7ddbaf0 fix: make skill validator portable to installed copies\ncf3989c feat: add global-av-insider-chief-editor skill\n38184ea ui-humanize and ui-humanize-pro",
+      "err": ""
+    }
+  },
+  "installed": {
+    "path": "C:\\Users\\iamli\\.codebuddy\\skills\\global-av-insider-chief-editor",
+    "fileCount": 14,
+    "identicalToCentral": true,
+    "files": {
+      "assets/dry-run-fixture.json": {
+        "sha256": "7cdb7860c75d",
+        "matchesCentral": true
+      },
+      "references/daily-workflow.md": {
+        "sha256": "3a4cc502d431",
+        "matchesCentral": true
+      },
+      "references/editorial-policy.md": {
+        "sha256": "8a0609adc6be",
+        "matchesCentral": true
+      },
+      "references/fact-checking.md": {
+        "sha256": "b6666bd52a71",
+        "matchesCentral": true
+      },
+      "references/global-av-insider-adapter.md": {
+        "sha256": "fef661f3a1ce",
+        "matchesCentral": true
+      },
+      "references/investigation-method.md": {
+        "sha256": "944a2041c80f",
+        "matchesCentral": true
+      },
+      "references/publishing-policy.md": {
+        "sha256": "effece6aac65",
+        "matchesCentral": true
+      },
+      "references/topic-scoring.md": {
+        "sha256": "71221b9b89bb",
+        "matchesCentral": true
+      },
+      "references/writing-style.md": {
+        "sha256": "54937c97c868",
+        "matchesCentral": true
+      },
+      "scripts/dry_run.py": {
+        "sha256": "8f3eb608d511",
+        "matchesCentral": true
+      },
+      "scripts/validate_skill.py": {
+        "sha256": "546b6caf301a",
+        "matchesCentral": true
+      },
+      "SKILL.md": {
+        "sha256": "96825d47a73e",
+        "matchesCentral": true
+      },
+      "workbuddy/host-project-adapter.md": {
+        "sha256": "b2ea2e13aa0c",
+        "matchesCentral": true
+      },
+      "workbuddy.json": {
+        "sha256": "4ff305b1db77",
+        "matchesCentral": true
+      }
+    }
+  },
+  "sincePhase2": {
+    "rc": 0,
+    "out": "",
+    "err": ""
+  },
+  "gavi": {
+    "head": {
+      "rc": 0,
+      "out": "e3beff7c52546276b02db28bd0ab266e0ffc5187",
+      "err": ""
+    },
+    "branch": {
+      "rc": 0,
+      "out": "develop",
+      "err": ""
+    },
+    "status": {
+      "rc": 0,
+      "out": "?? docs/acceptance/evidence/2026-12-06-browser-simulation/LOCAL-SIMULATION-20261206.md\n?? docs/acceptance/evidence/2026-12-06-browser-simulation/content-list.png\n?? docs/acceptance/evidence/2026-12-06-browser-simulation/render-evidence.json\n?? frontend/e2e/content-list-simulation.spec.ts",
+      "err": ""
+    }
+  },
+  "evidenceDirs": [
+    "2026-11-20-a2",
+    "2026-11-20-a2-r1",
+    "2026-11-20-al05-contract",
+    "2026-11-20-ci-e2e",
+    "2026-11-20-e2e",
+    "2026-11-20-p0fix03",
+    "2026-11-20-se-al02",
+    "2026-11-20-se-al04-event-impl",
+    "2026-11-20-se-al06-api",
+    "2026-11-20-se-content-search-api",
+    "2026-11-20-se-domain-config-api",
+    "2026-11-20-se-migration-contract-guard",
+    "2026-11-20-se-mvp-api-regression-guard",
+    "2026-11-20-se-n11",
+    "2026-11-20-se-n12",
+    "2026-11-20-se-publication-mock-reliability",
+    "2026-11-20-se-source-health-api",
+    "2026-11-21-db-gated-actions",
+    "2026-11-21-final-integration-verification",
+    "2026-11-22-gov02-ing01-framework-poc",
+    "2026-11-23-e2e-readiness",
+    "2026-11-23-integration-readiness",
+    "2026-11-23-round2",
+    "2026-11-23-v33-remediation",
+    "2026-11-24-SE-EVIDENCE-CORRECTION-LONGRUN-B2",
+    "2026-11-24-SE-QA03-MATRIX-LANDING-LONGRUN-A4",
+    "2026-11-30-BASELINE-UNIFICATION",
+    "2026-12-02-java-platform-node",
+    "2026-12-02-local-agent-loop-wiring",
+    "2026-12-02-platform-jvm-feasibility",
+    "2026-12-03-QODER-DB-RENUMBER-V46-V49",
+    "2026-12-03-server-chain",
+    "2026-12-04-a1-not-checked",
+    "2026-12-04-a4-a5",
+    "2026-12-04-access-strategy",
+    "2026-12-04-article-profiles",
+    "2026-12-04-atlantic-wto",
+    "2026-12-04-au-abs-pages",
+    "2026-12-04-backlog-monitor",
+    "2026-12-04-batch2-isolated-tests",
+    "2026-12-04-channel-governance",
+    "2026-12-04-final-coverage",
+    "2026-12-04-multi-source-sitemaps",
+    "2026-12-04-nonmeta-dates",
+    "2026-12-04-official-entries",
+    "2026-12-04-p0-decoupling",
+    "2026-12-04-p0-receive-chain",
+    "2026-12-04-policy-update",
+    "2026-12-04-profile-expansion",
+    "2026-12-04-project-ledger",
+    "2026-12-04-receive-online",
+    "2026-12-04-reconciliation",
+    "2026-12-04-remaining-34",
+    "2026-12-04-restricted-followup",
+    "2026-12-04-sources-four-kinds",
+    "2026-12-04-sources-phase2",
+    "2026-12-04-sources-phase3",
+    "2026-12-04-sources-restricted",
+    "2026-12-04-stability",
+    "2026-12-04-stability-window",
+    "2026-12-04-stage1",
+    "2026-12-04-unlocked-12",
+    "2026-12-04-upload-e2e",
+    "2026-12-04-url-types",
+    "2026-12-05-activation",
+    "2026-12-05-crossday",
+    "2026-12-05-default-pipeline",
+    "2026-12-05-kaggle-diagnosis",
+    "2026-12-05-mainline-216",
+    "2026-12-05-p0-admission",
+    "2026-12-05-p1-date-signals",
+    "2026-12-05-p2-readonly",
+    "2026-12-05-real-crawl",
+    "2026-12-05-source-health",
+    "2026-12-06-browser-simulation",
+    "2026-12-06-deployment",
+    "2026-12-06-platform-package-v4",
+    "2026-12-06-source-probe",
+    "2026-12-07-workspace",
+    "2026-12-09-workspace"
+  ],
+  "recordsJsonlLocations": [
+    "docs/acceptance/evidence/2026-12-04-project-ledger/records.jsonl",
+    "docs/acceptance/evidence/2026-12-04-project-ledger/initial/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/ATLANTIC_COUNCIL/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/CGTN_EN/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/CN_CASS/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/CN_MOF/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/CN_NBS/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/CN_NEA/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/CN_NFRA/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/CN_SAFE/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/CN_SAMR/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/CN_SHANGHAI_GOV/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/ERIA/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/FOREIGN_POLICY/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/HK_HKEX/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/HK_HKMA/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/IFANR_CN/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/IND_IATA/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/IND_KEIDANREN/records.jsonl",
+    "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/INTL_WIPO/records.jsonl"
+  ],
+  "newBatchCandidatesLocal": [
+    "2026-12-09-workspace"
+  ],
+  "gaviRemoteCommits": [
+    {
+      "date": "2026-12-09T02:42:45Z",
+      "msg": "docs(acp): archive CI and delivery evidence for the fact-sync commit",
+      "sha": "e3beff7c5254"
+    },
+    {
+      "date": "2026-12-09T02:39:48Z",
+      "msg": "docs(acp): fact-sync stale Agent Continuity snapshots; keep G9 pending",
+      "sha": "edcd6b7748b0"
+    },
+    {
+      "date": "2026-12-09T02:24:52Z",
+      "msg": "docs(runtime): record CI and delivery evidence for the body-evidence semantics fix",
+      "sha": "0b4b13127414"
+    },
+    {
+      "date": "2026-12-09T02:22:39Z",
+      "msg": "fix(content): correct fabricated body-evidence field and overstated Quality acceptance naming",
+      "sha": "857974736d5e"
+    },
+    {
+      "date": "2026-12-07T15:48:48Z",
+      "msg": "docs(runtime): record CI and delivery evidence for the three-state upgrade contract",
+      "sha": "64b282afe68e"
+    },
+    {
+      "date": "2026-12-07T15:46:17Z",
+      "msg": "feat(content): replace hard-coded upgrade/quality booleans with a three-state evidence contract",
+      "sha": "9d8b6db058f7"
+    },
+    {
+      "date": "2026-12-07T15:32:39Z",
+      "msg": "docs(runtime): record CI result and delivery evidence for the body-quality chain work",
+      "sha": "b65b21eb8e7a"
+    },
+    {
+      "date": "2026-12-07T15:30:24Z",
+      "msg": "feat(content): distinguish feed-derived bodies from publisher bodies and prove snapshot semantics",
+      "sha": "2292672a8732"
+    }
+  ],
+  "gaviRecentRuns": [
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-09T02:42:50Z",
+      "databaseId": 48215272615,
+      "event": "push",
+      "name": "CI",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-09T02:39:57Z",
+      "databaseId": 48214891952,
+      "event": "push",
+      "name": "CI",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-09T02:24:57Z",
+      "databaseId": 48212882503,
+      "event": "push",
+      "name": "CI",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-09T02:22:47Z",
+      "databaseId": 48212591653,
+      "event": "push",
+      "name": "CI",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-07T15:48:55Z",
+      "databaseId": 47858669860,
+      "event": "push",
+      "name": "CI",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-07T15:46:25Z",
+      "databaseId": 47858162596,
+      "event": "push",
+      "name": "CI",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-07T15:32:45Z",
+      "databaseId": 47855377568,
+      "event": "push",
+      "name": "CI",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-07T15:30:33Z",
+      "databaseId": 47854915773,
+      "event": "push",
+      "name": "CI",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-07T13:48:15Z",
+      "databaseId": 47834556213,
+      "event": "push",
+      "name": "CI",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-07T13:45:54Z",
+      "databaseId": 47834119077,
+      "event": "workflow_dispatch",
+      "name": "Private Preview CD",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-07T13:20:41Z",
+      "databaseId": 47829530931,
+      "event": "push",
+      "name": "CI",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-07T13:18:06Z",
+      "databaseId": 47829065224,
+      "event": "workflow_dispatch",
+      "name": "Private Preview CD",
+      "status": "completed"
+    }
+  ],
+  "centralRemoteHead": "[\"01a921fda69ac558d75a955b76292e4004c2159c\",\"1f0e50dd46f82443213bf3140f75108ba306ec02\"]"
+}

@@ -1,0 +1,31 @@
+{
+  "sampledUtc": "2026-12-09T04:04:25.679836+00:00",
+  "checks": {
+    "runId_48224951997": true,
+    "probeConclusionSuccess": true,
+    "onlyReadOnlyJobRan": true,
+    "contentRows_10": true,
+    "snapshots_78": true,
+    "distinctDigests_17": true,
+    "runCycles_8": true,
+    "allRunsPartialHostNotApproved": true,
+    "digest_2699_in_log": true,
+    "301_114_0": true,
+    "35_partial_runs": true,
+    "5_not_modified": true,
+    "nearTitlePairs_2": true,
+    "noPairsMerged": true,
+    "singlePublisher": true,
+    "reprintNotExercised": true,
+    "unsUpportedBodyQuality": true,
+    "autoPublishFalse": true,
+    "schedulerNotEnabled": true,
+    "noSimulatedInConclusions": true,
+    "draftHasSources": true,
+    "draftFactsAllCited": true,
+    "qualityAllPass": true,
+    "threeBucketsPresent": true
+  },
+  "allPassed": true,
+  "failed": []
+}

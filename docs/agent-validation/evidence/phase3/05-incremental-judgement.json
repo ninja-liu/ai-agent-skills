@@ -1,0 +1,390 @@
+{
+  "sampledUtc": "2026-12-09T04:02:25.399864+00:00",
+  "data_class": "REAL_LIVE_INCREMENT_2026-12-07_to_2026-12-09",
+  "source": "GAVI Private Preview read-only runtime_probe run 48224951997 (SELECT only)",
+  "noSimulatedData": true,
+  "items": [
+    {
+      "contentId": 2699,
+      "title": "Artemis III Crew Inspects Orion",
+      "summaryLen": 0,
+      "originalPublishedAt": "2026-12-04 17:19:39.000",
+      "sourceTimeText": "Fri, 04 Dec 2026 17:19:39 +0000",
+      "editorialStatus": "DISCOVERED",
+      "verificationStatus": "UNVERIFIED",
+      "contentType": "NEWS_ARTICLE",
+      "language": "en-us",
+      "createdAt": "2026-12-07 12:43:47.279"
+    },
+    {
+      "contentId": 2700,
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "summaryLen": 0,
+      "originalPublishedAt": "2026-12-04 15:22:27.000",
+      "sourceTimeText": "Fri, 04 Dec 2026 15:22:27 +0000",
+      "editorialStatus": "DISCOVERED",
+      "verificationStatus": "UNVERIFIED",
+      "contentType": "NEWS_ARTICLE",
+      "language": "en-us",
+      "createdAt": "2026-12-07 12:43:47.296"
+    },
+    {
+      "contentId": 2701,
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "summaryLen": 0,
+      "originalPublishedAt": "2026-12-04 15:01:22.000",
+      "sourceTimeText": "Fri, 04 Dec 2026 15:01:22 +0000",
+      "editorialStatus": "DISCOVERED",
+      "verificationStatus": "UNVERIFIED",
+      "contentType": "NEWS_ARTICLE",
+      "language": "en-us",
+      "createdAt": "2026-12-07 12:43:47.314"
+    },
+    {
+      "contentId": 2864,
+      "title": "NASA Heliophysics Prize",
+      "summaryLen": 0,
+      "originalPublishedAt": "2026-12-07 15:19:57.000",
+      "sourceTimeText": "Mon, 07 Dec 2026 15:19:57 +0000",
+      "editorialStatus": "DISCOVERED",
+      "verificationStatus": "UNVERIFIED",
+      "contentType": "NEWS_ARTICLE",
+      "language": "en-us",
+      "createdAt": "2026-12-07 15:43:48.127"
+    },
+    {
+      "contentId": 3269,
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "summaryLen": 0,
+      "originalPublishedAt": "2026-12-07 20:37:09.000",
+      "sourceTimeText": "Mon, 07 Dec 2026 20:37:09 +0000",
+      "editorialStatus": "DISCOVERED",
+      "verificationStatus": "UNVERIFIED",
+      "contentType": "NEWS_ARTICLE",
+      "language": "en-us",
+      "createdAt": "2026-12-07 21:43:53.054"
+    },
+    {
+      "contentId": 3409,
+      "title": "NASA�s Roman Space Telescope First Images Revealed",
+      "summaryLen": 0,
+      "originalPublishedAt": "2026-12-07 23:12:16.000",
+      "sourceTimeText": "Mon, 07 Dec 2026 23:12:16 +0000",
+      "editorialStatus": "DISCOVERED",
+      "verificationStatus": "UNVERIFIED",
+      "contentType": "NEWS_ARTICLE",
+      "language": "en-us",
+      "createdAt": "2026-12-07 23:43:53.974"
+    },
+    {
+      "contentId": 4472,
+      "title": "NASA�s Mars Rovers Close Out Year of Records, New Science�",
+      "summaryLen": 0,
+      "originalPublishedAt": "2026-12-08 16:58:13.000",
+      "sourceTimeText": "Tue, 08 Dec 2026 16:58:13 +0000",
+      "editorialStatus": "DISCOVERED",
+      "verificationStatus": "UNVERIFIED",
+      "contentType": "NEWS_ARTICLE",
+      "language": "en-us",
+      "createdAt": "2026-12-08 17:44:05.424"
+    },
+    {
+      "contentId": 4556,
+      "title": "Webb�s Near-infrared View Highlights Heavyweight Stars",
+      "summaryLen": 0,
+      "originalPublishedAt": "2026-12-08 17:39:48.000",
+      "sourceTimeText": "Tue, 08 Dec 2026 17:39:48 +0000",
+      "editorialStatus": "DISCOVERED",
+      "verificationStatus": "UNVERIFIED",
+      "contentType": "NEWS_ARTICLE",
+      "language": "en-us",
+      "createdAt": "2026-12-08 18:44:07.629"
+    },
+    {
+      "contentId": 4766,
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "summaryLen": 0,
+      "originalPublishedAt": "2026-12-08 21:00:31.000",
+      "sourceTimeText": "Tue, 08 Dec 2026 21:00:31 +0000",
+      "editorialStatus": "DISCOVERED",
+      "verificationStatus": "UNVERIFIED",
+      "contentType": "NEWS_ARTICLE",
+      "language": "en-us",
+      "createdAt": "2026-12-08 21:44:15.119"
+    },
+    {
+      "contentId": 4824,
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "summaryLen": 0,
+      "originalPublishedAt": "2026-12-08 22:09:10.000",
+      "sourceTimeText": "Tue, 08 Dec 2026 22:09:10 +0000",
+      "editorialStatus": "DISCOVERED",
+      "verificationStatus": "UNVERIFIED",
+      "contentType": "NEWS_ARTICLE",
+      "language": "en-us",
+      "createdAt": "2026-12-08 22:44:13.837"
+    }
+  ],
+  "snapshotStats": {
+    "rows": 78,
+    "distinctContentIds": 10,
+    "distinctDigests": 17,
+    "minCreatedAt": "2026-12-07 12:43:47.284",
+    "maxCreatedAt": "2026-12-09 03:44:12.428"
+  },
+  "perContent": {
+    "2699": {
+      "snapshots": 9,
+      "distinctDigests": 1,
+      "textLenRange": [
+        555,
+        555
+      ],
+      "htmlLenRange": [
+        3144,
+        3145
+      ],
+      "firstSeen": "2026-12-07 12:43:47.284",
+      "lastSeen": "2026-12-07 20:43:51.885"
+    },
+    "2700": {
+      "snapshots": 9,
+      "distinctDigests": 1,
+      "textLenRange": [
+        2076,
+        2076
+      ],
+      "htmlLenRange": [
+        8973,
+        8973
+      ],
+      "firstSeen": "2026-12-07 12:43:47.300",
+      "lastSeen": "2026-12-07 20:43:51.900"
+    },
+    "2701": {
+      "snapshots": 6,
+      "distinctDigests": 6,
+      "textLenRange": [
+        6712,
+        6738
+      ],
+      "htmlLenRange": [
+        42375,
+        42419
+      ],
+      "firstSeen": "2026-12-07 12:43:47.322",
+      "lastSeen": "2026-12-07 17:43:50.594"
+    },
+    "2864": {
+      "snapshots": 6,
+      "distinctDigests": 2,
+      "textLenRange": [
+        1966,
+        1966
+      ],
+      "htmlLenRange": [
+        6199,
+        6220
+      ],
+      "firstSeen": "2026-12-07 15:43:48.130",
+      "lastSeen": "2026-12-07 20:43:51.820"
+    },
+    "3269": {
+      "snapshots": 17,
+      "distinctDigests": 1,
+      "textLenRange": [
+        14292,
+        14292
+      ],
+      "htmlLenRange": [
+        38339,
+        38361
+      ],
+      "firstSeen": "2026-12-07 21:43:53.061",
+      "lastSeen": "2026-12-08 18:44:07.795"
+    },
+    "3409": {
+      "snapshots": 15,
+      "distinctDigests": 1,
+      "textLenRange": [
+        931,
+        931
+      ],
+      "htmlLenRange": [
+        3751,
+        3773
+      ],
+      "firstSeen": "2026-12-07 23:43:53.991",
+      "lastSeen": "2026-12-08 18:44:07.773"
+    },
+    "4472": {
+      "snapshots": 2,
+      "distinctDigests": 2,
+      "textLenRange": [
+        7989,
+        7989
+      ],
+      "htmlLenRange": [
+        40813,
+        40835
+      ],
+      "firstSeen": "2026-12-08 17:44:05.433",
+      "lastSeen": "2026-12-08 18:44:07.684"
+    },
+    "4556": {
+      "snapshots": 1,
+      "distinctDigests": 1,
+      "textLenRange": [
+        621,
+        621
+      ],
+      "htmlLenRange": [
+        3253,
+        3253
+      ],
+      "firstSeen": "2026-12-08 18:44:07.654",
+      "lastSeen": "2026-12-08 18:44:07.654"
+    },
+    "4766": {
+      "snapshots": 7,
+      "distinctDigests": 1,
+      "textLenRange": [
+        3425,
+        3425
+      ],
+      "htmlLenRange": [
+        10872,
+        10894
+      ],
+      "firstSeen": "2026-12-08 21:44:15.124",
+      "lastSeen": "2026-12-09 03:44:12.428"
+    },
+    "4824": {
+      "snapshots": 6,
+      "distinctDigests": 1,
+      "textLenRange": [
+        4863,
+        4863
+      ],
+      "htmlLenRange": [
+        12060,
+        12081
+      ],
+      "firstSeen": "2026-12-08 22:44:13.841",
+      "lastSeen": "2026-12-09 03:44:12.399"
+    }
+  },
+  "dedup": {
+    "rule": "canonical URL exact key; per (content_id, ingestion_run) append-only snapshot",
+    "totalSnapshots": 78,
+    "distinctCanonicalUrls": 10,
+    "contentRows": 10,
+    "interpretation": "78 snapshots are NOT 78 articles: they are repeated observations of 10 canonical URLs across hourly runs. Exact-key dedup keeps 10 content identities.",
+    "reObservation": true,
+    "digestStability": "Most contents keep one content_sha256 across many runs; a few show feed-side micro changes (e.g. 2701 text 6712->6738 with different digests) while canonical URL stays the same -> UPDATED, not NEW."
+  },
+  "nearTitlePairs": [
+    {
+      "a": 3269,
+      "b": 3409,
+      "aTitle": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "bTitle": "NASA's Roman Space Telescope First Images Revealed",
+      "aUrl": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "bUrl": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "aAt": "2026-12-07 20:37:09.000",
+      "bAt": "2026-12-07 23:12:16.000",
+      "sameUrl": false,
+      "titleSimilarityHeuristic": "high lexical overlap (Roman/first images; Italy/moon base)",
+      "exactAssociationKeyExists": false,
+      "decision": "NOT MERGED. Different canonical URLs, no shared first-party document id, no shared event id. Marked as POSSIBLE_RELATED / AMBIGUOUS for human or primary-material confirmation.",
+      "classification": "SUPPORTED_UNCONFIRMED (association hypothesis)"
+    },
+    {
+      "a": 2700,
+      "b": 4824,
+      "aTitle": "NASA, Italy to Provide Update on Moon Base Plans",
+      "bTitle": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "aUrl": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "bUrl": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "aAt": "2026-12-04 15:22:27.000",
+      "bAt": "2026-12-08 22:09:10.000",
+      "sameUrl": false,
+      "titleSimilarityHeuristic": "high lexical overlap (Roman/first images; Italy/moon base)",
+      "exactAssociationKeyExists": false,
+      "decision": "NOT MERGED. Different canonical URLs, no shared first-party document id, no shared event id. Marked as POSSIBLE_RELATED / AMBIGUOUS for human or primary-material confirmation.",
+      "classification": "SUPPORTED_UNCONFIRMED (association hypothesis)"
+    }
+  ],
+  "sourceIndependence": {
+    "hosts": {
+      "www.nasa.gov": 10
+    },
+    "publishers": "NASA (single official publisher) for all 10 rows",
+    "independentSourceCount": 1,
+    "reprintChainPresent": false,
+    "note": "No cross-publisher reprint chain exists in this real increment. All rows come from one feed of one publisher; the 78 evidence rows are ORIGINAL_SOURCE rows for the SAME URLs across runs, NOT independent corroboration."
+  },
+  "reprintChainDiscrimination": {
+    "status": "NOT_EXERCISED_ON_REAL_DATA",
+    "reason": "the real incremental batch contains no cross-publisher coverage of the same event; cannot be simulated without fabricating data."
+  },
+  "factCheck": [
+    {
+      "claim": "Between 2026-12-07 12:43 and 2026-12-08 22:44, source 2 produced 10 distinct content rows (3 previously known + 7 new canonical URLs).",
+      "class": "CONFIRMED",
+      "grade": "E3",
+      "sources": [
+        "runtime_probe 48224951997 / SELECT t_content_source_url, t_content_item"
+      ]
+    },
+    {
+      "claim": "78 extraction snapshots and 78 ORIGINAL_SOURCE evidence rows exist for these 10 content identities.",
+      "class": "CONFIRMED",
+      "grade": "E3",
+      "sources": [
+        "runtime_probe 48224951997 / SELECT t_content_extraction, t_content_source_evidence"
+      ]
+    },
+    {
+      "claim": "35 PARTIAL/HOST_NOT_APPROVED runs and 5 SUCCEEDED/NOT_MODIFIED runs occurred since the drill; REDIRECT_BLOCKED_301 total 114 with 0 after the drill.",
+      "class": "CONFIRMED",
+      "grade": "E3",
+      "sources": [
+        "runtime_probe 48224951997 / SELECT t_ingestion_run"
+      ]
+    },
+    {
+      "claim": "Content 3269 and 3409 are the same event because both mention Roman Space Telescope first images.",
+      "class": "SUPPORTED_UNCONFIRMED (association hypothesis)",
+      "grade": "E1",
+      "sources": [
+        "two real titles + two different canonical URLs"
+      ],
+      "uncertainty": "No shared primary document id, no shared event id; titles alone are not an identity key."
+    },
+    {
+      "claim": "Content 2700 and 4824 are the same story continuing over four days.",
+      "class": "INFERENCE",
+      "grade": "E1",
+      "sources": [
+        "two real titles + timestamps"
+      ],
+      "uncertainty": "Different URLs, different wording (update vs partnership to build habitat); may be a follow-up or a separate announcement."
+    },
+    {
+      "claim": "All 10 rows are body-quality-verified publisher full articles.",
+      "class": "UNSUPPORTED",
+      "grade": "E0",
+      "sources": [
+        "FEED_CONTENT/OK snapshots only"
+      ],
+      "uncertainty": "verification_status=UNVERIFIED, editorial_status=DISCOVERED, summary length 0, text_reuse/media_reuse UNKNOWN; FEED_CONTENT means feed-supplied body, not publisher full article."
+    }
+  ],
+  "editorial": {
+    "produce": true,
+    "form": "industry_analysis",
+    "reason": "Real incremental data gives a genuinely new, verifiable finding: 78 snapshots/evidence rows collapse to 10 canonical identities, and 2 near-title pairs must NOT be merged without an exact key. That is information a plain news summary would not surface.",
+    "candidateSelected": "incremental integrity / event-correlation discipline on NASA feed, not a single news recap"
+  }
+}
