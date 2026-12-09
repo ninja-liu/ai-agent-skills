@@ -1,0 +1,28 @@
+{
+  "sampledUtc": "2026-12-09T05:15:45.045198+00:00",
+  "edge": true,
+  "url": "file:///D:/workspace/opensource/ai-agent-skills/docs/editorial-output/preview-20261209.html",
+  "dom": {
+    "rc": 0,
+    "bytes": 21397,
+    "errTail": "east one task provided by a primary task provider. If a \"Renderer\" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/40528867.",
+    "hasDoctype": true,
+    "a3ActiveByDefault": true,
+    "a1NotActive": true,
+    "threeArticles": true,
+    "noDuplicateBody": true,
+    "polViewVisible": true,
+    "rawViewHidden": true,
+    "titlePresent": true,
+    "draftOnly": true,
+    "gradePills": 27,
+    "noExternalResource": true
+  },
+  "screenshot": {
+    "rc": 0,
+    "exists": true,
+    "bytes": 261632,
+    "path": "D:\\workspace\\company items\\media-operator\\.dispatch\\tmp\\gavi-ro-check\\2231_preview.png",
+    "errTail": "repro steps, please file a new bug and tag it as a dependency of crbug.com/40528867.\n261632 bytes written to file D:\\workspace\\company items\\media-operator\\.dispatch\\tmp\\gavi-ro-check\\2231_preview.png"
+  }
+}
