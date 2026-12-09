@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "releases": [
+    {
+      "skill": "global-av-insider-chief-editor",
+      "version": "1.0.0",
+      "package": "global-av-insider-chief-editor-1.0.0.zip",
+      "package_sha256": "048ed5d292ce046a26dc14d6282bd9431f5580f4084b082395c82e84191a0634",
+      "source_sha256": "ec49d4f091d0be4301caea9183be8b5c9e72805332fbbed29159c70b2317bb0b",
+      "source_commit": "7ddbaf0a2a934d41e28ac142360f34cc5038c94d",
+      "built_at_utc": "2026-12-09T03:20:25Z",
+      "file_count": 11,
+      "official_spec": "https://open.workbuddy.cn/docs/skill",
+      "platform_upload": "NOT_PERFORMED"
+    }
+  ],
+  "last_updated_utc": "2026-12-09T03:20:25Z"
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "sampledUtc": "2026-12-09T03:20:56.471600+00:00",
+  "officialSpec": {
+    "schema_version": 1,
+    "source_url": "https://open.workbuddy.cn/docs/skill",
+    "verified_at_utc": "2026-12-09T03:10:00Z",
+    "verification_method": "read twice via web_fetch; both fetches returned identical content",
+    "required_frontmatter_fields": [
+      "name",
+      "display_name",
+      "display_name_en",
+      "description",
+      "description_zh",
+      "description_en",
+      "version",
+      "author"
+    ],
+    "optional_frontmatter_fields": [
+      "allowed-tools",
+      "examples_zh",
+      "examples_en"
+    ],
+    "field_notes": {
+      "name": "技能标识",
+      "display_name": "市场中文展示名称",
+      "display_name_en": "市场英文展示名称",
+      "description": "写清用途和触发词",
+      "description_zh": "简短中文介绍，详情页展示",
+      "description_en": "简短英文介绍，详情页展示",
+      "version": "版本号，官方示例 1.0.0",
+      "author": "合作方名称",
+      "allowed-tools": "工具白名单，逗号分隔（可选）",
+      "examples_zh": "中文使用案例列表（可选）",
+      "examples_en": "英文使用案例列表（可选）"
+    },
+    "zip_layout": {
+      "required_top_level_dir": "{skill-name}/",
+      "skill_md_path": "{skill-name}/SKILL.md",
+      "note": "官方基础结构图为 {skill-name}/ 下直接放 SKILL.md 与子资源目录；不得把 SKILL.md 放在 ZIP 根、也不得再套一层父目录。",
+      "allowed_subdirs": [
+        "references",
+        "scripts",
+        "templates"
+      ],
+      "assets_supported": false,
+      "assets_note": "官方只列出 references / scripts / templates 三类子目录，未列出 assets。打包器将 assets/ 重映射到 templates/ 并改写引用。"
+    },
+    "reference_syntax": {
+      "official": "@references/xxx.md",
+      "note": "官方明确：在 SKILL.md 中通过 @references/xxx.md 引用参考资料。",
+      "backtick_paths_supported": false
+    },
+    "scripts_invoke": {
+      "official": "AI 通过 Bash 工具执行；在 SKILL.md 中声明调用命令和参数",
+      "note": "打包器保留 scripts/ 中的脚本，并把 SKILL.md 中的路径引用写成可调用命令形式。"
+    },
+    "limits": {
+      "file_size_max": null,
+      "zip_size_max": null,
+      "directory_depth_max": null,
+      "extension_restrictions": null,
+      "status": "NOT_SPECIFIED_ON_THIS_PAGE",
+      "note": "官方该页未给出文件大小、ZIP 大小、目录层级或扩展名的数值限制。不可把自设护栏冒充官方规定；打包器只设保守的本地护栏并在报告中标注为本地约束。"
+    },
+    "parse_failure_guidance": "官方说明：提交 zip 包后解析失败可参考【技能基础结构】【子资源目录说明】定位，仍无法定位可联系运营 openworkbuddy@tencent.com。",
+    "not_verified": [
+      "真实开放平台上传与解析（本任务无上传权限）",
+      "平台实际提供的 Bash/Python 运行时版本",
+      "allowed-tools 白名单的具体取值与生效方式",
+      "官方未列出的字段或目录是否会被静默忽略"
+    ]
+  },
+  "package": {
+    "name": "global-av-insider-chief-editor-1.0.0.zip",
+    "version": "1.0.0",
+    "path": "dist/workbuddy/global-av-insider-chief-editor-1.0.0.zip",
+    "bytes": 32944,
+    "sha256": "048ed5d292ce046a26dc14d6282bd9431f5580f4084b082395c82e84191a0634",
+    "fileCount": 11,
+    "files": [
+      "SKILL.md",
+      "references/daily-workflow.md",
+      "references/editorial-policy.md",
+      "references/fact-checking.md",
+      "references/host-project-adapter.md",
+      "references/investigation-method.md",
+      "references/publishing-policy.md",
+      "references/topic-scoring.md",
+      "references/writing-style.md",
+      "scripts/dry_run.py",
+      "templates/dry-run-fixture.json"
+    ]
+  },
+  "checks": {
+    "precheck": "11/11 pass, 0 errors, 0 warnings",
+    "postBuildVerify": "0 errors",
+    "offlineTestSuite": "43 passed, 0 failed",
+    "unzipAudit": "0 private/host/secret leaks, 0 dangling refs, all @references resolve",
+    "verifyOnly": "0 errors",
+    "pyCompile": "4/4 rc=0",
+    "jsonValid": "4/4 true",
+    "existingSkillValidator": "9 pass / 0 fail",
+    "existingDryRunSelfTest": "PASS"
+  },
+  "platform": {
+    "uploaded": false,
+    "parseVerified": false,
+    "publishExecuted": false,
+    "notVerified": [
+      "真实开放平台上传与解析（本任务无上传权限）",
+      "平台实际提供的 Bash/Python 运行时版本",
+      "allowed-tools 白名单的具体取值与生效方式",
+      "官方未列出的字段或目录是否会被静默忽略"
+    ]
+  },
+  "boundaries": {
+    "noUpload": true,
+    "noPublish": true,
+    "noPaidApi": true,
+    "noNetworkSideEffects": true,
+    "noSourceSkillModified": true,
+    "distIsGitignored": true
+  }
+}

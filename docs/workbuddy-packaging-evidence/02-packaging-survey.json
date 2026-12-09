@@ -1,0 +1,295 @@
+{
+  "sampledUtc": "2026-12-09T03:08:38.799837+00:00",
+  "python": "3.12.7",
+  "pyyamlAvailable": true,
+  "git": {
+    "branch": {
+      "rc": 0,
+      "out": "main",
+      "err": ""
+    },
+    "head": {
+      "rc": 0,
+      "out": "7ddbaf0a2a934d41e28ac142360f34cc5038c94d",
+      "err": ""
+    },
+    "status": {
+      "rc": 0,
+      "out": "",
+      "err": ""
+    },
+    "log": {
+      "rc": 0,
+      "out": "7ddbaf0 fix: make skill validator portable to installed copies\ncf3989c feat: add global-av-insider-chief-editor skill\n38184ea ui-humanize and ui-humanize-pro",
+      "err": ""
+    }
+  },
+  "topLevel": [
+    ".git",
+    ".gitignore",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "README.md",
+    "agents",
+    "skills"
+  ],
+  "rootScriptsExists": false,
+  "distExists": false,
+  "gitignore": "# Dependencies\nnode_modules/\n__pycache__/\n*.pyc\n.python-version\n\n# Build outputs\ndist/\nbuild/\ntarget/\n\n# Editor / OS\n.DS_Store\nThumbs.db\n.idea/\n.vscode/\n*.log\n\n# Local env\n.env\n.env.local\n",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 188
+    },
+    {
+      "path": "agents/README.md",
+      "bytes": 310
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1609
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1066
+    },
+    {
+      "path": "README.md",
+      "bytes": 5415
+    },
+    {
+      "path": "skills/global-av-insider-chief-editor/assets/dry-run-fixture.json",
+      "bytes": 5273
+    },
+    {
+      "path": "skills/global-av-insider-chief-editor/references/daily-workflow.md",
+      "bytes": 4040
+    },
+    {
+      "path": "skills/global-av-insider-chief-editor/references/editorial-policy.md",
+      "bytes": 4596
+    },
+    {
+      "path": "skills/global-av-insider-chief-editor/references/fact-checking.md",
+      "bytes": 3930
+    },
+    {
+      "path": "skills/global-av-insider-chief-editor/references/global-av-insider-adapter.md",
+      "bytes": 8822
+    },
+    {
+      "path": "skills/global-av-insider-chief-editor/references/investigation-method.md",
+      "bytes": 4531
+    },
+    {
+      "path": "skills/global-av-insider-chief-editor/references/publishing-policy.md",
+      "bytes": 3773
+    },
+    {
+      "path": "skills/global-av-insider-chief-editor/references/topic-scoring.md",
+      "bytes": 3622
+    },
+    {
+      "path": "skills/global-av-insider-chief-editor/references/writing-style.md",
+      "bytes": 3931
+    },
+    {
+      "path": "skills/global-av-insider-chief-editor/scripts/dry_run.py",
+      "bytes": 13180
+    },
+    {
+      "path": "skills/global-av-insider-chief-editor/scripts/validate_skill.py",
+      "bytes": 5641
+    },
+    {
+      "path": "skills/global-av-insider-chief-editor/SKILL.md",
+      "bytes": 10394
+    },
+    {
+      "path": "skills/TEMPLATE.md",
+      "bytes": 700
+    },
+    {
+      "path": "skills/ui-humanize/assets/design-tokens.md",
+      "bytes": 2195
+    },
+    {
+      "path": "skills/ui-humanize/references/platforms.md",
+      "bytes": 5226
+    },
+    {
+      "path": "skills/ui-humanize/references/signals.md",
+      "bytes": 3228
+    },
+    {
+      "path": "skills/ui-humanize/scripts/scan_ai_signals.py",
+      "bytes": 3593
+    },
+    {
+      "path": "skills/ui-humanize/SKILL.md",
+      "bytes": 5060
+    },
+    {
+      "path": "skills/ui-humanize-pro/assets/design-tokens.md",
+      "bytes": 2195
+    },
+    {
+      "path": "skills/ui-humanize-pro/NOTICE.md",
+      "bytes": 2226
+    },
+    {
+      "path": "skills/ui-humanize-pro/references/anti-slop.md",
+      "bytes": 9146
+    },
+    {
+      "path": "skills/ui-humanize-pro/references/dials.md",
+      "bytes": 3545
+    },
+    {
+      "path": "skills/ui-humanize-pro/references/intent.md",
+      "bytes": 2795
+    },
+    {
+      "path": "skills/ui-humanize-pro/references/macrostructures.md",
+      "bytes": 6875
+    },
+    {
+      "path": "skills/ui-humanize-pro/references/motion.md",
+      "bytes": 5311
+    },
+    {
+      "path": "skills/ui-humanize-pro/references/perceptual-defaults.md",
+      "bytes": 3238
+    },
+    {
+      "path": "skills/ui-humanize-pro/references/platforms.md",
+      "bytes": 6165
+    },
+    {
+      "path": "skills/ui-humanize-pro/references/slop-test.md",
+      "bytes": 17108
+    },
+    {
+      "path": "skills/ui-humanize-pro/scripts/scan_ai_signals.py",
+      "bytes": 5716
+    },
+    {
+      "path": "skills/ui-humanize-pro/SKILL.md",
+      "bytes": 8298
+    }
+  ],
+  "skill": {
+    "frontmatter": "name: global-av-insider-chief-editor\ndescription: \"Chief editor and global intelligence analyst workflow for discovering global hot topics, verifying facts, investigating events, analyzing an industry, and producing publication-ready drafts. Use when an agent is asked to run a news/intelligence discovery cycle, scan global or industry signals, score candidate topics, de-duplicate and correlate events across sources, do multi-source investigation, fact-check claims, write a commentary / deep dive / industry analysis / report reading, or produce drafts and publishing recommendations. Triggers: 全球热点扫描, 选题评估, 深度调查, 事实核验, 行业分析, 新闻评论, 每日情报, chief editor, news hunting, Pro AV industry. Applies generically; when the target project is GLOBAL AV INSIDER, load references/global-av-insider-adapter.md. First stage produces investigation results and DRAFTS ONLY - never auto-publish, never call paid AI",
+    "frontmatterKeys": [
+      "name",
+      "description"
+    ],
+    "atReferenceSyntax": false,
+    "backtickReferences": [
+      "references/global-av-insider-adapter.md",
+      "references/daily-workflow.md",
+      "references/topic-scoring.md",
+      "references/investigation-method.md",
+      "references/investigation-method.md",
+      "references/fact-checking.md",
+      "references/editorial-policy.md",
+      "references/writing-style.md",
+      "references/publishing-policy.md",
+      "assets/dry-run-fixture.json",
+      "references/editorial-policy.md",
+      "references/topic-scoring.md",
+      "references/investigation-method.md",
+      "references/fact-checking.md",
+      "references/writing-style.md",
+      "references/publishing-policy.md",
+      "references/daily-workflow.md",
+      "references/global-av-insider-adapter.md",
+      "assets/dry-run-fixture.json",
+      "scripts/validate_skill.py"
+    ],
+    "lines": 117,
+    "subdirs": [
+      "assets",
+      "references",
+      "scripts"
+    ]
+  },
+  "sourceScan": {
+    "windowsAbsPath": {
+      "count": 15,
+      "sample": [
+        {
+          "file": "assets/dry-run-fixture.json",
+          "line": 16,
+          "match": "s://example.invalid/sim/standard-draft"
+        },
+        {
+          "file": "assets/dry-run-fixture.json",
+          "line": 17,
+          "match": "s://example.invalid/sim/standard-draft"
+        },
+        {
+          "file": "assets/dry-run-fixture.json",
+          "line": 28,
+          "match": "s://example.invalid/sim/standard-analysis"
+        },
+        {
+          "file": "assets/dry-run-fixture.json",
+          "line": 29,
+          "match": "s://example.invalid/sim/standard-draft"
+        },
+        {
+          "file": "assets/dry-run-fixture.json",
+          "line": 40,
+          "match": "s://example.invalid/sim/forum-rumor"
+        },
+        {
+          "file": "assets/dry-run-fixture.json",
+          "line": 41,
+          "match": "s://example.invalid/sim/forum-rumor"
+        },
+        {
+          "file": "assets/dry-run-fixture.json",
+          "line": 52,
+          "match": "s://example.invalid/sim/old-event"
+        },
+        {
+          "file": "assets/dry-run-fixture.json",
+          "line": 53,
+          "match": "s://example.invalid/sim/old-event"
+        }
+      ]
+    },
+    "posixAbsPath": {
+      "count": 0,
+      "sample": []
+    },
+    "privateRepo": {
+      "count": 1,
+      "sample": [
+        {
+          "file": "references/global-av-insider-adapter.md",
+          "line": 13,
+          "match": "github.com/ninja-liu/engineering-knowledge-base"
+        }
+      ]
+    },
+    "secretLike": {
+      "count": 0,
+      "sample": []
+    },
+    "localHost": {
+      "count": 0,
+      "sample": []
+    }
+  },
+  "docsMentions": {
+    "README.md": [
+      "> Curated, battle-tested AI agent skills — copy-paste methodologies, scripts & templates for Trae / WorkBuddy / Qoder / Cursor / Doubao. Verified on real projects.",
+      "> 经真实项目验证的 AI Agent 技能合集——可即拷即用的方法论、脚本与模板，供 Trae、WorkBuddy、Qoder、Cursor、豆包 等 agent 直接加载。",
+      "| [global-av-insider-chief-editor](skills/global-av-insider-chief-editor) | **主编与全球情报分析工作流**：全球热点 + Pro AV 产业双层扫描 → 九维选题评分 → 精确事件去重/关联 → 多来源深度调查 → 五级事实核验 → 编辑判断 → 原创分析稿 → 12 项质量审核 ",
+      "# 或 Trae / Qoder / WorkBuddy 的自定义技能目录"
+    ],
+    "CONTRIBUTING.md": []
+  }
+}

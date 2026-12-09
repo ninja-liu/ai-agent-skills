@@ -1,0 +1,70 @@
+{
+  "sampledUtc": "2026-12-09T03:19:21.158255+00:00",
+  "pyCompile": {
+    "scripts/package_workbuddy_skill.py": 0,
+    "scripts/test_package_workbuddy_skill.py": 0,
+    "skills/global-av-insider-chief-editor/scripts/dry_run.py": 0,
+    "skills/global-av-insider-chief-editor/scripts/validate_skill.py": 0
+  },
+  "jsonValid": {
+    "scripts/workbuddy/official-spec.json": true,
+    "scripts/workbuddy/release-ledger.json": true,
+    "skills/global-av-insider-chief-editor/workbuddy.json": true,
+    "skills/global-av-insider-chief-editor/assets/dry-run-fixture.json": true
+  },
+  "selfTest": {
+    "rc": 0,
+    "out": "SELF-TEST PASS: valid accepted; bad version / secret / missing ref / assets/ all rejected"
+  },
+  "checkOnly": {
+    "rc": 0,
+    "out": "{\n  \"skill\": \"D:\\\\workspace\\\\opensource\\\\ai-agent-skills\\\\skills\\\\global-av-insider-chief-editor\",\n  \"check_only\": true,\n  \"precheck\": {\n    \"passed\": 11,\n    \"total\": 11,\n    \"errors\": 0,\n    \"warnings\": []\n  },\n  \"post_verify_errors\": [],\n  \"zip_name\": \"global-av-insider-chief-editor-1.0.0.zip\",\n  \"file_count\": 11\n}"
+  },
+  "rebuild": {
+    "rc": 0,
+    "out": "{\n  \"skill\": \"D:\\\\workspace\\\\opensource\\\\ai-agent-skills\\\\skills\\\\global-av-insider-chief-editor\",\n  \"check_only\": false,\n  \"precheck\": {\n    \"passed\": 11,\n    \"total\": 11,\n    \"errors\": 0,\n    \"warnings\": []\n  },\n  \"post_verify_errors\": [],\n  \"zip_name\": \"global-av-insider-chief-editor-1.0.0.zip\",\n  \"file_count\": 11,\n  \"zip_path\": \"D:\\\\workspace\\\\opensource\\\\ai-agent-skills\\\\dist\\\\workbuddy\\\\global-av-insider-chief-editor-1.0.0.zip\",\n  \"zip_sha256\": \"048ed5d292ce046a26dc14d6282bd9431f5580f4084b082395c82e84191a0634\",\n  \"ledger\": \"1.0.0\"\n}"
+  },
+  "verifyOnly": {
+    "rc": 0,
+    "out": "{\n  \"zip_sha256\": \"048ed5d292ce046a26dc14d6282bd9431f5580f4084b082395c82e84191a0634\",\n  \"entries\": 11,\n  \"errors\": []\n}"
+  },
+  "testSuite": {
+    "rc": 0,
+    "out": "=== WorkBuddy packaging offline test ===\nSELF-TEST PASS: valid accepted; bad version / secret / missing ref / assets/ all rejected\nresult: 43 passed, 0 failed"
+  },
+  "existingSkillValidator": {
+    "rc": 0,
+    "out": "=== validate_skill.py ===\n  PASS frontmatter has exactly name + description\n  PASS name matches directory: global-av-insider-chief-editor\n  PASS description states trigger scenarios\n  PASS SKILL.md line count OK: 117\n  PASS no placeholder text\n  PASS verification section present\n  PASS all 11 referenced resource paths exist\n  PASS 8 references checked\n  PASS README.md registers the skill\nresult: 9 passed, 0 skipped, 0 failed"
+  },
+  "existingDryRun": {
+    "rc": 0,
+    "out": "SELF-TEST PASS: 9 output sections, SIMULATED, no auto-publish, graded facts, information gain, next-run hint, hard gates enforced"
+  },
+  "gitStatus": [
+    "M CONTRIBUTING.md",
+    " M README.md",
+    "?? docs/workbuddy-packaging.md",
+    "?? scripts/package_workbuddy_skill.py",
+    "?? scripts/test_package_workbuddy_skill.py",
+    "?? scripts/workbuddy/official-spec.json",
+    "?? scripts/workbuddy/release-ledger.json",
+    "?? skills/global-av-insider-chief-editor/workbuddy.json",
+    "?? skills/global-av-insider-chief-editor/workbuddy/host-project-adapter.md"
+  ],
+  "distIgnored": true,
+  "zipSha256": "048ed5d292ce046a26dc14d6282bd9431f5580f4084b082395c82e84191a0634",
+  "zipBytes": 32944,
+  "zipEntries": [
+    "global-av-insider-chief-editor/SKILL.md",
+    "global-av-insider-chief-editor/references/daily-workflow.md",
+    "global-av-insider-chief-editor/references/editorial-policy.md",
+    "global-av-insider-chief-editor/references/fact-checking.md",
+    "global-av-insider-chief-editor/references/host-project-adapter.md",
+    "global-av-insider-chief-editor/references/investigation-method.md",
+    "global-av-insider-chief-editor/references/publishing-policy.md",
+    "global-av-insider-chief-editor/references/topic-scoring.md",
+    "global-av-insider-chief-editor/references/writing-style.md",
+    "global-av-insider-chief-editor/scripts/dry_run.py",
+    "global-av-insider-chief-editor/templates/dry-run-fixture.json"
+  ]
+}

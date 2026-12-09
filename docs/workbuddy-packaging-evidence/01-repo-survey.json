@@ -1,0 +1,103 @@
+{
+  "sampledUtc": "2026-12-09T02:50:11.506445+00:00",
+  "skillsRepo": "D:\\workspace\\opensource\\ai-agent-skills",
+  "exists": true,
+  "git": {
+    "branch": {
+      "rc": 0,
+      "out": "main",
+      "err": ""
+    },
+    "head": {
+      "rc": 0,
+      "out": "38184ea7c648b177a52b138a8566dfc01faad44e",
+      "err": ""
+    },
+    "status": {
+      "rc": 0,
+      "out": "",
+      "err": ""
+    },
+    "remote": {
+      "rc": 0,
+      "out": "origin\thttps://github.com/ninja-liu/ai-agent-skills.git (fetch)\norigin\thttps://github.com/ninja-liu/ai-agent-skills.git (push)",
+      "err": ""
+    },
+    "aheadBehind": {
+      "rc": 128,
+      "out": "",
+      "err": "fatal: ambiguous argument 'refs/remotes/origin/HEAD...HEAD': unknown revision or path not in the working tree.\nUse '--' to separate paths from revisions, like this:\n'git <command> [<revision>...] -- [<file>...]'"
+    },
+    "recent": {
+      "rc": 0,
+      "out": "38184ea ui-humanize and ui-humanize-pro",
+      "err": ""
+    }
+  },
+  "topLevel": [
+    ".git",
+    ".gitignore",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "README.md",
+    "agents",
+    "skills"
+  ],
+  "dirs": [
+    "agents",
+    "skills",
+    "skills/ui-humanize",
+    "skills/ui-humanize-pro",
+    "skills/ui-humanize-pro/assets",
+    "skills/ui-humanize-pro/references",
+    "skills/ui-humanize-pro/scripts",
+    "skills/ui-humanize/assets",
+    "skills/ui-humanize/references",
+    "skills/ui-humanize/scripts"
+  ],
+  "fileCount": 23,
+  "files": [
+    ".gitignore",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "README.md",
+    "agents/README.md",
+    "skills/TEMPLATE.md",
+    "skills/ui-humanize-pro/NOTICE.md",
+    "skills/ui-humanize-pro/SKILL.md",
+    "skills/ui-humanize-pro/assets/design-tokens.md",
+    "skills/ui-humanize-pro/references/anti-slop.md",
+    "skills/ui-humanize-pro/references/dials.md",
+    "skills/ui-humanize-pro/references/intent.md",
+    "skills/ui-humanize-pro/references/macrostructures.md",
+    "skills/ui-humanize-pro/references/motion.md",
+    "skills/ui-humanize-pro/references/perceptual-defaults.md",
+    "skills/ui-humanize-pro/references/platforms.md",
+    "skills/ui-humanize-pro/references/slop-test.md",
+    "skills/ui-humanize-pro/scripts/scan_ai_signals.py",
+    "skills/ui-humanize/SKILL.md",
+    "skills/ui-humanize/assets/design-tokens.md",
+    "skills/ui-humanize/references/platforms.md",
+    "skills/ui-humanize/references/signals.md",
+    "skills/ui-humanize/scripts/scan_ai_signals.py"
+  ],
+  "keyDocs": {
+    "README.md": "# AI Agent Skills 开源集\n\n> Curated, battle-tested AI agent skills — copy-paste methodologies, scripts & templates for Trae / WorkBuddy / Qoder / Cursor / Doubao. Verified on real projects.\n\n> 经真实项目验证的 AI Agent 技能合集——可即拷即用的方法论、脚本与模板，供 Trae、WorkBuddy、Qoder、Cursor、豆包 等 agent 直接加载。\n\n## 这是什么\n\n这是一个**持续沉淀**的仓库：把日常开发中验证有效的 agent 技能固化下来，跨 agent、跨项目复用。\n\n- **Skills**：方法论 + 脚本/模板，按 `skills/<name>/SKILL.md` 组织，即拷即用\n- **Agents**：更复杂的多步工作流 / 子 agent 配置（规划中）\n\n## 收录技能\n\n| 技能 | 说明 | 适用端 |\n|---|---|---|\n| [ui-humanize](skills/ui-humanize) | 去除 AI 生成 UI 的「模板味」，注入手作感：扫描 AI 信号 → 品牌令牌 → 视觉替换 → 文案去套话 → 加人味动效 → 验证 | Android / iOS / 微信小程序 / Web |\n| [ui-humanize-pro](skills/ui-humanize-pro) | **完整版综合设计 agent**：整合 hallmark（58 门 slop 测试 + 21 宏观结构 + 21 主题）、taste-skill（三拨盘 + 禁止模式）、ui-ux-pro-max（多端设计情报）、open-design（GSAP 动效 + 跨端规则）、pencilplaybook（感知默认值）。支持设计新页面、去 AI 味改造、UI 审计、动效专项、跨端落地五类工作流 | Android / iOS / 微信小程序 / Web |\n\n## ui-humanize-pro 整合来源\n\n`ui-humanize-pro` 是 5 个开源 UI 设计 skill 的整合产物（提炼与再组织，非逐字复制）。各来源的许可证与授权均允许再分发，详见技能内的 [NOTICE.md](skills/ui-humanize-pro/NOTICE.md)：\n\n| 上游 skill | 许可证 | 吸收内容 |\n|---|---|---|\n| **hallmark** | MIT | 58 门 slop 测试、21 宏观结构、21 主题目录、nav/footer 原型、组件菜谱、token 纪律 |\n| **taste-skill** | MIT | 三拨盘（方差/动效/密度）、brief 意图推断、设计系统映射、AI tells 禁止模式 |\n| **ui-ux-pro-max** | MIT | UX 规则优先级 10 类、四端技术栈要点 |\n| **open-design** | Apache-2.0 | GSAP 动效系列（core/scrolltrigger/timeline）、HIG/Material/WCAG 跨端检查 |\n| **pencilplaybook** | MIT | 感知心理学默认值（触控/对比度/字距/行高/动效时长） |\n| **ui-humanize**（本仓库原创） | MIT | 四端落地差异、AI 味扫描脚本、工作流编排 |\n\n## 快速开始\n\n以 `ui-humanize-pro` 为例，把技能文件夹拷到你使用的 agent 的 skills 目录：\n\n```bash\n# Cursor / Claude Code\ncp -r skills/ui-humanize-pro ~/.cursor/skills/\n# 或 Trae / Qoder / WorkBuddy 的自定义技能目录\ncp -r skills/ui-humanize-pro <你的-agent-技能目录>/\n```\n\nagent 会在用户说「这 UI 一股 AI 味」或要求「设计新页面 / 审计 UI / 加人味动效」时自动触发该技能。\n\n也可以直接调用配套脚本：\n\n```bash\n# 扫描项目里的 AI 味信号（emoji / 冷色 / AI 套话 / 标志字体 / em-dash / 假指标 / 模板渐变）\npython skills/ui-humanize-pro/scripts/scan_ai_signals.py <项目目录>\n```\n\n## 目录结构\n\n```\n├── skills/                    # 技能集合（即拷即用）\n│   ├── ui-humanize/           # 精简版：去 AI 味 + 人味动效\n│   └── ui-humanize-pro/       # 完整版：四端设计 + 反 AI 味综合 agent\n│       ├── SKILL.md           # 触发说明 + 工作流决策树（agent 加载入口）\n│       ├── NOTICE.md          # 整合来源与许可证声明\n│       ├── references/        # 意图推断/三拨盘/反AI味规则/58门slop测试/宏观结构/跨端/动效/感知默认值\n│       ├── assets/            # 品牌令牌模板等\n│       └── scripts/           # 可执行脚本（已验证）\n├── agents/                    # 复杂子 agent / 工作流配方（规划中）\n└── LICENSE\n```\n\n## 如何贡献\n\n欢迎把你验证过的好技能沉淀进来：\n\n1. Fork 本仓库\n2. 在 `skills/<name>/` 下创建技能，结构参考 [ui-humanize](skills/ui-humanize)：\n   - `SKILL.md`：YAML frontmatter（name + description，description 里写清触发场景）+ 工作流\n   - `references/`：详细清单、平台差异等按需加载的资料\n   - `scripts/`：可重复执行的脚本（必须能跑通）\n   - `assets/`：模板、令牌等产出物\n3. 在下方表格登记一行，发 PR\n\n### 技能编写规范\n\n- `SKILL.md` 保持精简（<500 行），详细内容放 references/\n- description 必须写清「何时触发」—— 这是 agent 决定是否加载的唯一依据\n- 脚本必须经过真实运行验证，禁止放没测过的代码\n- 一个技能只解决一类问题，不塞无关内容\n\n## License\n\n[MIT](LICENSE)\n",
+    "CONTRIBUTING.md": "# 贡献指南\n\n感谢你想往这个仓库沉淀技能。请遵循以下流程，确保每个技能开箱即用。\n\n## 新增一个技能\n\n1. **Fork + Clone** 本仓库。\n2. 在 `skills/` 下新建目录 `skills/<your-skill-name>/`。\n3. 使用 [skills/TEMPLATE.md](skills/TEMPLATE.md) 作为起点，创建 `SKILL.md`。\n4. 按需补充 `references/`（详细资料）、`scripts/`（可执行脚本）、`assets/`（模板/令牌）。\n5. 运行技能配套脚本做一次真实验证（脚本必须能跑通）。\n6. 在 `README.md` 的「收录技能」表格登记一行。\n7. 提交 PR。\n\n## SKILL.md 编写规范\n\n- **frontmatter 只有两个字段**：`name` 和 `description`。\n  - `description` 必须写清「何时触发」：具体场景、文件类型、任务类型。这是 agent 决定是否加载技能的唯一依据。\n- **正文用祈使句**，写给另一个 agent 看，不写给人类读者。\n- 保持精简（<500 行），详细清单放 `references/`。\n- 工作流必须有**验证步骤**（构建 / 测试 / 截图），不能只讲怎么做。\n\n## 脚本要求\n\n- 脚本必须**真实运行过**再提交。\n- 用 Python/Bash 等常见语言，声明依赖和用法（`argparse` 或注释）。\n- 考虑跨平台（Windows / macOS / Linux），路径处理要健壮。\n\n## 命名建议\n\n- 技能名小写连字符（如 `ui-humanize`、`pdf-splitter`）。\n- 一个技能只解决一类问题，宁拆勿堆。\n\n## 代码风格\n\n- 仓库保持整洁，不提交临时文件、缓存、`node_modules`。\n- 提交信息用祈使句（如 `feat: add ui-humanize skill`）。\n"
+  },
+  "skillFiles": [
+    {
+      "path": "skills/ui-humanize/SKILL.md",
+      "bytes": 3122,
+      "head": "---\nname: ui-humanize\ndescription: \"Remove 'AI-generated' telltale signs from UI prototypes/apps and add human-crafted micro-interactions. Use when a user says a UI looks 'AI味' / '像AI生成的' / '一股AI味' / too templated / lacks soul, or asks to make a generated UI (from AI Studio, Cursor, v0, Qoder, etc.) feel handcrafted and human. Covers Android (Jetpack Compose), iOS (SwiftUI), WeChat Mini Program (WXML/WXSS), and Web (React/Vue/HTML). Workflow: scan for AI signals -> fix visuals/tokens -> rewrite copy -> add micro-interactions -> verify by build + visual check.\"\n---\n\n# Ui Humanize\n\n去除 AI 生成 UI 的「模板味」，注入手作感。适用 Android / iOS / 微信小程序 / Web 四种端。\n\n## 核心原则\n\nAI 生成 UI 的「AI 味」来自 4 个维度，逐项排查：\n\n1. **视觉签名**：模板化的冷色（灰蓝/靛蓝/紫）、无意义的渐变、统一 scale-95 缩放\n2. **字体**：为\"好看\"引入的 AI 标志性字体（Plus Jakarta Sans 等），而非系统字体\n3. **文案**：emoji 图标、AI 套话（\"猜你喜欢/为你推荐/开启旅程\"）、完美对称的排版\n4. **动效**：千篇一律的淡入淡出，或毫无动效；缺少符合物理直觉的微交互\n\n## 工作流\n\n### S",
+      "hasFrontmatter": true
+    },
+    {
+      "path": "skills/ui-humanize-pro/SKILL.md",
+      "bytes": 4691,
+      "head": "---\nname: ui-humanize-pro\ndescription: \"UI 设计与反 AI 味综合 agent：四端（Android Jetpack Compose / iOS SwiftUI / 微信小程序 / Web React-Vue-HTML）的界面设计、去 AI 味改造、人味动效与 UI 审计。整合 hallmark（58 门 slop 测试 + 21 宏观结构 + 21 主题）、taste-skill（三拨盘 + 禁止模式）、ui-ux-pro-max（多端设计情报）、open-design（GSAP 动效 + HIG/Material/WCAG 跨端规则）、pencilplaybook（感知默认值）。适用于：用户说 UI 有 AI 味/太模板化/没灵魂、要设计新页面或落地页、要改造现有前端、要审计 UI、要加自然动效、要跨端保持一致设计。触发词：去AI味/人味/模板感/humanize/anti-slop/设计新页面/UI审计/加动效/设计系统。\"\n---\n\n# UI Humanize Pro\n\n四端（Android / iOS / 微信小程序 / Web）UI 设计与去 AI 味综合 agent。\n让 AI 生成的界面看起来像「人做的」——反模板、反 AI 套话、注入有物理直觉的微交互。\n\n> 本 skill 是 5 个开源设计 skill 的整合产物，来源与授权见 [NOTICE.md](NOTICE.md)。\n\n## 核心立场\n\nAI 生成 UI 的「AI 味」来自 4 个维度，所有工作流都围绕它们展开：\n\n1. **视觉签名**：模板化冷色（灰蓝/靛蓝/紫）、无意义渐变、无差别 hover scale、AI 标志字体\n2. **结构**：hero→三卡→CTA→footer 的模板节奏、每节一个 eyebrow、对称完美布局\n3. **文案**：emoji 当图标、AI 套话（猜你喜欢/为你推荐/极致/尊享/开启…之旅）、假数字假证言\n4. **动效**：统一 fade-in、无物理直觉、或毫无动效\n\n## 工作流决策树\n\n先判断任务类型",
+      "hasFrontmatter": true
+    }
+  ],
+  "gaviAiIndexLocations": []
+}

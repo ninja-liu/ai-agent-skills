@@ -19,6 +19,24 @@
 | [ui-humanize-pro](skills/ui-humanize-pro) | **完整版综合设计 agent**：整合 hallmark（58 门 slop 测试 + 21 宏观结构 + 21 主题）、taste-skill（三拨盘 + 禁止模式）、ui-ux-pro-max（多端设计情报）、open-design（GSAP 动效 + 跨端规则）、pencilplaybook（感知默认值）。支持设计新页面、去 AI 味改造、UI 审计、动效专项、跨端落地五类工作流 | Android / iOS / 微信小程序 / Web |
 | [global-av-insider-chief-editor](skills/global-av-insider-chief-editor) | **主编与全球情报分析工作流**：全球热点 + Pro AV 产业双层扫描 → 九维选题评分 → 精确事件去重/关联 → 多来源深度调查 → 五级事实核验 → 编辑判断 → 原创分析稿 → 12 项质量审核 → 草稿与发布建议 → 增量进度保存。五种专业视角由单个 Agent 完成；通用方法论与 GLOBAL AV INSIDER 适配分层；第一阶段只产出草稿、不自动发布。含离线模拟与静态校验脚本 | 通用（首个应用场景：GLOBAL AV INSIDER） |
 
+## WorkBuddy 发布打包
+
+本仓库的 SKILL.md 遵循「frontmatter 仅 `name` + `description`」的即拷即用规范；
+WorkBuddy 开放平台要求 8 个必填 frontmatter 字段、一层技能目录 ZIP 与
+`@references/` 引用语法。两者由打包器在**构建时**转换，源码 SKILL.md 不改动。
+
+```bash
+python scripts/package_workbuddy_skill.py --skill skills/<name> --check-only
+python scripts/package_workbuddy_skill.py --skill skills/<name>
+python scripts/test_package_workbuddy_skill.py
+```
+
+生成物在 `dist/workbuddy/<name>-<version>.zip`（该目录被 `.gitignore` 忽略，
+属本地构建产物）。首个验证对象为 `global-av-insider-chief-editor` 1.0.0。
+完整规范、11 项自动检查、版本台账与"未验证平台兼容事项"见
+[docs/workbuddy-packaging.md](docs/workbuddy-packaging.md)。
+本机制**不上传、不提交发布审核、不执行真实发布**。
+
 ## ui-humanize-pro 整合来源
 
 `ui-humanize-pro` 是 5 个开源 UI 设计 skill 的整合产物（提炼与再组织，非逐字复制）。各来源的许可证与授权均允许再分发，详见技能内的 [NOTICE.md](skills/ui-humanize-pro/NOTICE.md)：

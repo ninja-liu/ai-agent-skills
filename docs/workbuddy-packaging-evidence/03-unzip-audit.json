@@ -1,0 +1,121 @@
+{
+  "sampledUtc": "2026-12-09T03:19:32.924300+00:00",
+  "zip": "D:\\workspace\\opensource\\ai-agent-skills\\dist\\workbuddy\\global-av-insider-chief-editor-1.0.0.zip",
+  "zipBytes": 32944,
+  "zipSha256": "048ed5d292ce046a26dc14d6282bd9431f5580f4084b082395c82e84191a0634",
+  "entries": [
+    "global-av-insider-chief-editor/SKILL.md",
+    "global-av-insider-chief-editor/references/daily-workflow.md",
+    "global-av-insider-chief-editor/references/editorial-policy.md",
+    "global-av-insider-chief-editor/references/fact-checking.md",
+    "global-av-insider-chief-editor/references/host-project-adapter.md",
+    "global-av-insider-chief-editor/references/investigation-method.md",
+    "global-av-insider-chief-editor/references/publishing-policy.md",
+    "global-av-insider-chief-editor/references/topic-scoring.md",
+    "global-av-insider-chief-editor/references/writing-style.md",
+    "global-av-insider-chief-editor/scripts/dry_run.py",
+    "global-av-insider-chief-editor/templates/dry-run-fixture.json"
+  ],
+  "entryCount": 11,
+  "allUnderSkillDir": true,
+  "skillMdAtRoot": true,
+  "topLevelDirs": [
+    "references",
+    "scripts",
+    "templates"
+  ],
+  "hasAssetsDir": false,
+  "hasAdapter": false,
+  "hasValidateScript": false,
+  "hasHostAdapter": true,
+  "hasTemplates": true,
+  "frontmatterKeys": [
+    "name",
+    "display_name",
+    "display_name_en",
+    "description",
+    "description_zh",
+    "description_en",
+    "version",
+    "author",
+    "examples_zh",
+    "examples_en"
+  ],
+  "requiredAllPresent": true,
+  "version": "1.0.0",
+  "name": "global-av-insider-chief-editor",
+  "atReferences": [
+    "daily-workflow.md",
+    "editorial-policy.md",
+    "fact-checking.md",
+    "host-project-adapter.md",
+    "investigation-method.md",
+    "publishing-policy.md",
+    "topic-scoring.md",
+    "writing-style.md"
+  ],
+  "atReferencesResolve": {
+    "daily-workflow.md": true,
+    "editorial-policy.md": true,
+    "fact-checking.md": true,
+    "host-project-adapter.md": true,
+    "investigation-method.md": true,
+    "publishing-policy.md": true,
+    "topic-scoring.md": true,
+    "writing-style.md": true
+  },
+  "otherReferences": [
+    "dry-run-fixture.json",
+    "dry_run.py"
+  ],
+  "otherReferencesResolve": {
+    "dry-run-fixture.json": true,
+    "dry_run.py": true
+  },
+  "backtickReferencePathsRemaining": [],
+  "contentLeaks": {
+    "privateRepo": [],
+    "hostPath": [],
+    "projectSpecific": [],
+    "secret": []
+  },
+  "unpackedSelfTest": {
+    "rc": 0,
+    "out": "SELF-TEST PASS: 9 output sections, SIMULATED, no auto-publish, graded facts, information gain, next-run hint, hard gates enforced"
+  },
+  "unpackedDryRun": {
+    "rc": 0,
+    "out": "dry-run result written to D:\\workspace\\company items\\media-operator\\.dispatch\\tmp\\gavi-ro-check\\1991_unpacked_run.json\nSIMULATED=true auto_publish=false drafts=1 candidates=3 events=3"
+  },
+  "unpackedDryRunSummary": {
+    "SIMULATED": true,
+    "candidates": 3,
+    "drafts": 1,
+    "autoPublish": false
+  },
+  "manifest": {
+    "version": "1.0.0",
+    "fileCount": 11,
+    "packageSha256": "048ed5d292ce046a26dc14d6282bd9431f5580f4084b082395c82e84191a0634",
+    "sourceCommit": "7ddbaf0a2a934d41e28ac142360f34cc5038c94d",
+    "checksPassed": 11,
+    "checksTotal": 11,
+    "limitsStatus": "NOT_SPECIFIED_ON_THIS_PAGE",
+    "platformParseVerified": false
+  },
+  "ledger": [
+    {
+      "skill": "global-av-insider-chief-editor",
+      "version": "1.0.0",
+      "package": "global-av-insider-chief-editor-1.0.0.zip",
+      "package_sha256": "048ed5d292ce046a26dc14d6282bd9431f5580f4084b082395c82e84191a0634",
+      "source_sha256": "ec49d4f091d0be4301caea9183be8b5c9e72805332fbbed29159c70b2317bb0b",
+      "source_commit": "7ddbaf0a2a934d41e28ac142360f34cc5038c94d",
+      "built_at_utc": "2026-12-09T03:19:22Z",
+      "file_count": 11,
+      "official_spec": "https://open.workbuddy.cn/docs/skill",
+      "platform_upload": "NOT_PERFORMED"
+    }
+  ],
+  "zipHashMatchesManifest": true
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "name": "global-av-insider-chief-editor",
+  "version": "1.0.0",
+  "display_name": "全球情报主编",
+  "display_name_en": "Global Intelligence Chief Editor",
+  "description": "全球新闻与行业情报的主编工作流：热点发现、九维选题评分、精确事件去重、多来源深度调查、五级事实核验、编辑判断、原创分析稿撰写、质量审核与草稿交付。触发词：全球热点扫描、选题评估、深度调查、事实核验、行业分析、新闻评论、每日情报、chief editor、news hunting、Pro AV industry。默认只产出草稿，不自动发布。",
+  "description_zh": "把一轮全球新闻与专业视听产业情报工作变成可执行、可复核、可增量续跑的主编流程；产出有信息增量的原创分析稿与发布建议。",
+  "description_en": "A reusable chief-editor workflow for global news and industry intelligence: discovery, scoring, investigation, fact-checking, editorial judgement and publication-ready drafts. Drafts only; never auto-publishes.",
+  "author": "ninja-liu / ai-agent-skills",
+  "examples_zh": [
+    "跑一轮每日全球情报扫描，给出候选选题和调查结论",
+    "对这条并购传闻做多来源事实核验并写出行业分析草稿",
+    "把这几篇报道去重合并成事件簇，标出来源矛盾",
+    "按九维标准评估这批选题，说明本轮是否值得产出"
+  ],
+  "examples_en": [
+    "Run a daily global intelligence scan and produce candidate topics",
+    "Fact-check this rumor across sources and draft an industry analysis",
+    "De-duplicate these reports into event clusters and flag contradictions",
+    "Score these topics and explain whether this round should produce anything"
+  ],
+  "exclude_paths": [
+    "references/global-av-insider-adapter.md",
+    "scripts/validate_skill.py"
+  ],
+  "path_remap": {
+    "assets/": "templates/"
+  },
+  "content_rewrites": [
+    {
+      "files": ["scripts/dry_run.py"],
+      "from": "DEFAULT_FIXTURE = SKILL / \"assets\" / \"dry-run-fixture.json\"",
+      "to": "DEFAULT_FIXTURE = SKILL / \"templates\" / \"dry-run-fixture.json\""
+    },
+    {
+      "files": ["references/editorial-policy.md"],
+      "from": "> 通用规范。项目特有的定位、工具与流程见 `global-av-insider-adapter.md`。",
+      "to": "> 通用规范。宿主项目适配方式见 @references/host-project-adapter.md；未获得项目资料时不假定任何私有系统可用。"
+    },
+    {
+      "files": ["references/publishing-policy.md"],
+      "from": "目标项目已有草稿/送审/发布接口时，按 `global-av-insider-adapter.md` 复用其**读接口与草稿结构**，不新建发布链路。接口不存在或不可用时，输出本地草稿文件 + `progress.gaps` 记录缺口，不自行搭建替代服务。",
+      "to": "目标项目已有草稿/送审/发布接口时，按 @references/host-project-adapter.md 复用其**读接口与草稿结构**，不新建发布链路。接口不存在或不可用时，输出本地草稿文件 + `progress.gaps` 记录缺口，不自行搭建替代服务。"
+    }
+  ],
+  "body_replacements": [
+    {
+      "from": "保持 Skill 独立：通用方法论放 `references/`，GLOBAL AV INSIDER 项目特有的定位、工具与工作流**只**放 `references/global-av-insider-adapter.md`。项目能力缺失时记录缺口并使用可行替代方式，不为适配而修改项目核心系统。",
+      "to": "保持 Skill 独立：通用方法论放在 references/。本发布包面向通用 Agent 环境，不假定可访问任何特定项目的私有仓库、内部文档、本地 Agent 或部署接口。项目适配由调用方自行提供资料；能力缺失时记录缺口并使用可行替代方式。"
+    },
+    {
+      "from": "- `references/global-av-insider-adapter.md` — **仅当目标项目是 GLOBAL AV INSIDER 时**读取：AI-INDEX 入口、可复用的采集/抽取/去重/分析/存储/发布能力、RIE 复用方式、结果记录方式与缺口。",
+      "to": "- @references/host-project-adapter.md — **仅当调用方提供了目标项目资料时**读取：如何在不假定私有系统可用性的前提下复用项目已有能力、记录结果并登记缺口。"
+    },
+    {
+      "from": "- `assets/dry-run-fixture.json` — 离线模拟输入样本（显式标记 `SIMULATED`）。",
+      "to": "- templates/dry-run-fixture.json — 离线模拟输入样本（整体显式标记 SIMULATED，不是真实事实）。"
+    },
+    {
+      "from": "- `scripts/validate_skill.py` — Skill 格式与引用路径静态校验。\n",
+      "to": ""
+    },
+    {
+      "from": "把整个技能目录拷到目标 Agent 的 skills 目录（与仓库现有技能一致）：\n\n```bash\ncp -r skills/global-av-insider-chief-editor ~/.cursor/skills/\ncp -r skills/global-av-insider-chief-editor <你的-agent-技能目录>/\n```\n\nAgent 依据 frontmatter 的 `description` 决定是否触发；触发后按「Resources」按需加载 references。第一阶段产物一律是调查结果 + 草稿，不自动对外发布。",
+      "to": "本发布包按 WorkBuddy 开放平台规范组织：ZIP 内一层技能目录，SKILL.md 位于根目录，参考资料在 references/、脚本在 scripts/、模板与样例数据在 templates/。平台依据 YAML frontmatter 决定是否触发；触发后按「Resources」按需加载参考资料。第一阶段产物一律是调查结果 + 草稿，不自动对外发布。"
+    },
+    {
+      "from": "1. `python scripts/validate_skill.py` — 校验 frontmatter 只有 `name`/`description`、正文行数 <500、所有 `references/` 引用路径存在、README 已登记、无占位符残留。\n2. `python scripts/dry_run.py` — 用 `assets/dry-run-fixture.json` 跑一次**完全离线**的模拟调用，产出候选选题、调查证据、事实核验与内容草稿四类结果；不联网、不调用付费 API、不写项目库、不发布。",
+      "to": "1. 通过 Bash 执行 `python scripts/dry_run.py --self-test`，用 templates/dry-run-fixture.json 跑一次**完全离线**的模拟调用自检；不联网、不调用付费 API、不写任何数据库、不发布。若运行环境不提供 Python 或 Bash，跳过脚本自检并改用 SKILL.md 中的人工核查清单，不得因此降低事实核验标准。\n2. 复核模拟输出：每条事实都有来源与证据等级；草稿不是摘要拼接；自动发布恒为 false；进度含下一轮追踪点。"
+    }
+  ],
+  "extra_files": {
+    "workbuddy/host-project-adapter.md": "references/host-project-adapter.md"
+  },
+  "body_append": "## WorkBuddy 平台边界（发布包说明）\n\n- 本包只提供**方法论、参考资料与离线模拟脚本**。它不自带新闻源、数据库、私有仓库访问权、本地 Agent 集群或任何外部 API 凭据。\n- 通用能力（选题评分、事件关联、深度调查、事实核验、编辑判断、写作与质量审核）可直接使用；涉及具体项目工具、私有资料或部署接口时，必须由调用方**自行提供**可访问的信息，并在 progress.gaps 中登记缺失能力，不得假称已读取或已调用。\n- references/ 中的资料用 `@references/<file>` 语法按需加载；scripts/ 中的脚本仅在平台提供 Bash/Python 运行时可用；templates/ 中的 JSON 是完全标 `SIMULATED` 的离线样例，不是真实事实。\n- 涉及具体个人或企业的严重指控、重大争议、未证实爆料必须人工确认。默认 `auto_publish=false`，第一阶段只产出草稿与发布建议。\n- 官方该页未规定 ZIP 大小、目录层级或扩展名的数值上限；本包遵循官方列出的一层技能目录与三类子目录结构，其余护栏为本地保守约束，不代表平台硬性要求。"
+}
