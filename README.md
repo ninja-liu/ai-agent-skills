@@ -1,0 +1,90 @@
+# AI Agent Skills 开源集
+
+> Curated, battle-tested AI agent skills — copy-paste methodologies, scripts & templates for Trae / WorkBuddy / Qoder / Cursor / Doubao. Verified on real projects.
+
+> 经真实项目验证的 AI Agent 技能合集——可即拷即用的方法论、脚本与模板，供 Trae、WorkBuddy、Qoder、Cursor、豆包 等 agent 直接加载。
+
+## 这是什么
+
+这是一个**持续沉淀**的仓库：把日常开发中验证有效的 agent 技能固化下来，跨 agent、跨项目复用。
+
+- **Skills**：方法论 + 脚本/模板，按 `skills/<name>/SKILL.md` 组织，即拷即用
+- **Agents**：更复杂的多步工作流 / 子 agent 配置（规划中）
+
+## 收录技能
+
+| 技能 | 说明 | 适用端 |
+|---|---|---|
+| [ui-humanize](skills/ui-humanize) | 去除 AI 生成 UI 的「模板味」，注入手作感：扫描 AI 信号 → 品牌令牌 → 视觉替换 → 文案去套话 → 加人味动效 → 验证 | Android / iOS / 微信小程序 / Web |
+| [ui-humanize-pro](skills/ui-humanize-pro) | **完整版综合设计 agent**：整合 hallmark（58 门 slop 测试 + 21 宏观结构 + 21 主题）、taste-skill（三拨盘 + 禁止模式）、ui-ux-pro-max（多端设计情报）、open-design（GSAP 动效 + 跨端规则）、pencilplaybook（感知默认值）。支持设计新页面、去 AI 味改造、UI 审计、动效专项、跨端落地五类工作流 | Android / iOS / 微信小程序 / Web |
+
+## ui-humanize-pro 整合来源
+
+`ui-humanize-pro` 是 5 个开源 UI 设计 skill 的整合产物（提炼与再组织，非逐字复制）。各来源的许可证与授权均允许再分发，详见技能内的 [NOTICE.md](skills/ui-humanize-pro/NOTICE.md)：
+
+| 上游 skill | 许可证 | 吸收内容 |
+|---|---|---|
+| **hallmark** | MIT | 58 门 slop 测试、21 宏观结构、21 主题目录、nav/footer 原型、组件菜谱、token 纪律 |
+| **taste-skill** | MIT | 三拨盘（方差/动效/密度）、brief 意图推断、设计系统映射、AI tells 禁止模式 |
+| **ui-ux-pro-max** | MIT | UX 规则优先级 10 类、四端技术栈要点 |
+| **open-design** | Apache-2.0 | GSAP 动效系列（core/scrolltrigger/timeline）、HIG/Material/WCAG 跨端检查 |
+| **pencilplaybook** | MIT | 感知心理学默认值（触控/对比度/字距/行高/动效时长） |
+| **ui-humanize**（本仓库原创） | MIT | 四端落地差异、AI 味扫描脚本、工作流编排 |
+
+## 快速开始
+
+以 `ui-humanize-pro` 为例，把技能文件夹拷到你使用的 agent 的 skills 目录：
+
+```bash
+# Cursor / Claude Code
+cp -r skills/ui-humanize-pro ~/.cursor/skills/
+# 或 Trae / Qoder / WorkBuddy 的自定义技能目录
+cp -r skills/ui-humanize-pro <你的-agent-技能目录>/
+```
+
+agent 会在用户说「这 UI 一股 AI 味」或要求「设计新页面 / 审计 UI / 加人味动效」时自动触发该技能。
+
+也可以直接调用配套脚本：
+
+```bash
+# 扫描项目里的 AI 味信号（emoji / 冷色 / AI 套话 / 标志字体 / em-dash / 假指标 / 模板渐变）
+python skills/ui-humanize-pro/scripts/scan_ai_signals.py <项目目录>
+```
+
+## 目录结构
+
+```
+├── skills/                    # 技能集合（即拷即用）
+│   ├── ui-humanize/           # 精简版：去 AI 味 + 人味动效
+│   └── ui-humanize-pro/       # 完整版：四端设计 + 反 AI 味综合 agent
+│       ├── SKILL.md           # 触发说明 + 工作流决策树（agent 加载入口）
+│       ├── NOTICE.md          # 整合来源与许可证声明
+│       ├── references/        # 意图推断/三拨盘/反AI味规则/58门slop测试/宏观结构/跨端/动效/感知默认值
+│       ├── assets/            # 品牌令牌模板等
+│       └── scripts/           # 可执行脚本（已验证）
+├── agents/                    # 复杂子 agent / 工作流配方（规划中）
+└── LICENSE
+```
+
+## 如何贡献
+
+欢迎把你验证过的好技能沉淀进来：
+
+1. Fork 本仓库
+2. 在 `skills/<name>/` 下创建技能，结构参考 [ui-humanize](skills/ui-humanize)：
+   - `SKILL.md`：YAML frontmatter（name + description，description 里写清触发场景）+ 工作流
+   - `references/`：详细清单、平台差异等按需加载的资料
+   - `scripts/`：可重复执行的脚本（必须能跑通）
+   - `assets/`：模板、令牌等产出物
+3. 在下方表格登记一行，发 PR
+
+### 技能编写规范
+
+- `SKILL.md` 保持精简（<500 行），详细内容放 references/
+- description 必须写清「何时触发」—— 这是 agent 决定是否加载的唯一依据
+- 脚本必须经过真实运行验证，禁止放没测过的代码
+- 一个技能只解决一类问题，不塞无关内容
+
+## License
+
+[MIT](LICENSE)
