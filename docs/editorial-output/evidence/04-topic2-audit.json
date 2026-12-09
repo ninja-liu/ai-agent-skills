@@ -1,0 +1,31 @@
+{
+  "sampledUtc": "2026-12-09T04:44:11.541345+00:00",
+  "checks": {
+    "digest_chars_7260": true,
+    "evidence_paragraph_isolated": true,
+    "F1_in_source": true,
+    "F2_dates_in_source": true,
+    "F3_old_and_new_plans": true,
+    "F4_apology_and_feedback": true,
+    "F5_background_items": true,
+    "three_constraints_distinct": true,
+    "no_full_liberation_claim": true,
+    "doNot_has_full_liberation_guard": true,
+    "enterprise_facts_E2": true,
+    "causal_inference_E1": true,
+    "claimed_primary_gap": true,
+    "duplicate_rejected": true,
+    "no_repeat_of_previous_draft": true,
+    "single_source_count": true,
+    "auto_publish_false": true,
+    "quality_passed": true,
+    "no_new_collection": true,
+    "no_paid_api": true,
+    "no_scheduler": true,
+    "draft_only": true,
+    "facts_all_cited": true,
+    "open_questions_present": true
+  },
+  "allPassed": true,
+  "failed": []
+}
