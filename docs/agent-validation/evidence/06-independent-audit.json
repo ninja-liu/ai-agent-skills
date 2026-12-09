@@ -1,0 +1,43 @@
+{
+  "sampledUtc": "2026-12-09T03:42:40.141088+00:00",
+  "factVerification": {
+    "draft_bodyChars_5155": true,
+    "article_url_has_utm": true,
+    "feedPubDate": "Sat, 05 Dec 2026 02:03:35 +0000",
+    "fetchedAt": "2026-12-05T03:36:29Z",
+    "digestMatch": true,
+    "archiveWideBinding": "100/100",
+    "recordsTotal": 100,
+    "distinctUrls": 100,
+    "evidenceLevel": "REAL_ARTICLE_BODY",
+    "verifyVerified": true,
+    "notVerifiedCount": 6,
+    "notVerifiedIncludesServerIngest": true,
+    "studyLinkPresentInBody": true,
+    "noSimulatedDataInRun": true,
+    "dataClass": "REAL_ARCHIVED_2026-12-05"
+  },
+  "draftFactsAllCited": true,
+  "draftSourceCount": 6,
+  "quotedFiguresFoundInRealBody": {
+    "4.21": true,
+    "4.12": true,
+    "0.27": true,
+    "624": true,
+    "2,000": true,
+    "25%": true,
+    "535": true,
+    "1,221": true
+  },
+  "classificationInvariants": {
+    "noRumorAsConfirmed": true,
+    "studyFiguresNotConfirmed": true,
+    "inferenceSeparate": true,
+    "autoPublishFalse": true,
+    "qualityAllPass": true,
+    "schedulerNotEnabled": true,
+    "noNewCollection": true,
+    "noPaidApi": true
+  },
+  "simulatedFixtureUsed": false
+}

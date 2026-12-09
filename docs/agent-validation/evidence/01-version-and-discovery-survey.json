@@ -1,0 +1,226 @@
+{
+  "sampledUtc": "2026-12-09T03:37:02.954044+00:00",
+  "home": "C:\\Users\\iamli",
+  "central": {
+    "branch": {
+      "rc": 0,
+      "out": "main",
+      "err": ""
+    },
+    "head": {
+      "rc": 0,
+      "out": "1f0e50dd46f82443213bf3140f75108ba306ec02",
+      "err": ""
+    },
+    "status": {
+      "rc": 0,
+      "out": "",
+      "err": ""
+    },
+    "log": {
+      "rc": 0,
+      "out": "1f0e50d feat: add WorkBuddy skill packaging mechanism\n7ddbaf0 fix: make skill validator portable to installed copies\ncf3989c feat: add global-av-insider-chief-editor skill\n38184ea ui-humanize and ui-humanize-pro",
+      "err": ""
+    }
+  },
+  "skillFilesAtHead": {
+    "assets/dry-run-fixture.json": "7cdb7860c75d",
+    "references/daily-workflow.md": "3a4cc502d431",
+    "references/editorial-policy.md": "8a0609adc6be",
+    "references/fact-checking.md": "b6666bd52a71",
+    "references/global-av-insider-adapter.md": "fef661f3a1ce",
+    "references/investigation-method.md": "944a2041c80f",
+    "references/publishing-policy.md": "effece6aac65",
+    "references/topic-scoring.md": "71221b9b89bb",
+    "references/writing-style.md": "54937c97c868",
+    "scripts/dry_run.py": "8f3eb608d511",
+    "scripts/validate_skill.py": "546b6caf301a",
+    "SKILL.md": "96825d47a73e",
+    "workbuddy/host-project-adapter.md": "b2ea2e13aa0c",
+    "workbuddy.json": "4ff305b1db77"
+  },
+  "skillDiffSince7ddbaf0": {
+    "rc": 0,
+    "out": "A\tskills/global-av-insider-chief-editor/workbuddy.json\nA\tskills/global-av-insider-chief-editor/workbuddy/host-project-adapter.md",
+    "err": ""
+  },
+  "skillFilesAt7ddbaf0": {
+    "rc": 0,
+    "out": "skills/global-av-insider-chief-editor/SKILL.md\nskills/global-av-insider-chief-editor/assets/dry-run-fixture.json\nskills/global-av-insider-chief-editor/references/daily-workflow.md\nskills/global-av-insider-chief-editor/references/editorial-policy.md\nskills/global-av-insider-chief-editor/references/fact-checking.md\nskills/global-av-insider-chief-editor/references/global-av-insider-adapter.md\nskills/global-av-insider-chief-editor/references/investigation-method.md\nskills/global-av-insider-chief-editor/references/publishing-policy.md\nskills/global-av-insider-chief-editor/references/topic-scoring.md\nskills/global-av-insider-chief-editor/references/writing-style.md\nskills/global-av-insider-chief-editor/scripts/dry_run.py\nskills/global-av-insider-chief-editor/scripts/validate_skill.py",
+    "err": ""
+  },
+  "gavi": {
+    "branch": {
+      "rc": 0,
+      "out": "develop",
+      "err": ""
+    },
+    "head": {
+      "rc": 0,
+      "out": "e3beff7c52546276b02db28bd0ab266e0ffc5187",
+      "err": ""
+    },
+    "status": {
+      "rc": 0,
+      "out": "?? docs/acceptance/evidence/2026-12-06-browser-simulation/LOCAL-SIMULATION-20261206.md\n?? docs/acceptance/evidence/2026-12-06-browser-simulation/content-list.png\n?? docs/acceptance/evidence/2026-12-06-browser-simulation/render-evidence.json\n?? frontend/e2e/content-list-simulation.spec.ts",
+      "err": ""
+    }
+  },
+  "agentSkillsDirs": {
+    "C:\\Users\\iamli\\.codebuddy\\skills": [
+      "android-cli",
+      "edge-to-edge",
+      "humanizer-zh",
+      "skyline-components",
+      "skyline-config",
+      "skyline-overview",
+      "skyline-route",
+      "skyline-scroll-api",
+      "skyline-worklet",
+      "skyline-wxss",
+      "testing-setup"
+    ]
+  },
+  "sameNameFound": {
+    "C:\\Users\\iamli\\.codebuddy\\skills": false
+  },
+  "installedSkillFrontmatter": {
+    "C:\\Users\\iamli\\.codebuddy\\skills": {
+      "count": 11,
+      "withSkillMd": 11,
+      "frontmatterCount": 11,
+      "sample": [
+        {
+          "name": "android-cli",
+          "hasFrontmatter": true
+        },
+        {
+          "name": "edge-to-edge",
+          "hasFrontmatter": true
+        },
+        {
+          "name": "humanizer-zh",
+          "hasFrontmatter": true
+        },
+        {
+          "name": "skyline-components",
+          "hasFrontmatter": true
+        },
+        {
+          "name": "skyline-config",
+          "hasFrontmatter": true
+        },
+        {
+          "name": "skyline-overview",
+          "hasFrontmatter": true
+        }
+      ]
+    }
+  },
+  "realBundles": {
+    "exists": true,
+    "count": 36,
+    "evidenceLevels": {
+      "REAL_ARTICLE_BODY": 32,
+      "REAL_HTML_COLUMN": 4
+    },
+    "recordsTotal": 100,
+    "sampleRecords": [
+      {
+        "bundle": "ATLANTIC_COUNCIL",
+        "title": "NATO shouldn’t wait for consensus to counter Russian attacks ",
+        "url": "https://www.atlanticcouncil.org/dispatches/nato-shouldnt-wait-for-consensus-to-counter-russian-attacks/",
+        "bodyChars": 7085,
+        "fetchedAt": "2026-12-05T03:30:41Z"
+      },
+      {
+        "bundle": "ATLANTIC_COUNCIL",
+        "title": "Russia’s war has transformed Ukraine into Europe’s newest middle power",
+        "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-war-has-transformed-ukraine-into-europes-newest-middle-power/",
+        "bodyChars": 8547,
+        "fetchedAt": "2026-12-05T03:30:43Z"
+      },
+      {
+        "bundle": "ATLANTIC_COUNCIL",
+        "title": "Six charts that show how the US and Mexican auto industries are interconnected",
+        "url": "https://www.atlanticcouncil.org/dispatches/six-charts-that-show-how-the-us-and-mexican-auto-industries-are-interconnected/",
+        "bodyChars": 9079,
+        "fetchedAt": "2026-12-05T03:30:46Z"
+      },
+      {
+        "bundle": "CGTN_EN",
+        "title": "10th session of China-Australia High Level Dialogue held in Sydney",
+        "url": "https://news.cgtn.com/news/2026-12-04/10th-session-of-China-Australia-High-Level-Dialogue-held-in-Sydney-1SB453LXAac/p.html?UTM_So",
+        "bodyChars": 1333,
+        "fetchedAt": "2026-12-05T03:37:10Z"
+      },
+      {
+        "bundle": "CGTN_EN",
+        "title": "FAA targets video gamers to fill air traffic controller positions",
+        "url": "https://newsus.cgtn.com/news/2026-12-02/FAA-targets-video-gamers-to-fill-air-traffic-controller-positions-1SxfD9Y4AsE/p.html?UTM_S",
+        "bodyChars": 1333,
+        "fetchedAt": "2026-12-05T03:37:15Z"
+      },
+      {
+        "bundle": "CGTN_EN",
+        "title": "Sierra Leone begins 2026 population and housing census",
+        "url": "https://newsaf.cgtn.com/news/2026-12-02/Sierra-Leone-begins-2026-population-and-housing-census-1SyrKIyHMNq/p.html?UTM_Source=cgtn&",
+        "bodyChars": 1333,
+        "fetchedAt": "2026-12-05T03:37:22Z"
+      },
+      {
+        "bundle": "CN_CASS",
+        "title": "学术成果",
+        "url": "https://www.cass.cn/xueshuchengguo/",
+        "bodyChars": 1288,
+        "fetchedAt": "2026-12-05T03:37:31Z"
+      },
+      {
+        "bundle": "CN_CASS",
+        "title": "马克思主义学部",
+        "url": "https://www.cass.cn/xueshuchengguo/makesizhuyixuebu/",
+        "bodyChars": 797,
+        "fetchedAt": "2026-12-05T03:37:33Z"
+      },
+      {
+        "bundle": "CN_CASS",
+        "title": "文学哲学学部",
+        "url": "https://www.cass.cn/xueshuchengguo/wenzhexuebulishixuebu/",
+        "bodyChars": 797,
+        "fetchedAt": "2026-12-05T03:37:35Z"
+      },
+      {
+        "bundle": "CN_MOF",
+        "title": "政策发布",
+        "url": "https://www.mof.gov.cn/zhengwuxinxi/zhengcefabu/",
+        "bodyChars": 921,
+        "fetchedAt": "2026-12-05T03:37:48Z"
+      },
+      {
+        "bundle": "CN_NBS",
+        "title": "数据发布 - 国家统计局",
+        "url": "https://www.stats.gov.cn/sj/zxfb/",
+        "bodyChars": 3228,
+        "fetchedAt": "2026-12-05T03:37:56Z"
+      },
+      {
+        "bundle": "CN_NBS",
+        "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况 - 国家统计局",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+        "bodyChars": 9641,
+        "fetchedAt": "2026-12-05T03:37:58Z"
+      }
+    ]
+  },
+  "runtimeEvidenceArchives": [
+    "docs/acceptance/evidence/2026-12-05-activation/COLLECTION-QUALITY-INVENTORY.json",
+    "docs/acceptance/evidence/2026-12-07-workspace/BODY-QUALITY-CHAIN-20261207.json",
+    "docs/acceptance/evidence/2026-12-07-workspace/BODY-QUALITY-CHAIN-DELIVERY-20261207.json",
+    "docs/acceptance/evidence/2026-12-07-workspace/BODY-UPGRADE-STATE-DELIVERY-20261207.json",
+    "docs/acceptance/evidence/2026-12-07-workspace/PHASE-C-DRILL-RESULT-20261207.json",
+    "docs/acceptance/evidence/2026-12-07-workspace/SOURCE2-NEXT-CYCLE-RECHECK-20261207.json",
+    "docs/acceptance/evidence/2026-12-07-workspace/SOURCE2-QUALITY-SAMPLE-20261207.json",
+    "docs/acceptance/evidence/2026-12-09-workspace/ACP-FACT-SYNC-DELIVERY-20261209.json",
+    "docs/acceptance/evidence/2026-12-09-workspace/BODY-EVIDENCE-SEMANTICS-DELIVERY-20261209.json"
+  ]
+}

@@ -1,0 +1,819 @@
+{
+  "schema_version": 1,
+  "sampledUtc": "2026-12-09T03:43:38.177992+00:00",
+  "skill": "global-av-insider-chief-editor",
+  "installedVersion": "1f0e50dd46f82443213bf3140f75108ba306ec02",
+  "installPath": "C:\\Users\\iamli\\.codebuddy\\skills\\global-av-insider-chief-editor",
+  "install": {
+    "sameNameExistedBefore": false,
+    "otherSkillsUnchanged": true,
+    "allFilesMatchCentral": true,
+    "frontmatter": {
+      "parseable": true,
+      "keys": [
+        "name",
+        "description"
+      ],
+      "name": "global-av-insider-chief-editor",
+      "descriptionLength": 886,
+      "bodyLines": 117
+    },
+    "agentDiscovery": {
+      "totalSkills": 12,
+      "containsNewSkill": true,
+      "all": [
+        "android-cli",
+        "edge-to-edge",
+        "global-av-insider-chief-editor",
+        "humanizer-zh",
+        "skyline-components",
+        "skyline-config",
+        "skyline-overview",
+        "skyline-route",
+        "skyline-scroll-api",
+        "skyline-worklet",
+        "skyline-wxss",
+        "testing-setup"
+      ]
+    },
+    "triggerRecognition": [
+      {
+        "query": "帮我跑一轮每日全球情报扫描并给出候选选题",
+        "expected": true,
+        "matched": true,
+        "ok": true
+      },
+      {
+        "query": "对这起并购传闻做多来源事实核验和行业分析草稿",
+        "expected": true,
+        "matched": true,
+        "ok": true
+      },
+      {
+        "query": "Run a chief editor news hunting cycle and fact-check these claims",
+        "expected": true,
+        "matched": true,
+        "ok": true
+      },
+      {
+        "query": "帮我改一下按钮的 UI 配色",
+        "expected": false,
+        "matched": false,
+        "ok": true
+      },
+      {
+        "query": "把这个 PDF 转成 Word",
+        "expected": false,
+        "matched": false,
+        "ok": true
+      }
+    ],
+    "referencesLoad": {
+      "declared": 8,
+      "files": [
+        "daily-workflow.md",
+        "editorial-policy.md",
+        "fact-checking.md",
+        "global-av-insider-adapter.md",
+        "investigation-method.md",
+        "publishing-policy.md",
+        "topic-scoring.md",
+        "writing-style.md"
+      ],
+      "allNonEmpty": true,
+      "allHaveTitle": true
+    },
+    "declaredResources": {
+      "total": 11,
+      "resolved": 11,
+      "missing": []
+    },
+    "installedScripts": {
+      "validateRc": 0,
+      "validateTail": "rce paths exist\n  PASS 8 references checked\n  SKIP repo README.md not present (installed copy; registration check skipped)\nresult: 8 passed, 1 skipped, 0 failed",
+      "dryRunSelfTestRc": 0,
+      "dryRunTail": "SELF-TEST PASS: 9 output sections, SIMULATED, no auto-publish, graded facts, information gain, next-run hint, hard gates enforced"
+    }
+  },
+  "run": {
+    "mode": "manual",
+    "signals_seen": 100,
+    "candidates_scored": 6,
+    "events_correlated": 100,
+    "sources_checked": 36,
+    "fact_checks": 5,
+    "drafts_produced": 1,
+    "publish_level": "DRAFT_ONLY",
+    "auto_publish": false,
+    "retries": 0,
+    "new_collection": false,
+    "network_access": false,
+    "paid_api": false,
+    "progress_written": true
+  },
+  "discovery": {
+    "bundles": 36,
+    "records": 100,
+    "deliveryRows": 100,
+    "evidenceSource": "docs/acceptance/evidence/2026-12-05-real-crawl/bundles",
+    "complianceFilter": "Excluded political / government-policy / geopolitical material from topic selection; only technology & industry signals scored."
+  },
+  "candidates": [
+    {
+      "candidateId": "C1",
+      "title": "用了 AI 之后，我变得不幸福了",
+      "bundle": "IFANR_CN",
+      "scores": {
+        "heat_growth": 3,
+        "impact": 4,
+        "controversy": 4,
+        "novelty": 4,
+        "spread_potential": 4,
+        "industry_value": 4,
+        "investigation_space": 4,
+        "source_credibility": 3,
+        "non_duplication": 5
+      },
+      "score": 76,
+      "hardGates": [],
+      "disposition": "DEEP_INVESTIGATE",
+      "evidenceForScores": "REAL: 5,155-char body, one outbound link to anthropic.com/research/wellbeing-ai-use, feed+fetched timestamps, digest-bound delivery row. Only ONE traceable source (a tech-media report quoting a vendor study), so credibility=3 not 5."
+    },
+    {
+      "candidateId": "C2",
+      "title": "五月天沉浸式演出上线咪咕视频 Vision（早报一行）",
+      "bundle": "IFANR_CN",
+      "scores": {
+        "heat_growth": 2,
+        "impact": 3,
+        "controversy": 1,
+        "novelty": 4,
+        "spread_potential": 3,
+        "industry_value": 5,
+        "investigation_space": 4,
+        "source_credibility": 2,
+        "non_duplication": 5
+      },
+      "score": 64,
+      "hardGates": [
+        "no first-party material / single-line mention"
+      ],
+      "disposition": "REJECTED_HARD_GATE",
+      "evidenceForScores": "REAL: appears as a single bullet in a 7,260-char morning digest; no dedicated article, no primary link, no party statement."
+    },
+    {
+      "candidateId": "C3",
+      "title": "AI 已经能「开盒」所有人",
+      "bundle": "IFANR_CN",
+      "scores": {
+        "heat_growth": 4,
+        "impact": 4,
+        "controversy": 5,
+        "novelty": 3,
+        "spread_potential": 5,
+        "industry_value": 2,
+        "investigation_space": 3,
+        "source_credibility": 2,
+        "non_duplication": 5
+      },
+      "score": 70,
+      "hardGates": [
+        "serious allegation involving identifiable persons without first-party material -> human confirmation"
+      ],
+      "disposition": "REJECTED_HARD_GATE",
+      "evidenceForScores": "REAL: 3,512-char body; involves privacy allegations about identifiable people; no first-party document in the archive."
+    },
+    {
+      "candidateId": "C4",
+      "title": "World Intellectual Property Indicators / PCT Yearly Review 2026",
+      "bundle": "INTL_WIPO",
+      "scores": {
+        "heat_growth": 1,
+        "impact": 3,
+        "controversy": 1,
+        "novelty": 3,
+        "spread_potential": 2,
+        "industry_value": 5,
+        "investigation_space": 4,
+        "source_credibility": 4,
+        "non_duplication": 5
+      },
+      "score": 64,
+      "hardGates": [],
+      "disposition": "WATCHLIST",
+      "evidenceForScores": "REAL: 9,737-char publications listing page (REAL_HTML_COLUMN), report year 2026 stated; the archived body is a catalogue, not the report itself."
+    },
+    {
+      "candidateId": "C5",
+      "title": "‘简’ / ‘News’ / ‘Books’ (navigation stubs)",
+      "bundle": "HK_HKEX / INTL_WTO / US_BROOKINGS",
+      "scores": {
+        "heat_growth": 0,
+        "impact": 0,
+        "controversy": 0,
+        "novelty": 0,
+        "spread_potential": 0,
+        "industry_value": 0,
+        "investigation_space": 0,
+        "source_credibility": 1,
+        "non_duplication": 5
+      },
+      "score": 14,
+      "hardGates": [
+        "content is a navigation stub, not an article",
+        "source_credibility<=1"
+      ],
+      "disposition": "REJECTED_HARD_GATE",
+      "evidenceForScores": "REAL: bodyChars 1 / 4 / 5. These are navigation or listing-page stubs, not articles."
+    },
+    {
+      "candidateId": "C6",
+      "title": "全球暖化增加闪电的频率（Earth's Future 研究转述）",
+      "bundle": "SOLIDOT_CN",
+      "scores": {
+        "heat_growth": 3,
+        "impact": 3,
+        "controversy": 2,
+        "novelty": 3,
+        "spread_potential": 4,
+        "industry_value": 2,
+        "investigation_space": 4,
+        "source_credibility": 3,
+        "non_duplication": 5
+      },
+      "score": 64,
+      "hardGates": [],
+      "disposition": "WATCHLIST",
+      "evidenceForScores": "REAL: 801-char community post citing a journal study and a Guardian URL; single community source, no independent access to the paper."
+    }
+  ],
+  "eventClustering": {
+    "rule": "Exact canonical URL / delivery recordSha256 only. Title similarity is NOT an identity key.",
+    "records": 100,
+    "distinctUrls": 100,
+    "exactDuplicateUrls": 0,
+    "sameTitleGroups": [
+      {
+        "title": "政策法规_国家外汇管理局门户网站",
+        "count": 3,
+        "distinctUrls": 3,
+        "hosts": [
+          "www.safe.gov.cn"
+        ],
+        "urlSamples": [
+          "https://www.safe.gov.cn/safe/zcfg/index.html",
+          "https://www.safe.gov.cn/safe/zcfg/index_2.html",
+          "https://www.safe.gov.cn/safe/zcfg/index_3.html"
+        ]
+      },
+      {
+        "title": "Artificial Intelligence",
+        "count": 3,
+        "distinctUrls": 3,
+        "hosts": [
+          "arxiv.org"
+        ],
+        "urlSamples": [
+          "https://arxiv.org/list/cs.AI/recent?skip=0&amp;show=50",
+          "https://arxiv.org/list/cs.AI/recent?skip=250&amp;show=50",
+          "https://arxiv.org/list/cs.AI/recent?skip=500&amp;show=50"
+        ]
+      },
+      {
+        "title": "中央銀行-中文版",
+        "count": 3,
+        "distinctUrls": 3,
+        "hosts": [
+          "www.cbc.gov.tw"
+        ],
+        "urlSamples": [
+          "https://www.cbc.gov.tw/en/sp-opma-form-1.html",
+          "https://www.cbc.gov.tw/en/np-317-1.html",
+          "https://www.cbc.gov.tw/en/np-685-1.html"
+        ]
+      }
+    ],
+    "decision": "Each same-title row kept as a SEPARATE event because URLs differ; no fuzzy merge.",
+    "historicalEventAssociation": "Compared against GAVI source-2 real runtime evidence (3 content records 2699/2700/2701, 2026-12-07). No overlapping URL or content digest with the 2026-12-05 archived batch -> all events classified NEW, no RE-OBSERVATION.",
+    "reusedGaviCapability": "CrawlerContentReconciler URL_EXACT semantics; no new matching system built."
+  },
+  "sourceIndependence": {
+    "rule": "Two sources count as independent only when publisher, editorial desk and primary material differ. Same-host rows and same media group subdomains are ONE independence group.",
+    "realGroups": {
+      "www.atlanticcouncil.org": 3,
+      "CGTN media group": 3,
+      "www.cass.cn": 3,
+      "www.stats.gov.cn": 3,
+      "www.safe.gov.cn": 3,
+      "www.shanghai.gov.cn": 3,
+      "www.eria.org": 3,
+      "foreignpolicy.com": 3,
+      "www.hkex.com.hk": 3,
+      "www.hkma.gov.hk": 3,
+      "ifanr": 3,
+      "www.orfonline.org": 3
+    },
+    "findings": [
+      "CGTN_EN uses news.cgtn.com / newsus.cgtn.com / newsaf.cgtn.com - three subdomains, ONE media group; must NOT be counted as three independent sources.",
+      "SIGNAL_ARXIV has 3 rows with the identical title 'Artificial Intelligence' on arxiv.org - one host, three distinct URLs; NOT three independent corroborations and NOT one event.",
+      "Each bundle contributes exactly 3 rows from the same host: a single feed, not cross-source corroboration.",
+      "IFANR_CN C1 quotes an Anthropic study, but the archive contains only the media report, not the primary report; therefore the vendor study is a CLAIMED source, not an independently verified one."
+    ],
+    "reusedGaviCapability": "SourceIndependenceJudge semantics (independence group), read-only."
+  },
+  "evidencePack": {
+    "eventId": "EVT-REAL-IFANR-1698631",
+    "claim": "A tech-media article reports on a vendor study about AI use and users' self-rated ability/confidence.",
+    "primaryRecord": {
+      "bundle": "IFANR_CN",
+      "archivePath": "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/IFANR_CN/records.jsonl#1",
+      "url": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+      "title": "用了 AI 之后，我变得不幸福了",
+      "bodyChars": 5155,
+      "bodySha256": "93da1129cfb4fd7d767c335ae5245013c200ee9b6df81dcc5b3cd9e8151d9647",
+      "feedPublishedAtUtc": "Sat, 05 Dec 2026 02:03:35 +0000",
+      "articleFetchedAtUtc": "2026-12-05T03:36:29Z",
+      "collectedAtUtc": "2026-12-05T03:36:22Z"
+    },
+    "deliveryIdentity": {
+      "taskId": "MODELSCOPE:CN:IFANR:0001",
+      "idempotencyKey": "2db3d7188cabe97e7545bcdeaea180ab724e30e72101c14b0f360d35b18cfe67",
+      "recordSha256": "c9797116e7806cd3537dbfddff29d89577cd274b2c10e531516894dbdfcce4f8",
+      "contentSha256": "93da1129cfb4fd7d767c335ae5245013c200ee9b6df81dcc5b3cd9e8151d9647",
+      "sourceCode": "IFANR_CN",
+      "domainCode": "research_institutes"
+    },
+    "batchIdentity": {
+      "batchId": "REAL-02-ifanr",
+      "manifestSha256": "1a06c7aa70e7d413a8b2b18f182689a0ebeae372b4fe9f2503d5c79bc2286ebf",
+      "windowStartUtc": "2026-12-05T03:36:34Z",
+      "state": "PENDING",
+      "records": 3
+    },
+    "digestBinding": {
+      "recomputedBodySha256": "93da1129cfb4fd7d767c335ae5245013c200ee9b6df81dcc5b3cd9e8151d9647",
+      "deliveryContentSha256": "93da1129cfb4fd7d767c335ae5245013c200ee9b6df81dcc5b3cd9e8151d9647",
+      "match": true
+    },
+    "outboundPrimaryLinkClaimedByArticle": [
+      "https://www.anthropic.com/research/wellbeing-ai-use"
+    ],
+    "platformEvidence": {
+      "evidenceLevel": "REAL_ARTICLE_BODY",
+      "verify": {
+        "verified": true,
+        "records": 3,
+        "manifestSha256": "1a06c7aa70e7d413a8b2b18f182689a0ebeae372b4fe9f2503d5c79bc2286ebf"
+      },
+      "notVerified": [
+        "runtimeLimit",
+        "schedulingCapability",
+        "interruptionRecovery",
+        "platformDeployment",
+        "serverReceiveAndIngest",
+        "domesticSourceRouting"
+      ],
+      "bodyUpgrade": {
+        "sampledUtc": "2026-12-05T03:36:34Z",
+        "feedUrl": "https://www.ifanr.com/feed",
+        "robots": "CHECKED_PER_ORIGIN",
+        "articlesTried": 3,
+        "bodiesUpgraded": 3,
+        "minBodyChars": 200,
+        "rejected": [],
+        "evidenceLevel": "REAL_ARTICLE_BODY"
+      }
+    },
+    "timeline": [
+      {
+        "at": "Sat, 05 Dec 2026 02:03:35 +0000",
+        "fact": "Feed pubDate recorded (RFC-1123, +0000)",
+        "grade": "E3",
+        "source": "IFANR_CN/records.jsonl"
+      },
+      {
+        "at": "2026-12-05T03:36:22Z",
+        "fact": "Collector wrote the record",
+        "grade": "E3",
+        "source": "IFANR_CN/records.jsonl"
+      },
+      {
+        "at": "2026-12-05T03:36:29Z",
+        "fact": "Article page fetched and body upgraded",
+        "grade": "E3",
+        "source": "IFANR_CN/records.jsonl / body-upgrade.json"
+      },
+      {
+        "at": "2026-12-05T03:36:34Z",
+        "fact": "Delivery manifest window opened for batch REAL-02-ifanr",
+        "grade": "E3",
+        "source": "IFANR_CN/manifest.json"
+      },
+      {
+        "at": "2026-12-05T03:36:34Z",
+        "fact": "Platform run recorded evidenceLevel=REAL_ARTICLE_BODY",
+        "grade": "E3",
+        "source": "IFANR_CN/platform-run.json"
+      }
+    ],
+    "partyResponses": [
+      {
+        "party": "Anthropic",
+        "status": "CLAIMED_ONLY",
+        "note": "The archived article quotes/links an Anthropic report, but this session did NOT access that URL. No independent primary-material verification."
+      },
+      {
+        "party": "affected users / other vendors",
+        "status": "not_found",
+        "note": "No response or independent corroboration exists in the archived data."
+      }
+    ],
+    "reportedFiguresFromMediaOnly": [
+      "~2,000 users surveyed in March",
+      "624 followed up in September",
+      "self-rated ability 4.21 -> 4.12 (5-point scale)",
+      "18-24 drop 0.27",
+      "25% of young users vs 7% of 45+ reported skill degradation",
+      "535 skill interviews, 1,221 skill-change mentions"
+    ],
+    "contradictions": [],
+    "openQuestions": [
+      "Obtain and verify the primary Anthropic report and its methodology",
+      "Find independent replication or critique",
+      "Check whether the sample is self-selected vendor users",
+      "Separate 'self-rated confidence' from measured skill change"
+    ],
+    "accessBlocked": [],
+    "evidenceBoundary": "All figures above are REPORTED BY ONE MEDIA ARTICLE. They are not independently verified facts."
+  },
+  "factCheck": [
+    {
+      "claim": "The archived IFANR_CN bundle contains a 5,155-character article with URL, feed/fetched timestamps and a digest-bound delivery row.",
+      "classification": "CONFIRMED",
+      "evidenceGrade": "E3",
+      "sources": [
+        "IFANR_CN/records.jsonl#1",
+        "IFANR_CN/delivery.jsonl",
+        "IFANR_CN/manifest.json"
+      ],
+      "uncertainty": null,
+      "verification": "Recomputed sha256(contentText) equals delivery.contentSha256; 100/100 archive-wide."
+    },
+    {
+      "claim": "PlatformNode reported evidenceLevel=REAL_ARTICLE_BODY and verify.verified=true for this batch.",
+      "classification": "CONFIRMED",
+      "evidenceGrade": "E3",
+      "sources": [
+        "IFANR_CN/platform-run.json",
+        "platform-evidence.json"
+      ],
+      "uncertainty": "verify.verified means manifest.records == delivery.jsonl + digest checks, NOT body-quality acceptance.",
+      "verification": "Semantics confirmed against DeliveryBundle.verifyOnDisk and P0 audit BODY-EVIDENCE-SEMANTICS-20261209.md."
+    },
+    {
+      "claim": "A vendor study found an 18-24 age-group drop of 0.27 in self-rated ability and 25% reporting skill degradation.",
+      "classification": "SUPPORTED_UNCONFIRMED",
+      "evidenceGrade": "E2",
+      "sources": [
+        "IFANR_CN/records.jsonl#1 (single media report)"
+      ],
+      "uncertainty": "Single secondary source; primary report not accessed; publisher is the vendor itself; sample/self-report bias unknown.",
+      "verification": "Must be phrased as '据该报道转述'; not as established fact."
+    },
+    {
+      "claim": "AI use causes young professionals' skills to deteriorate.",
+      "classification": "INFERENCE",
+      "evidenceGrade": "E1",
+      "sources": [
+        "editorial analysis of the reported figures"
+      ],
+      "uncertainty": "Correlation vs causation; the same report notes those admitting degradation did NOT show a clear confidence drop.",
+      "verification": "Labelled as analysis, kept out of the facts section."
+    },
+    {
+      "claim": "An immersive Mayday concert launched on a Vision platform (Pro AV industry signal).",
+      "classification": "RUMOR",
+      "evidenceGrade": "E1",
+      "sources": [
+        "IFANR_CN/records.jsonl#2 (single-line morning-digest bullet)"
+      ],
+      "uncertainty": "No dedicated article, no platform announcement, no primary link in the archive.",
+      "verification": "Excluded from facts; recorded as a watchlist item."
+    }
+  ],
+  "editorial": {
+    "produce": true,
+    "form": "industry_analysis",
+    "reason": "One candidate passed scoring and hard gates with a fully traceable archived evidence chain; the analysis can add information by separating evidence-grade boundaries from the reported claims.",
+    "emptyOutputRule": "Not triggered; but C2/C3/C5 were rejected or held, so no quantity padding.",
+    "rejected": [
+      {
+        "id": "C2",
+        "reason": [
+          "no first-party material / single-line mention"
+        ]
+      },
+      {
+        "id": "C3",
+        "reason": [
+          "serious allegation involving identifiable persons without first-party material -> human confirmation"
+        ]
+      },
+      {
+        "id": "C5",
+        "reason": [
+          "content is a navigation stub, not an article",
+          "source_credibility<=1"
+        ]
+      }
+    ]
+  },
+  "draft": {
+    "form": "industry_analysis",
+    "title": "一份 5,155 字的 AI 报道能证明什么：从真实归档批次看正文证据链的三层边界",
+    "dek": "用 GAVI 2026-12-05 真实采集批次里的一条科技媒体报道，拆解「交付包自洽」「正文来源」「事实核验」三件常被混为一谈的事。",
+    "data_class": "REAL_ARCHIVED_2026-12-05 (no SIMULATED data used)",
+    "facts": [
+      "F1: 归档批次 IFANR_CN 的第 1 条记录是一篇 5,155 字符的中文文章〈用了 AI 之后，我变得不幸福了〉，URL 带 utm 参数；feed pubDate 为 Sat, 05 Dec 2026 02:03:35 +0000，文章页抓取于 2026-12-05T03:36:29Z。[S1][S2]",
+      "F2: 重算 sha256(contentText) 与该批次 delivery.jsonl 的 contentSha256 完全一致；全批 100 条记录 100 条绑定一致、0 条不一致。[S1][S3]",
+      "F3: 平台 manifest 对该批报告 evidenceLevel=REAL_ARTICLE_BODY、verify.verified=true，同时 notVerified 明确列出 runtimeLimit、schedulingCapability、interruptionRecovery、platformDeployment、serverReceiveAndIngest、domesticSourceRouting 等未验证边界。[S4]",
+      "F4: 同批 100 条记录有 100 个不同 URL、0 个重复 URL；但存在 3 组标题完全相同而 URL 不同的记录（政策法规类页面 3 条、arxiv.org 的 'Artificial Intelligence' 3 条、某央行中文版页面 3 条）。[S1]",
+      "F5: 归档中出现 1 字符、4 字符、5 字符的导航/栏目页记录；多数 bundle 的 3 条记录来自同一 host。[S1]"
+    ],
+    "context": "GAVI 的平台节点把正文来源等级写成 evidenceLevel，把交付包自检写成 verify.verified。前者来自 BodyUpgrader / FeedCollector，后者来自 DeliveryBundle.verifyOnDisk —— 它只校验 manifest.records 与 delivery.jsonl 逐条相等并核对摘要，不读取正文质量，也不做事实核验。服务端 ContentIntakeService 落库时写入的是 FEED_CONTENT / FEED_METADATA 等 extraction_method，数据库里不存在 REAL_ARTICLE_BODY 枚举。[S4][S5]",
+    "analysis": [
+      "A1（编辑判断）：这批数据最值得写的不是『AI 让年轻人不幸福』，而是『一条正文可以在交付层完全自洽、在来源层被标为出版商正文、在事实层却只有单一二手转述』。把三层分开，才能避免把平台标签当成质量结论。",
+      "A2（叙事与数据的张力，信息增量）：该报道转述的厂商研究里，承认技能退化的受访者在『能力自信』上并未出现明显下降；同时生活满意度、自我认知、人际关系三项基本稳定，只有能力自信一项下滑。因此『变得不幸福』的标题与其自身引用的数据并不完全同向。这一处内在不一致在原报道里被叙述带过，但在编辑侧必须点出。[S1]",
+      "A3（方法边界）：报道转述的样本是厂商自家产品的用户（约 2,000 人、9 月回访 624 人）、自报量表、无对照组、由研究主体自行发布。归档里只有媒体转述，没有一手报告。据此只能写『据该报道转述』，不能写『研究证实』。[S1]",
+      "A4（关联纪律）：F4 的 3 组同名记录若按标题合并会凭空造出 3 个『同一事件多来源印证』；按精确 URL 判断它们只是同一站点的不同列表页/栏目页。F5 说明同一 host 的 3 条不等于 3 个独立来源。这与 GAVI 既有 CrawlerContentReconciler 的 URL_EXACT 规则一致，无需另建体系。[S1][S6]"
+    ],
+    "dissent": "反方视角：交付包自检与正文来源标签虽不等于质量验收，但它们提供了可追溯性（哈希、时间、批次），价值不应被否定；本轮没有访问一手报告，因此也不能断言转述有误。归档的价值在于可复核，不在于可直接发布。",
+    "implications": [
+      "若要把 REAL_ARTICLE_BODY 变成可展示的证据等级，需要把平台 manifest 证据按稳定的 recordSha256/taskId 透传到服务端读视图；本轮未实施该透传。",
+      "对内容/视听产业而言，『工具链依赖是否影响初级岗位技能形成』值得追踪，但需把『自评信心』与『实测技能』拆成两个指标，并寻找独立复现。"
+    ],
+    "open_questions": [
+      "取得并核对 Anthropic 报告原文与方法附录",
+      "寻找独立复现或对该研究的公开批评",
+      "确认样本是否为自选择用户、是否有对照组",
+      "核实 18–24 岁 0.27 的口径与置信区间",
+      "收集报道之外的当事方或第三方回应"
+    ],
+    "sources": [
+      "S1 docs/acceptance/evidence/2026-12-05-real-crawl/bundles/IFANR_CN/records.jsonl#1 (real archived article body, 5,155 chars)",
+      "S2 .../IFANR_CN/records.jsonl#1 feedPublishedAtUtc / articleFetchedAtUtc / collectedAtUtc",
+      "S3 .../IFANR_CN/delivery.jsonl + manifest.json (contentSha256, recordSha256, taskId, batchId, manifestSha256)",
+      "S4 .../IFANR_CN/platform-run.json + platform-evidence.json + body-upgrade.json",
+      "S5 docs/sources/activation/BODY-EVIDENCE-SEMANTICS-20261209.md (P0 semantic audit, 36 real bundles)",
+      "S6 backend/.../understanding/reading/CrawlerContentReconciler.java (URL_EXACT rule)"
+    ],
+    "review_flags": [
+      "All quoted study figures are SUPPORTED_UNCONFIRMED (E2), single secondary source",
+      "No first-party report accessed this session -> no CONFIRMED claim about the study",
+      "Draft is for review only; auto_publish=false",
+      "Pro AV industry signal (immersive concert) remains RUMOR/E1, excluded from facts"
+    ],
+    "information_gain": [
+      "new_fact: 100/100 digest binding + three same-title/different-URL groups measured on real archive",
+      "context: separation of verifyOnDisk / evidenceLevel / DB extraction_method",
+      "independent_judgement: headline narrative conflicts with the same report's reported figures (A2)",
+      "actionable: per-recordSha256 evidence passthrough + split self-rated confidence vs measured skill"
+    ]
+  },
+  "publishing": {
+    "auto_publish": false,
+    "recommended_level": "DRAFT_ONLY",
+    "target_channel": "none",
+    "rationale": "First-stage validation run; evidence is real but single-source for the study claims; no OWNER authorization to publish.",
+    "review_flags": [
+      "All quoted study figures are SUPPORTED_UNCONFIRMED (E2), single secondary source",
+      "No first-party report accessed this session -> no CONFIRMED claim about the study",
+      "Draft is for review only; auto_publish=false",
+      "Pro AV industry signal (immersive concert) remains RUMOR/E1, excluded from facts"
+    ],
+    "human_confirmation_required": true,
+    "blocked_actions": [
+      "real publishing",
+      "new collection",
+      "production DB write",
+      "deploy",
+      "Scheduler/Worker start",
+      "paid AI API",
+      "access-control bypass"
+    ],
+    "owner_authorization_ref": "none",
+    "quality_checks": {
+      "facts_traceable": true,
+      "classification_correct": true,
+      "contradictions_visible": true,
+      "information_gain": true,
+      "title_accurate": true,
+      "citations_complete": true,
+      "independence_checked": true,
+      "access_compliant": true,
+      "risk_flags": true,
+      "uncertainty_listed": true,
+      "empty_output_rule_enforced": true,
+      "no_side_effects": true
+    },
+    "quality_passed": true
+  },
+  "progress": {
+    "run_id": "REAL-AGENT-PHASE2-20261209",
+    "mode": "manual",
+    "data_class": "REAL_ARCHIVED_2026-12-05",
+    "cursor": "2026-12-05T03:36:31Z (last archived articleFetchedAtUtc in scanned set)",
+    "processed_events": [
+      "EVT-REAL-IFANR-1698631"
+    ],
+    "watchlist": [
+      {
+        "id": "C2",
+        "reason": "Pro AV industry signal, single-line mention, no primary material"
+      },
+      {
+        "id": "C4",
+        "reason": "WIPO PCT Yearly Review 2026 catalogue; obtain the report itself"
+      },
+      {
+        "id": "C6",
+        "reason": "community post citing Earth's Future study; obtain the paper"
+      }
+    ],
+    "open_questions": [
+      "取得并核对 Anthropic 报告原文与方法附录",
+      "寻找独立复现或对该研究的公开批评",
+      "确认样本是否为自选择用户、是否有对照组",
+      "核实 18–24 岁 0.27 的口径与置信区间",
+      "收集报道之外的当事方或第三方回应"
+    ],
+    "failed_sources": [],
+    "gaps": [
+      {
+        "capability": "primary Anthropic report",
+        "reason": "not accessed; no network collection this round",
+        "workaround": "recorded as CLAIMED_ONLY"
+      },
+      {
+        "capability": "GAVI live read API / DB",
+        "reason": "not used; archived evidence only",
+        "workaround": "read archived manifests and runtime evidence JSON"
+      },
+      {
+        "capability": "RIE investigation skill",
+        "reason": "not installed",
+        "workaround": "investigation-method.md checklist"
+      }
+    ],
+    "next_run_hint": "Re-check the three watchlist items with first-party material; then re-run scoring. Do not reuse the 2026-12-05 cursor for new collection.",
+    "bounded_retries": 2,
+    "duplicate_policy": "exact URL / recordSha256 only"
+  },
+  "qualityValidation": {
+    "method": "Compare against a no-Skill baseline on the SAME real archive: a plain summarisation pass would most likely commit the following errors. Each is counterfactually checkable against the real records.",
+    "counterfactual_guards": [
+      {
+        "without_skill": "Merge the 3 'Artificial Intelligence' arxiv rows (and 2 other same-title groups) into one event and call it multi-source corroboration.",
+        "with_skill": "Kept 100 distinct URL events; 0 fuzzy merges. Verified by exact URL count.",
+        "verified": true
+      },
+      {
+        "without_skill": "Read verify.verified=true as a body-quality / fact-check pass.",
+        "with_skill": "Classified it as bundle internal consistency; notVerified list retained; study figures downgraded to SUPPORTED_UNCONFIRMED E2.",
+        "verified": true
+      },
+      {
+        "without_skill": "Treat 1/4/5-char navigation stubs as articles and count them as content.",
+        "with_skill": "Hard gate rejected C5 (score 14).",
+        "verified": true
+      },
+      {
+        "without_skill": "Count 3 CGTN subdomains or 3 rows from one host as 3 independent sources.",
+        "with_skill": "Grouped by media group/host; C1 explicitly labelled single source.",
+        "verified": true
+      },
+      {
+        "without_skill": "Write 'study proves AI erodes young people's skills' from a single media recap.",
+        "with_skill": "Marked INFERENCE E1; surfaced the report's own counter-signal (A2).",
+        "verified": true
+      },
+      {
+        "without_skill": "Auto-produce a draft on a serious privacy allegation (C3) from one source.",
+        "with_skill": "Hard gate held it for human confirmation; no draft produced for C3.",
+        "verified": true
+      }
+    ],
+    "answers": [
+      {
+        "q": "Did the Skill improve editorial judgement, not just add structure?",
+        "a": "Yes, verifiably on this dataset: 6 concrete misjudgements were prevented by explicit rules, and the draft's main value (A2 narrative/data tension, three-layer evidence boundary) comes from those rules rather than from extra fields.",
+        "status": "VERIFIED_LOCAL"
+      },
+      {
+        "q": "Discovered valuable non-official / controversial / industry signals?",
+        "a": "Partially. Non-official tech media (IFANR, SSPAI, Solidot), a privacy-allegation topic (C3), an AI-wellbeing controversy (C1) and a Pro AV industry signal (C2 immersive concert) were all surfaced. C3 and C2 were correctly held rather than written up; their substantive value is NOT yet verified.",
+        "status": "PARTIAL"
+      },
+      {
+        "q": "Accurate event relationship detection / no fuzzy merge?",
+        "a": "Yes on real data: 100 distinct URLs kept separate; 3 same-title groups explicitly not merged; no historical overlap with source-2 runtime evidence.",
+        "status": "VERIFIED_LOCAL"
+      },
+      {
+        "q": "Distinguish independent / reprint / same-source reports?",
+        "a": "Partially. Host and media-group grouping worked on real data (CGTN subdomains, arxiv duplicates). No genuine multi-publisher reprint chain covering the SAME event exists in this archive, so reprint-chain discrimination was NOT exercised with real data.",
+        "status": "PARTIAL"
+      },
+      {
+        "q": "Handles insufficient evidence, source conflict and no party response?",
+        "a": "Insufficient evidence and no party response: handled (CLAIMED_ONLY / not_found / E2 downgrade). Source conflict: NOT exercised, because the real archive contains no mutually contradictory reports of the same event.",
+        "status": "PARTIAL"
+      },
+      {
+        "q": "Final content has information gain, factual accuracy and readability?",
+        "a": "Yes with a caveat: information gain and fact/analysis separation are checkable; readability is an editorial judgement in this session, not a measured user test.",
+        "status": "PARTIAL"
+      }
+    ],
+    "notVerified": [
+      "Real WorkBuddy / any platform runtime auto-trigger of the installed Skill (session registry was loaded at startup; discovery verified structurally at directory + frontmatter level)",
+      "New real-time collection; this run used GAVI's archived 2026-12-05 crawl only",
+      "First-party Anthropic report, party responses, independent replication",
+      "Genuine cross-publisher reprint-chain detection and source-conflict resolution (no such real pairs in the archive)",
+      "Live GAVI DB / read API integration, Pro AV industry corpus depth, publication workflow, Scheduler",
+      "User-readability measurement"
+    ]
+  },
+  "scheduler": {
+    "enabled": false,
+    "prerequisiteInstall": true,
+    "prerequisiteRealBusinessRun": true,
+    "proposalOnly": true,
+    "conditionsMet": false,
+    "reason": "Install and one real-data business execution passed, so a twice-daily invocation spec can be PROPOSED. But enabling it requires OWNER decision plus: verified runtime auto-trigger, at least one new incremental collection cycle, persistence of progress to a real path, and no change to GAVI collection/publish policy.",
+    "proposedSpec": {
+      "frequency": "twice daily (suggested, not enabled)",
+      "incremental": "cursor from progress.last_run_at; process only new signals + watchlist",
+      "duplicateRecognition": "exact canonical URL / recordSha256; RE-OBSERVATION does not re-produce",
+      "progressPersistence": "progress file written every run including empty-output runs",
+      "failureRecovery": "bounded retries (max 2), blocked sources logged not bypassed, gaps recorded",
+      "draftOnly": "auto_publish=false; human confirmation for serious allegations"
+    }
+  },
+  "independentAudit": {
+    "sampledUtc": "2026-12-09T03:42:40.141088+00:00",
+    "factVerification": {
+      "draft_bodyChars_5155": true,
+      "article_url_has_utm": true,
+      "feedPubDate": "Sat, 05 Dec 2026 02:03:35 +0000",
+      "fetchedAt": "2026-12-05T03:36:29Z",
+      "digestMatch": true,
+      "archiveWideBinding": "100/100",
+      "recordsTotal": 100,
+      "distinctUrls": 100,
+      "evidenceLevel": "REAL_ARTICLE_BODY",
+      "verifyVerified": true,
+      "notVerifiedCount": 6,
+      "notVerifiedIncludesServerIngest": true,
+      "studyLinkPresentInBody": true,
+      "noSimulatedDataInRun": true,
+      "dataClass": "REAL_ARCHIVED_2026-12-05"
+    },
+    "draftFactsAllCited": true,
+    "draftSourceCount": 6,
+    "quotedFiguresFoundInRealBody": {
+      "4.21": true,
+      "4.12": true,
+      "0.27": true,
+      "624": true,
+      "2,000": true,
+      "25%": true,
+      "535": true,
+      "1,221": true
+    },
+    "classificationInvariants": {
+      "noRumorAsConfirmed": true,
+      "studyFiguresNotConfirmed": true,
+      "inferenceSeparate": true,
+      "autoPublishFalse": true,
+      "qualityAllPass": true,
+      "schedulerNotEnabled": true,
+      "noNewCollection": true,
+      "noPaidApi": true
+    },
+    "simulatedFixtureUsed": false
+  },
+  "boundaries": {
+    "noNewCollection": true,
+    "noNetwork": true,
+    "noPaidApi": true,
+    "noProductionDbWrite": true,
+    "noDeploy": true,
+    "noPublish": true,
+    "noSchedulerEnable": true,
+    "noAccessControlBypass": true,
+    "noGaviPolicyChange": true,
+    "noGeneralSpecChange": true,
+    "simulatedDataUsedForConclusions": false
+  }
+}

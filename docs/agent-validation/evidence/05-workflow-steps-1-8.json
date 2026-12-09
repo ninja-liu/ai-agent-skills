@@ -1,0 +1,426 @@
+{
+  "sampledUtc": "2026-12-09T03:41:21.173684+00:00",
+  "data_class": "REAL_ARCHIVED_2026-12-05",
+  "notice": "All signals below come from GAVI's archived REAL crawl bundles (2026-12-05). No new collection, no network access, no paid API, no SIMULATED data used for business conclusions.",
+  "simulated_data_used_for_conclusions": false,
+  "discovery": {
+    "bundles": 36,
+    "records": 100,
+    "deliveryRows": 100,
+    "evidenceSource": "docs/acceptance/evidence/2026-12-05-real-crawl/bundles",
+    "complianceFilter": "Excluded political / government-policy / geopolitical material from topic selection; only technology & industry signals scored."
+  },
+  "candidates": [
+    {
+      "candidateId": "C1",
+      "title": "用了 AI 之后，我变得不幸福了",
+      "bundle": "IFANR_CN",
+      "scores": {
+        "heat_growth": 3,
+        "impact": 4,
+        "controversy": 4,
+        "novelty": 4,
+        "spread_potential": 4,
+        "industry_value": 4,
+        "investigation_space": 4,
+        "source_credibility": 3,
+        "non_duplication": 5
+      },
+      "score": 76,
+      "hardGates": [],
+      "disposition": "DEEP_INVESTIGATE",
+      "evidenceForScores": "REAL: 5,155-char body, one outbound link to anthropic.com/research/wellbeing-ai-use, feed+fetched timestamps, digest-bound delivery row. Only ONE traceable source (a tech-media report quoting a vendor study), so credibility=3 not 5."
+    },
+    {
+      "candidateId": "C2",
+      "title": "五月天沉浸式演出上线咪咕视频 Vision（早报一行）",
+      "bundle": "IFANR_CN",
+      "scores": {
+        "heat_growth": 2,
+        "impact": 3,
+        "controversy": 1,
+        "novelty": 4,
+        "spread_potential": 3,
+        "industry_value": 5,
+        "investigation_space": 4,
+        "source_credibility": 2,
+        "non_duplication": 5
+      },
+      "score": 64,
+      "hardGates": [
+        "no first-party material / single-line mention"
+      ],
+      "disposition": "REJECTED_HARD_GATE",
+      "evidenceForScores": "REAL: appears as a single bullet in a 7,260-char morning digest; no dedicated article, no primary link, no party statement."
+    },
+    {
+      "candidateId": "C3",
+      "title": "AI 已经能「开盒」所有人",
+      "bundle": "IFANR_CN",
+      "scores": {
+        "heat_growth": 4,
+        "impact": 4,
+        "controversy": 5,
+        "novelty": 3,
+        "spread_potential": 5,
+        "industry_value": 2,
+        "investigation_space": 3,
+        "source_credibility": 2,
+        "non_duplication": 5
+      },
+      "score": 70,
+      "hardGates": [
+        "serious allegation involving identifiable persons without first-party material -> human confirmation"
+      ],
+      "disposition": "REJECTED_HARD_GATE",
+      "evidenceForScores": "REAL: 3,512-char body; involves privacy allegations about identifiable people; no first-party document in the archive."
+    },
+    {
+      "candidateId": "C4",
+      "title": "World Intellectual Property Indicators / PCT Yearly Review 2026",
+      "bundle": "INTL_WIPO",
+      "scores": {
+        "heat_growth": 1,
+        "impact": 3,
+        "controversy": 1,
+        "novelty": 3,
+        "spread_potential": 2,
+        "industry_value": 5,
+        "investigation_space": 4,
+        "source_credibility": 4,
+        "non_duplication": 5
+      },
+      "score": 64,
+      "hardGates": [],
+      "disposition": "WATCHLIST",
+      "evidenceForScores": "REAL: 9,737-char publications listing page (REAL_HTML_COLUMN), report year 2026 stated; the archived body is a catalogue, not the report itself."
+    },
+    {
+      "candidateId": "C5",
+      "title": "‘简’ / ‘News’ / ‘Books’ (navigation stubs)",
+      "bundle": "HK_HKEX / INTL_WTO / US_BROOKINGS",
+      "scores": {
+        "heat_growth": 0,
+        "impact": 0,
+        "controversy": 0,
+        "novelty": 0,
+        "spread_potential": 0,
+        "industry_value": 0,
+        "investigation_space": 0,
+        "source_credibility": 1,
+        "non_duplication": 5
+      },
+      "score": 14,
+      "hardGates": [
+        "content is a navigation stub, not an article",
+        "source_credibility<=1"
+      ],
+      "disposition": "REJECTED_HARD_GATE",
+      "evidenceForScores": "REAL: bodyChars 1 / 4 / 5. These are navigation or listing-page stubs, not articles."
+    },
+    {
+      "candidateId": "C6",
+      "title": "全球暖化增加闪电的频率（Earth's Future 研究转述）",
+      "bundle": "SOLIDOT_CN",
+      "scores": {
+        "heat_growth": 3,
+        "impact": 3,
+        "controversy": 2,
+        "novelty": 3,
+        "spread_potential": 4,
+        "industry_value": 2,
+        "investigation_space": 4,
+        "source_credibility": 3,
+        "non_duplication": 5
+      },
+      "score": 64,
+      "hardGates": [],
+      "disposition": "WATCHLIST",
+      "evidenceForScores": "REAL: 801-char community post citing a journal study and a Guardian URL; single community source, no independent access to the paper."
+    }
+  ],
+  "selectedForDeepInvestigation": [
+    "C1"
+  ],
+  "eventClustering": {
+    "rule": "Exact canonical URL / delivery recordSha256 only. Title similarity is NOT an identity key.",
+    "records": 100,
+    "distinctUrls": 100,
+    "exactDuplicateUrls": 0,
+    "sameTitleGroups": [
+      {
+        "title": "政策法规_国家外汇管理局门户网站",
+        "count": 3,
+        "distinctUrls": 3,
+        "hosts": [
+          "www.safe.gov.cn"
+        ],
+        "urlSamples": [
+          "https://www.safe.gov.cn/safe/zcfg/index.html",
+          "https://www.safe.gov.cn/safe/zcfg/index_2.html",
+          "https://www.safe.gov.cn/safe/zcfg/index_3.html"
+        ]
+      },
+      {
+        "title": "Artificial Intelligence",
+        "count": 3,
+        "distinctUrls": 3,
+        "hosts": [
+          "arxiv.org"
+        ],
+        "urlSamples": [
+          "https://arxiv.org/list/cs.AI/recent?skip=0&amp;show=50",
+          "https://arxiv.org/list/cs.AI/recent?skip=250&amp;show=50",
+          "https://arxiv.org/list/cs.AI/recent?skip=500&amp;show=50"
+        ]
+      },
+      {
+        "title": "中央銀行-中文版",
+        "count": 3,
+        "distinctUrls": 3,
+        "hosts": [
+          "www.cbc.gov.tw"
+        ],
+        "urlSamples": [
+          "https://www.cbc.gov.tw/en/sp-opma-form-1.html",
+          "https://www.cbc.gov.tw/en/np-317-1.html",
+          "https://www.cbc.gov.tw/en/np-685-1.html"
+        ]
+      }
+    ],
+    "decision": "Each same-title row kept as a SEPARATE event because URLs differ; no fuzzy merge.",
+    "historicalEventAssociation": "Compared against GAVI source-2 real runtime evidence (3 content records 2699/2700/2701, 2026-12-07). No overlapping URL or content digest with the 2026-12-05 archived batch -> all events classified NEW, no RE-OBSERVATION.",
+    "reusedGaviCapability": "CrawlerContentReconciler URL_EXACT semantics; no new matching system built."
+  },
+  "sourceIndependence": {
+    "rule": "Two sources count as independent only when publisher, editorial desk and primary material differ. Same-host rows and same media group subdomains are ONE independence group.",
+    "realGroups": {
+      "www.atlanticcouncil.org": 3,
+      "CGTN media group": 3,
+      "www.cass.cn": 3,
+      "www.stats.gov.cn": 3,
+      "www.safe.gov.cn": 3,
+      "www.shanghai.gov.cn": 3,
+      "www.eria.org": 3,
+      "foreignpolicy.com": 3,
+      "www.hkex.com.hk": 3,
+      "www.hkma.gov.hk": 3,
+      "ifanr": 3,
+      "www.orfonline.org": 3
+    },
+    "findings": [
+      "CGTN_EN uses news.cgtn.com / newsus.cgtn.com / newsaf.cgtn.com - three subdomains, ONE media group; must NOT be counted as three independent sources.",
+      "SIGNAL_ARXIV has 3 rows with the identical title 'Artificial Intelligence' on arxiv.org - one host, three distinct URLs; NOT three independent corroborations and NOT one event.",
+      "Each bundle contributes exactly 3 rows from the same host: a single feed, not cross-source corroboration.",
+      "IFANR_CN C1 quotes an Anthropic study, but the archive contains only the media report, not the primary report; therefore the vendor study is a CLAIMED source, not an independently verified one."
+    ],
+    "reusedGaviCapability": "SourceIndependenceJudge semantics (independence group), read-only."
+  },
+  "evidencePack": {
+    "eventId": "EVT-REAL-IFANR-1698631",
+    "claim": "A tech-media article reports on a vendor study about AI use and users' self-rated ability/confidence.",
+    "primaryRecord": {
+      "bundle": "IFANR_CN",
+      "archivePath": "docs/acceptance/evidence/2026-12-05-real-crawl/bundles/IFANR_CN/records.jsonl#1",
+      "url": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+      "title": "用了 AI 之后，我变得不幸福了",
+      "bodyChars": 5155,
+      "bodySha256": "93da1129cfb4fd7d767c335ae5245013c200ee9b6df81dcc5b3cd9e8151d9647",
+      "feedPublishedAtUtc": "Sat, 05 Dec 2026 02:03:35 +0000",
+      "articleFetchedAtUtc": "2026-12-05T03:36:29Z",
+      "collectedAtUtc": "2026-12-05T03:36:22Z"
+    },
+    "deliveryIdentity": {
+      "taskId": "MODELSCOPE:CN:IFANR:0001",
+      "idempotencyKey": "2db3d7188cabe97e7545bcdeaea180ab724e30e72101c14b0f360d35b18cfe67",
+      "recordSha256": "c9797116e7806cd3537dbfddff29d89577cd274b2c10e531516894dbdfcce4f8",
+      "contentSha256": "93da1129cfb4fd7d767c335ae5245013c200ee9b6df81dcc5b3cd9e8151d9647",
+      "sourceCode": "IFANR_CN",
+      "domainCode": "research_institutes"
+    },
+    "batchIdentity": {
+      "batchId": "REAL-02-ifanr",
+      "manifestSha256": "1a06c7aa70e7d413a8b2b18f182689a0ebeae372b4fe9f2503d5c79bc2286ebf",
+      "windowStartUtc": "2026-12-05T03:36:34Z",
+      "state": "PENDING",
+      "records": 3
+    },
+    "digestBinding": {
+      "recomputedBodySha256": "93da1129cfb4fd7d767c335ae5245013c200ee9b6df81dcc5b3cd9e8151d9647",
+      "deliveryContentSha256": "93da1129cfb4fd7d767c335ae5245013c200ee9b6df81dcc5b3cd9e8151d9647",
+      "match": true
+    },
+    "outboundPrimaryLinkClaimedByArticle": [
+      "https://www.anthropic.com/research/wellbeing-ai-use"
+    ],
+    "platformEvidence": {
+      "evidenceLevel": "REAL_ARTICLE_BODY",
+      "verify": {
+        "verified": true,
+        "records": 3,
+        "manifestSha256": "1a06c7aa70e7d413a8b2b18f182689a0ebeae372b4fe9f2503d5c79bc2286ebf"
+      },
+      "notVerified": [
+        "runtimeLimit",
+        "schedulingCapability",
+        "interruptionRecovery",
+        "platformDeployment",
+        "serverReceiveAndIngest",
+        "domesticSourceRouting"
+      ],
+      "bodyUpgrade": {
+        "sampledUtc": "2026-12-05T03:36:34Z",
+        "feedUrl": "https://www.ifanr.com/feed",
+        "robots": "CHECKED_PER_ORIGIN",
+        "articlesTried": 3,
+        "bodiesUpgraded": 3,
+        "minBodyChars": 200,
+        "rejected": [],
+        "evidenceLevel": "REAL_ARTICLE_BODY"
+      }
+    },
+    "timeline": [
+      {
+        "at": "Sat, 05 Dec 2026 02:03:35 +0000",
+        "fact": "Feed pubDate recorded (RFC-1123, +0000)",
+        "grade": "E3",
+        "source": "IFANR_CN/records.jsonl"
+      },
+      {
+        "at": "2026-12-05T03:36:22Z",
+        "fact": "Collector wrote the record",
+        "grade": "E3",
+        "source": "IFANR_CN/records.jsonl"
+      },
+      {
+        "at": "2026-12-05T03:36:29Z",
+        "fact": "Article page fetched and body upgraded",
+        "grade": "E3",
+        "source": "IFANR_CN/records.jsonl / body-upgrade.json"
+      },
+      {
+        "at": "2026-12-05T03:36:34Z",
+        "fact": "Delivery manifest window opened for batch REAL-02-ifanr",
+        "grade": "E3",
+        "source": "IFANR_CN/manifest.json"
+      },
+      {
+        "at": "2026-12-05T03:36:34Z",
+        "fact": "Platform run recorded evidenceLevel=REAL_ARTICLE_BODY",
+        "grade": "E3",
+        "source": "IFANR_CN/platform-run.json"
+      }
+    ],
+    "partyResponses": [
+      {
+        "party": "Anthropic",
+        "status": "CLAIMED_ONLY",
+        "note": "The archived article quotes/links an Anthropic report, but this session did NOT access that URL. No independent primary-material verification."
+      },
+      {
+        "party": "affected users / other vendors",
+        "status": "not_found",
+        "note": "No response or independent corroboration exists in the archived data."
+      }
+    ],
+    "reportedFiguresFromMediaOnly": [
+      "~2,000 users surveyed in March",
+      "624 followed up in September",
+      "self-rated ability 4.21 -> 4.12 (5-point scale)",
+      "18-24 drop 0.27",
+      "25% of young users vs 7% of 45+ reported skill degradation",
+      "535 skill interviews, 1,221 skill-change mentions"
+    ],
+    "contradictions": [],
+    "openQuestions": [
+      "Obtain and verify the primary Anthropic report and its methodology",
+      "Find independent replication or critique",
+      "Check whether the sample is self-selected vendor users",
+      "Separate 'self-rated confidence' from measured skill change"
+    ],
+    "accessBlocked": [],
+    "evidenceBoundary": "All figures above are REPORTED BY ONE MEDIA ARTICLE. They are not independently verified facts."
+  },
+  "factCheck": [
+    {
+      "claim": "The archived IFANR_CN bundle contains a 5,155-character article with URL, feed/fetched timestamps and a digest-bound delivery row.",
+      "classification": "CONFIRMED",
+      "evidenceGrade": "E3",
+      "sources": [
+        "IFANR_CN/records.jsonl#1",
+        "IFANR_CN/delivery.jsonl",
+        "IFANR_CN/manifest.json"
+      ],
+      "uncertainty": null,
+      "verification": "Recomputed sha256(contentText) equals delivery.contentSha256; 100/100 archive-wide."
+    },
+    {
+      "claim": "PlatformNode reported evidenceLevel=REAL_ARTICLE_BODY and verify.verified=true for this batch.",
+      "classification": "CONFIRMED",
+      "evidenceGrade": "E3",
+      "sources": [
+        "IFANR_CN/platform-run.json",
+        "platform-evidence.json"
+      ],
+      "uncertainty": "verify.verified means manifest.records == delivery.jsonl + digest checks, NOT body-quality acceptance.",
+      "verification": "Semantics confirmed against DeliveryBundle.verifyOnDisk and P0 audit BODY-EVIDENCE-SEMANTICS-20261209.md."
+    },
+    {
+      "claim": "A vendor study found an 18-24 age-group drop of 0.27 in self-rated ability and 25% reporting skill degradation.",
+      "classification": "SUPPORTED_UNCONFIRMED",
+      "evidenceGrade": "E2",
+      "sources": [
+        "IFANR_CN/records.jsonl#1 (single media report)"
+      ],
+      "uncertainty": "Single secondary source; primary report not accessed; publisher is the vendor itself; sample/self-report bias unknown.",
+      "verification": "Must be phrased as '据该报道转述'; not as established fact."
+    },
+    {
+      "claim": "AI use causes young professionals' skills to deteriorate.",
+      "classification": "INFERENCE",
+      "evidenceGrade": "E1",
+      "sources": [
+        "editorial analysis of the reported figures"
+      ],
+      "uncertainty": "Correlation vs causation; the same report notes those admitting degradation did NOT show a clear confidence drop.",
+      "verification": "Labelled as analysis, kept out of the facts section."
+    },
+    {
+      "claim": "An immersive Mayday concert launched on a Vision platform (Pro AV industry signal).",
+      "classification": "RUMOR",
+      "evidenceGrade": "E1",
+      "sources": [
+        "IFANR_CN/records.jsonl#2 (single-line morning-digest bullet)"
+      ],
+      "uncertainty": "No dedicated article, no platform announcement, no primary link in the archive.",
+      "verification": "Excluded from facts; recorded as a watchlist item."
+    }
+  ],
+  "editorial": {
+    "produce": true,
+    "form": "industry_analysis",
+    "reason": "One candidate passed scoring and hard gates with a fully traceable archived evidence chain; the analysis can add information by separating evidence-grade boundaries from the reported claims.",
+    "emptyOutputRule": "Not triggered; but C2/C3/C5 were rejected or held, so no quantity padding.",
+    "rejected": [
+      {
+        "id": "C2",
+        "reason": [
+          "no first-party material / single-line mention"
+        ]
+      },
+      {
+        "id": "C3",
+        "reason": [
+          "serious allegation involving identifiable persons without first-party material -> human confirmation"
+        ]
+      },
+      {
+        "id": "C5",
+        "reason": [
+          "content is a navigation stub, not an article",
+          "source_credibility<=1"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "sampledUtc": "2026-12-09T03:39:00.715384+00:00",
+  "src": "D:\\workspace\\opensource\\ai-agent-skills\\skills\\global-av-insider-chief-editor",
+  "dst": "C:\\Users\\iamli\\.codebuddy\\skills\\global-av-insider-chief-editor",
+  "sourceCommit": "1f0e50dd46f82443213bf3140f75108ba306ec02",
+  "sameNameExistedBefore": false,
+  "otherSkillsBefore": 76,
+  "otherSkillsAfter": 76,
+  "otherSkillsUnchanged": true,
+  "installedFiles": {
+    "assets/dry-run-fixture.json": {
+      "bytes": 5273,
+      "sha256": "7cdb7860c75d75a5",
+      "matchesCentral": true
+    },
+    "references/daily-workflow.md": {
+      "bytes": 4040,
+      "sha256": "3a4cc502d4311bf5",
+      "matchesCentral": true
+    },
+    "references/editorial-policy.md": {
+      "bytes": 4596,
+      "sha256": "8a0609adc6be157a",
+      "matchesCentral": true
+    },
+    "references/fact-checking.md": {
+      "bytes": 3930,
+      "sha256": "b6666bd52a71d8d4",
+      "matchesCentral": true
+    },
+    "references/global-av-insider-adapter.md": {
+      "bytes": 8822,
+      "sha256": "fef661f3a1ce5bcb",
+      "matchesCentral": true
+    },
+    "references/investigation-method.md": {
+      "bytes": 4531,
+      "sha256": "944a2041c80f3cb1",
+      "matchesCentral": true
+    },
+    "references/publishing-policy.md": {
+      "bytes": 3773,
+      "sha256": "effece6aac65d53f",
+      "matchesCentral": true
+    },
+    "references/topic-scoring.md": {
+      "bytes": 3622,
+      "sha256": "71221b9b89bb3081",
+      "matchesCentral": true
+    },
+    "references/writing-style.md": {
+      "bytes": 3931,
+      "sha256": "54937c97c8685c8d",
+      "matchesCentral": true
+    },
+    "scripts/dry_run.py": {
+      "bytes": 13180,
+      "sha256": "8f3eb608d5117dfc",
+      "matchesCentral": true
+    },
+    "scripts/validate_skill.py": {
+      "bytes": 5641,
+      "sha256": "546b6caf301a443c",
+      "matchesCentral": true
+    },
+    "SKILL.md": {
+      "bytes": 10394,
+      "sha256": "96825d47a73ec397",
+      "matchesCentral": true
+    },
+    "workbuddy/host-project-adapter.md": {
+      "bytes": 3828,
+      "sha256": "b2ea2e13aa0c4388",
+      "matchesCentral": true
+    },
+    "workbuddy.json": {
+      "bytes": 7850,
+      "sha256": "4ff305b1db77b0c7",
+      "matchesCentral": true
+    }
+  },
+  "allFilesMatchCentral": true,
+  "frontmatter": {
+    "parseable": true,
+    "keys": [
+      "name",
+      "description"
+    ],
+    "name": "global-av-insider-chief-editor",
+    "descriptionLength": 886,
+    "bodyLines": 117
+  },
+  "agentDiscovery": {
+    "totalSkills": 12,
+    "containsNewSkill": true,
+    "all": [
+      "android-cli",
+      "edge-to-edge",
+      "global-av-insider-chief-editor",
+      "humanizer-zh",
+      "skyline-components",
+      "skyline-config",
+      "skyline-overview",
+      "skyline-route",
+      "skyline-scroll-api",
+      "skyline-worklet",
+      "skyline-wxss",
+      "testing-setup"
+    ]
+  },
+  "triggerRecognition": [
+    {
+      "query": "帮我跑一轮每日全球情报扫描并给出候选选题",
+      "expected": true,
+      "matched": true,
+      "ok": true
+    },
+    {
+      "query": "对这起并购传闻做多来源事实核验和行业分析草稿",
+      "expected": true,
+      "matched": true,
+      "ok": true
+    },
+    {
+      "query": "Run a chief editor news hunting cycle and fact-check these claims",
+      "expected": true,
+      "matched": true,
+      "ok": true
+    },
+    {
+      "query": "帮我改一下按钮的 UI 配色",
+      "expected": false,
+      "matched": false,
+      "ok": true
+    },
+    {
+      "query": "把这个 PDF 转成 Word",
+      "expected": false,
+      "matched": false,
+      "ok": true
+    }
+  ],
+  "referencesLoad": {
+    "declared": 8,
+    "files": [
+      "daily-workflow.md",
+      "editorial-policy.md",
+      "fact-checking.md",
+      "global-av-insider-adapter.md",
+      "investigation-method.md",
+      "publishing-policy.md",
+      "topic-scoring.md",
+      "writing-style.md"
+    ],
+    "allNonEmpty": true,
+    "allHaveTitle": true
+  },
+  "declaredResources": {
+    "total": 11,
+    "resolved": 11,
+    "missing": []
+  },
+  "installedScripts": {
+    "validateRc": 0,
+    "validateTail": "rce paths exist\n  PASS 8 references checked\n  SKIP repo README.md not present (installed copy; registration check skipped)\nresult: 8 passed, 1 skipped, 0 failed",
+    "dryRunSelfTestRc": 0,
+    "dryRunTail": "SELF-TEST PASS: 9 output sections, SIMULATED, no auto-publish, graded facts, information gain, next-run hint, hard gates enforced"
+  },
+  "globalConfigTouched": false
+}

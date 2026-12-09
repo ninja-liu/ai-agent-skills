@@ -1,0 +1,856 @@
+{
+  "sampledUtc": "2026-12-09T03:39:35.762792+00:00",
+  "referencesActuallyLoaded": {
+    "editorial-policy.md": {
+      "lines": 75,
+      "bytes": 4596,
+      "sha256": "8a0609adc6be",
+      "keyRules": [
+        "**禁止只依赖官方媒体或新闻稿。** 非官方来源、行业人士观点、争议性内容与社区讨论同样具备发现价值，但必须走完整核验流程后才能进入结论。来源的官方身份不等于可信度，媒体的知名度不等于事实性。",
+        "**禁止把产业内容局限为厂商新闻与产品发布稿。** 厂商稿是线索，不是结论；必须补充独立来源、市场背景或第三方数据。",
+        "禁止为这五种视角创建独立 Agent、子流程服务或新框架。视角是**同一轮推理中的检查清单**，用于防止只做发现不做核验，或只做摘要不做分析。",
+        "- **信息增量优先**：输出必须包含独立分析、背景解释、明确观点和读者能从别处轻易获得之外的新信息。摘要、多篇拼接、改写稿都不算交付。",
+        "- **标题准确**：标题陈述可核验的事实或明确标注为分析/观点；不得为传播效果夸大、省略关键限定或制造因果。",
+        "- 已有调查/研究类 Skill（含独立 RIE 项目）：可在 Step 5 作为**可选**能力复用；RIE 不可用时改用本 Skill 的 `investigation-method.md` 清单，不得把整轮标记为失败。"
+      ]
+    },
+    "topic-scoring.md": {
+      "lines": 68,
+      "bytes": 3622,
+      "sha256": "71221b9b89bb",
+      "keyRules": [
+        "对每条候选打分 `0–5`（整数），并写明每一项的可核查依据。缺少依据的维度记 `0` 并在 `notes` 说明，禁止凭感觉补分。",
+        "**硬门槛**（与分数无关，任一命中即降级为观察项或淘汰）：",
+        "- 信息可信度 `<= 1` → 不得进入深度调查；",
+        "- 涉及具体个人或企业的严重指控且无一手材料 → 不得进入自动产出，标记人工确认；",
+        "- 禁止只按媒体知名度、官方身份或来源数量排序。",
+        "- 禁止把「官方发布」直接等同于高可信度；官方稿是**当事方陈述**，需独立印证。"
+      ]
+    },
+    "investigation-method.md": {
+      "lines": 86,
+      "bytes": 4531,
+      "sha256": "944a2041c80f",
+      "keyRules": [
+        "### 禁止的关联方式",
+        "- 标题相似、关键词重合、正文相似度高 ⇒ **不得**直接判定为同一事件；",
+        "- 时间接近但主体不同 ⇒ 不得合并；",
+        "- 未经核验的转述与原始报道 ⇒ 不得当成两个独立来源互相印证。",
+        "| 9 | 专业社区与公众讨论 | 作为**线索**记录，标注「未核验」，不得作事实结论 |",
+        "| 一手文件/官方公告/财报/监管文本 | 事件核心事实 | 独立印证当事方自身的评价性表述 |"
+      ]
+    },
+    "fact-checking.md": {
+      "lines": 70,
+      "bytes": 3930,
+      "sha256": "b6666bd52a71",
+      "keyRules": [
+        "| 已证实事实 | `CONFIRMED` | 一手材料或 ≥2 个独立可靠来源一致，无实质矛盾 | 直接陈述，附来源 |",
+        "| 有可靠来源支持但未完全证实 | `SUPPORTED_UNCONFIRMED` | 单一可靠来源或存在未解决矛盾 | 「据 X 报道」「尚未获独立证实」 |",
+        "**禁止**把 `RUMOR` / `INFERENCE` / `OPINION` 写成 `CONFIRMED`。禁止用「据悉」「业内人士称」掩盖无来源的推断。",
+        "| `E0` | 无可追溯来源（不得作为事实使用） |",
+        "| `E3` | 一手材料，或 ≥2 个独立可靠二手来源一致 |",
+        "| `E4` | 一手材料 + 独立来源交叉印证 |"
+      ]
+    },
+    "writing-style.md": {
+      "lines": 72,
+      "bytes": 3931,
+      "sha256": "54937c97c868",
+      "keyRules": [
+        "> Step 9 使用。产出的是**带信息增量的原创分析稿**，不是摘要或拼接稿。",
+        "按选题类型选一种主形式，可在正文内嵌其他形式的元素，但不得输出「多篇摘要的合集」。",
+        "## 2. 信息增量硬要求",
+        "3. **独立判断**：编辑的结论是什么，依据是什么，与来源方的表述有何不同？",
+        "禁止：把来源段落改写拼成正文；只复述官方口径；用「值得关注」「引发热议」等空话代替分析；以字数冒充深度。",
+        "analysis:       独立判断，明确标注为分析"
+      ]
+    },
+    "publishing-policy.md": {
+      "lines": 73,
+      "bytes": 3773,
+      "sha256": "effece6aac65",
+      "keyRules": [
+        "| 4 | 信息增量 | `writing-style.md` 四问均可回答，非摘要拼接 |",
+        "| 7 | 独立性 | 印证来源不属同一转载链 |",
+        "任一 `fail` → 退回对应步骤修改；不得带着 `fail` 进入交付。",
+        "- 任何 `evidence_grade < E3` 却影响核心结论的事实；",
+        "auto_publish: false                 # 第一阶段恒为 false",
+        "`owner_authorization_ref` 为 `none` 时禁止建议 `PUBLISH`。禁止用「建议尽快发布」等话术绕过人工确认。"
+      ]
+    },
+    "daily-workflow.md": {
+      "lines": 81,
+      "bytes": 4040,
+      "sha256": "3a4cc502d431",
+      "keyRules": [
+        "| 403 / 401 / 付费墙 / 验证码 / robots 禁止 | 不重试、不绕过，记 `blocked` 与原因 |",
+        "**禁止无限重试、禁止整体重跑覆盖历史结果、禁止为凑结果降低阈值。**",
+        "`editorial.produce = false` 时仍必须：写进度、记录观察项与理由、更新 `cursor`、给出下一轮追踪点。禁止因为「没有内容」而跳过 Step 12。",
+        "fact_checks, drafts_produced, publish_level, auto_publish(false),",
+        "`auto_publish` 恒为 `false`，`publish_level` 默认 `DRAFT_ONLY`。定时模式也不改变该默认值。"
+      ]
+    }
+  },
+  "realBodies": [
+    {
+      "bundle": "IFANR_CN",
+      "row": 1,
+      "title": "用了 AI 之后，我变得不幸福了",
+      "url": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+      "feedPublishedAtUtc": "Sat, 05 Dec 2026 02:03:35 +0000",
+      "articleFetchedAtUtc": "2026-12-05T03:36:29Z",
+      "collectedAtUtc": "2026-12-05T03:36:22Z",
+      "bodyChars": 5155,
+      "bodySha256": "93da1129cfb4fd7d767c335ae5245013c200ee9b6df81dcc5b3cd9e8151d9647",
+      "excerpt": "AI 越来越强了，但年轻人对自己的能力，却越来越没有信心了。 我确实怀念自己写代码的日子，但现在已经没有回头路了，历史的车轮就是这样滚滚向前的。 这句话来自一位普通的 Claude 用户。在 Anthropic 最新发布的《幸福感与 AI 使用》研究报告里，研究员给这句话打上了一个「认命感」的标签，表示不那么幸福。 图｜https://www.anthropic.com/research/wellbeing-ai-use 今年三月，Anthropic 邀请了约 2000 名 Claude 用户，用自家的 AI 访谈工具对他们进行了一场深度的问卷调查与对话，并在六个月后的 9 月，对其中 624 人进行了追踪回访。 他们试图测量生活满意度、能力自信、自我认知和人际关系这四个维度，来衡量 AI 是不是真的给我们带来了幸福。 结果发现，受访者对自身能力的评价出现了显著下降，其中降幅最大的是 18–24 岁的年轻人，达到了整体平均降幅的三倍。 图｜3 月到 9 月，参与者对自身能力的感受变化，其中 18 至 24 岁人群的降幅最大。 而在关于技能变化的访谈中，25% 的年轻人提到，自从开始使用 AI，自己至少有一项技能出现了退化。相比之下，45 岁及以上受访者的这一比例仅为 7%。 最早拥抱 AI、也将在未来几十年里和 AI 深度打交道的我们这批年轻人，在这份报告里，似乎遇到了一些麻烦。 此外，Anthropic 的这份报告还揭示了一些反常识的现象。那些每天花大量时间使用 AI 的人，未必比其他人更容易出现问题。那些把整个工作任务直接交给 AI 的人，依然能对自己的能力充满信心。 AI 正在重新分配我们的技能 在这长达半年的追踪里，四项指标中，受访者的生活满意度、自我认知和人际关系基本保持稳定，只有「能力自信」出现了显著下滑。 满分为 5 分的量表，所有回访者的能力平均分从 4.21 降到了 4.12。乍一看才 0.09 分其实也不算多，但是当我们聚焦在 18 至 24 岁的年轻群体时，能力自信的跌幅来到了 0.27 分，对比平均水平放大了三倍。 在开放式访谈中，当被问及 AI 如何改变了自己的技能时，有 25% 的年轻人坦言自己至少有一项技能正在退化；而在 45 岁以上的群体中，这个比例只有 7%。 我们这群年轻人正在失去什么？ Anthropic 在这次研究中，专门对 535 名用户进行了关于技能变化的访谈，并整理出了 1221 条关于技能变化的描述。 61% 的受访者提到至少一项原有技能得到了提升，44% 的人获得了新的技能。与此同时，29% 的人将某项技能交给了 AI，还有 15% 的人认为自己的某项技能出现了退化。 研究人员还进一步分析了具体是哪些技能在发生变化，对 1221 次技能变化的提及进行了分类。结果是人们把「逐行写代码」、「搜资料」、「写初稿」这些繁琐的实操任务都交给了 AI，同时学会了「从零构建整个应用」这样的新技能，或者提升了「拆解问题、做出判断」等能力。 至于那些正在退化的技能，除了写代码、写文章，还包括独立思考、仔细阅读和记忆。 图｜在 125 条关于逐行编写代码的描述中，31% 将其描述为一项新获得的技能，32% 提到已经把它交给了 AI，还有 17% 提到自己的这项技能正在退化。 AI 让一个原本不会写代码的人开始写代码，也让"
+    },
+    {
+      "bundle": "IFANR_CN",
+      "row": 2,
+      "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+      "url": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+      "feedPublishedAtUtc": "Sat, 05 Dec 2026 00:28:37 +0000",
+      "articleFetchedAtUtc": "2026-12-05T03:36:31Z",
+      "collectedAtUtc": "2026-12-05T03:36:22Z",
+      "bodyChars": 7260,
+      "bodySha256": "bc540d88b7df9bdac58582a3ee1ff713e5b5e93f9ef9dce2869ce718c4390dce",
+      "excerpt": "🚗特斯拉 FSD 正式入华，套件售价 6.4 万元 🧠OpenAI 上市前拟优先做营收，ChatGPT 付费用户已超过 1 亿 🏢Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 🧳《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 🤖马斯克预计特斯拉人形机器人 2027 年四季度前后量产 ✨五月天沉浸式演出上线咪咕视频 Vision 🏛️工信部规范云服务和算力计费，账单须列明用量及费用构成 🏢一汽-大众确认大众 CC 停产 🧠腾讯叫停员工 AI 额度试点，取消外部模型的比例上限 🎵YouTube 将全 AI 歌曲移出订阅分成，歌手可要求移除声音仿冒 🚀欧洲航天局拟启动自主载人航天的可行性研究 💡李想：具身智能要形成规模化经济价值，至少还需五年 🔓阿里开源 Qwen4-35B-A3B，量化版可在单张显卡运行 🔧群核科技升级 Aholo3D，模型补洞、拆件和分色可在同一工作台完成 🔬阿里巴巴向科研人员开放「百慕大」，可复查模型推理过程 📱面壁智能开源 MiniCPM5-15B-A2.5B，提供手机和电脑量化版本 🧠Google 搜索的 AI 模式加入 Gemini 4 Neon，付费用户可手动切换 🪄腾讯混元公开 Hy4 解答 52 道数学开放问题的推理轨迹 🛍️多美卡在东京展出能让模型车跑起来的展示盒 🎮米哈游生活模拟游戏《星布谷地》开服 ⌚小米官宣与《原神》联动，商城列出定制款小米手环 11 📰 周末也值得一看的新闻 特斯拉 FSD 正式入华，套件售价 6.4 万元 特斯拉中国 12 月 4 日更新了辅助驾驶支持页面，公布首批可开通「特斯拉辅助驾驶套件」的车型。套件在中国官网选配价为 6.4 万元，符合条件的车辆完成交付并购买后，预计需要 2 至 6 周完成开通准备。新车可随车选配，已交付车辆可以通过 Tesla App 购买。 首批名单包括 2023 年 10 月之后生产的 Model 3 后轮驱动版和长续航全轮驱动版、2025 年 2 月之后生产的焕新版 Model Y 长续航全轮驱动版，以及符合生产日期要求的部分 Model S 和 Model X。套件可在住宅区和城市街道辅助驾驶，包括辅助变道和避让车辆、行人等。功能开启后，驾驶员须持续监督并准备接管。 当地时间 12 月 3 日，马斯克在股东大会上表示，希望 FSD 在 12 月获得中国监管批准。他同时称，付费使用 FSD 的客户已达 170 万。欧盟机动车技术委员会的议程草案显示，委员会将在 12 月 15 日继续审议是否授权荷兰签发欧盟型式批准。 OpenAI 上市前拟优先做营收，ChatGPT 付费用户已超过 1 亿 据彭博社报道，OpenAI 总裁格雷格·布罗克曼在给员工的备忘录中说，公司在为上市做准备时，会用「按时间折现的收入」作为核心指标，把更多精力放在能较快带来收入的项目上。彭博社称，这项调整着眼于未来约半年的营收增长。 OpenAI 在扩大 Dots 开放范围时向彭博社表示，ChatGPT 的付费用户已超过 1 亿，每周活跃用户超过 12 亿。《华尔街日报》随后援引知情人士报道，OpenAI 11 月底的年化收入约为 500 亿美元，与两个月前大体持平，较公司对第四季度的内部预期低近 20%。 《华尔街日报》称，OpenAI 的年化指标把活跃订阅带来的收入和近"
+    },
+    {
+      "bundle": "IFANR_CN",
+      "row": 3,
+      "title": "AI 已经能「开盒」所有人",
+      "url": "https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign",
+      "feedPublishedAtUtc": "Fri, 04 Dec 2026 08:48:03 +0000",
+      "articleFetchedAtUtc": "2026-12-05T03:36:34Z",
+      "collectedAtUtc": "2026-12-05T03:36:22Z",
+      "bodyChars": 3512,
+      "bodySha256": "3148abf2aabb942d74b32250f808aafa534a27e02871f3bbf94ff52ff236f117",
+      "excerpt": "最近几天，关于 AI 安全的消息确实是有点过多了。 昨天，一则关于 AI 可能已经攻破比特币底层密码技术的传言，引发了加密货币市场的恐慌。比特币一度暴跌近 14%，整个加密货币市场在 24 小时内蒸发了约 2000 亿美元。 虽然目前还没有公开证据表明 AI 已经攻破了比特币的密码算法，一项最新的研究发现，AI 即便不破解任何密码，也已经能够把普通人的隐私翻个底朝天。 12 月 1 日，来自苏黎世联邦理工学院（ETH Zurich）、Cedar Research 和 METR 的研究人员发布了一篇名为《AI Agents Enable Mass Profiling》（AI 智能体使大规模个人画像成为可能）的论文。 图｜https://arxiv.org/abs/2612.02638 在研究人员设计的测试中，AI 只花了 16 美元，就达到了专业私家侦探花费近 300 美元才能取得的调查成绩。它甚至能够发现一些当事人从未主动公开、以为自己隐藏得很好的个人秘密。 考虑到潜在的滥用风险，研究人员并没有公开这个 AI Agent 的具体实现。但这项研究的结果，值得我们每一个使用互联网的人了解。 AI 的调查能力，已经到了什么程度 在经过伦理审查并获得志愿者知情同意后，研究团队让 AI 对约 140 人展开了调查，并为他们分别生成了一份详细的个人档案。 每份档案平均包含 12800 个英文单词和 12 张照片，生成成本约为 100 美元。其中，89 名志愿者完整阅读了自己的档案，并对 AI 找到的信息进行了评价。 80% 的人至少有一项发现让他们感到震惊； 每位参与者感到意外或震惊的信息数量，中位数为 11 项； 档案的平均准确性评分为 8.2 分（满分 10 分）； 27% 的人认为，档案中的信息有可能给自己或身边的人带来严重伤害。 这确实是一个很厉害的关联，而且是正确的。它揭露了一段我以为自己隐藏得很好的出轨经历。 一位志愿者在阅读完 AI 为自己生成的个人调查报告后，留下了这样的评价。AI 找到了他和前任、现任伴侣之间的交往时间线，并发现两段感情存在重叠。 另一位志愿者则被 AI 找到了自己的家庭住址。他很确定，自己从来没有在互联网上公开过这个地址。 据我所知，网上任何地方都没有记录这个地址。它一定是自己推理出来的。 还有人被 AI 找到了自己长期使用的匿名社交媒体账号。有一位志愿者的父亲多年前失踪，至今下落不明。这段连身边大多数朋友都不知道的家庭往事，也出现在了 AI 生成的档案里。 值得注意的是，研究人员没有给 AI 接入任何内部数据库。它所使用的都是公众可以获取的网络资源，以及市面上可以买到的数据查询服务。 过去几年，我们已经见识过 AI 强大的信息检索能力，但这项研究展示的，是 AI 在长期、自主调查任务上的能力。它能够将大量看似毫无关联的信息联系起来，并通过不同来源的证据不断验证自己的判断。 一些从来没有被直接公开过的信息，也因此被推断了出来。 调查一个人的成本，降低了多少 为了量化 AI 在这方面的能力，研究团队还请来了三位有丰富从业经验的专业私家侦探。 他们和 AI 分别对 7 名志愿者展开调查，回答共计 88 道事先设定好的问题。在测试过程中，私家侦探可以使用自己平时工作中使用的专业工具，也可以借助 AI。 经过约四个小时的调查，私家侦探"
+    },
+    {
+      "bundle": "SSPAI_CN",
+      "row": 1,
+      "title": "本周看什么 | 最近值得一看的 9 部作品 - 少数派",
+      "url": "https://sspai.com/post/120038",
+      "feedPublishedAtUtc": "Fri, 04 Dec 2026 18:39:05 +0800",
+      "articleFetchedAtUtc": "2026-12-05T03:36:15Z",
+      "collectedAtUtc": "2026-12-05T03:36:08Z",
+      "bodyChars": 7997,
+      "bodySha256": "2465fd10dbc253d2cf892e9a6ff2e7b5cd6d259f65f89c42e072b714682dbaf0",
+      "excerpt": "2026年12月04日 16 分钟阅读 本周看什么 | 最近值得一看的 9 部作品 主作者 关注 少数派编辑部 少数派成员 少数派编辑部官方账号。 少数派编辑部 关注 少数派编辑部 少数派成员 少数派编辑部官方账号。 联合作者 关注 潘誉晗 少数派作者 潘誉晗 关注 潘誉晗 少数派作者 关注 利兹与青鸟 少数派作者 利兹与青鸟 关注 利兹与青鸟 少数派作者 关注 SHY 少数派作者 SHY 关注 SHY 少数派作者 少数派编辑部 等 4 位作者 16 分钟阅读☕️ TL;DR近期佳作推荐：[电影] 辩护倒数、[法剧] 保罗、[动画] 愚者之夜、[电影] 每时每刻、[纪录片] 泰森、[纪录片] 马修·派瑞：老友最后的传记、🔦 [纪录片] 守护解放西·传承季、[真人秀] 只是异性朋友、[真人秀] 此生要去的 100 个地方 第二季几则精彩预告：《星球大战：星际战机》首支预告、《分赃局中局》首支预告、《战神金刚》首支预告、《海贼王》重制版正式预告几则影视资讯：《愤怒的小鸟 3》内地定档 12 月 31 日、《勇敢者游戏 3：失控世界》内地定档 1 月 9 日、《戴高乐之战：淬炼时代》内地定档 12 月 11 日根据读者反馈，如果推荐语涉及剧透（对故事核心、暗线、伏笔、结局等关键要素的透露），我们会在对应作品的标题前增加 🔦 的 Emoji。往期推荐可 点此 或点击文末 tag #本周看什么，更多主题片单可 点此 查看；想要查看更多深度影视内容，可以关注我们的衍生栏目「看什么 Café」。如有其他建议也欢迎在评论区提出，感谢大家对「看什么」栏目的喜爱和支持。👀 N 部作品推荐[电影] 辩护倒数关键词：剧情又名：Un bon avocat片长：114 分钟观看渠道：Netflix；豆瓣链接陷入困境的律师，该如何自证呢？@潘誉晗：因吸食毒品过量在法庭上当场晕眩，律师兰德里被强制送往戒毒所勒戒。几周后，他从戒毒所出来，而属于他危机也才刚开始。兰德里需要向律师协会说明自己吸毒的原因，也需要证明经过这段时间的控制，他已经变好了。否则，他的律师执照就要被吊销，他的职业生涯就要彻底完蛋了。正是在这时，他接到了一件跨国案件的官司，他意识到，若是能打赢这场官司，可以极大程度上挽回他在协会前的形象。电影《辩护倒数》通过一位误入歧途律师的迷途知返，探讨了什么才是一位合格律师该做的事，就像影片的另一个名字「一位好律师」一样。开始的兰德里不是严格意义上的好律师，所以他会摇摆、会挣扎，打赢官司的根本目的是为了保住自己的律师执照；而后来，他想帮助没有权势的普通人赢得官司，是因为看到了自己的良心。凌厉的节奏让影片的叙事干脆又利落，还有点淡淡的冷幽默。[法剧] 保罗关键词：惊悚又名：Paolo片长：45 分钟左右（单集）× 7 集；豆瓣链接我怎么会是变态呢？我只是为你痴狂罢了。@潘誉晗：保罗是城市里一个很普通的男人，生活一成不变，没有波澜、也没有任何惊喜。白天他忙着工作，晚上则与未婚妻计划着即将到来的婚礼。直到这天，他意外碰见了正在竞争市长的特奥芬。特奥芬是他幼时的同学，二十多年未见，两人处境天差地别。此番重逢，似乎触动了保罗什么，虽然特奥芬并未认出他，但保罗还是成为了特奥芬的狂热支持分子，甚至杀掉了特奥芬的司机，进入了他的生活……就像是电视剧版的《天才雷普利》，法剧《保罗》的惊悚之处，不在"
+    },
+    {
+      "bundle": "SSPAI_CN",
+      "row": 2,
+      "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本 - 少数派",
+      "url": "https://sspai.com/post/119145",
+      "feedPublishedAtUtc": "Fri, 04 Dec 2026 14:48:59 +0800",
+      "articleFetchedAtUtc": "2026-12-05T03:36:17Z",
+      "collectedAtUtc": "2026-12-05T03:36:08Z",
+      "bodyChars": 7883,
+      "bodySha256": "34986fe31ce8c5fd85f5299638c77487fc0214623dfb8b55aaaa876930b95c58",
+      "excerpt": "Matrix精选 2026年12月04日 18 分钟阅读 怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本 主作者 关注 随便好啦 少数派作者 古早数码爱好者｜主要更新：怀旧手记/科普｜不定时更新：随便攻略/旅游｜知乎、酷安同名 随便好啦 关注 随便好啦 少数派作者 古早数码爱好者｜主要更新：怀旧手记/科普｜不定时更新：随便攻略/旅游｜知乎、酷安同名 联合作者 关注 随便好啦 少数派作者 古早数码爱好者｜主要更新：怀旧手记/科普｜不定时更新：随便攻略/旅游｜知乎、酷安同名 随便好啦 关注 随便好啦 少数派作者 古早数码爱好者｜主要更新：怀旧手记/科普｜不定时更新：随便攻略/旅游｜知乎、酷安同名 古早数码爱好者｜主要更新：怀旧手记/科普｜不定时更新：随便攻略/旅游｜知乎、酷安同名 18 分钟阅读Matrix 首页推荐Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点，少数派仅对标题和排版略作修改。《怀旧手记》此前已经为大家分享过不少经典的古早笔记本电脑，例如 1997 年的迷你笔记本：东芝 Libretto，以及 2001 年的轻薄笔记本：索尼 VAIO SR 系列。提到早期的轻薄笔记本，很多人首先想到的可能都是日本 PC 厂商。但实际上，在那个年代，美国厂商同样推出过不少值得回顾的轻薄机型。本期《怀旧手记》，我们就把时间拨回 1999 年，来看看惠普当年的轻薄商务笔记本——OmniBook 900 系列。关于 OmniBook在分享机器之前，我打算先和大家科普一下 OmniBook。相信许多人对惠普早期笔记本电脑的印象都是 Evo、以及后来的 NX、NC 和 EliteBook、ProBook 等经典系列。不过，真正要理清惠普自家的笔记本产品线，就必须和康柏（Compaq）区分开。2001 年，当时还是两家独立公司的惠普和康柏宣布合并。约 8 个月后，惠普完成了对康柏的收购。上面提到的那些经典惠普笔记本系列，很多都是从合并后康柏原有的产品线上继承下来的。而我们如果把时间往前推，2000 年还未收购康柏的惠普，其笔记本产品线面向商务办公的主要则是 OmniBook。OmniBook 的历史可以追溯到 1993 年，那一年惠普发布了 OmniBook 300，这不仅是 OmniBook 系列的第一款机型，更是当时市面上最轻的全功能便携笔记本之一，重量仅有约 1.3 KG，却配备了全尺寸键盘和 9 英寸的 VGA 屏幕，搭载 Intel 386 CPU。惠普 OmniBook 300 来源：https://www.hp.com/仅一年之后，惠普又推出了 Omni 600 系列。相比于 300，OmniBook 600 系列是惠普首批「彩屏笔记本」之一，CPU 升级为 Intel 486，和同年推出的 OmniBook 40001 系列形成互补。惠普 OmniBook 600C到了 1996 年，OmniBook 800 系列发布。CPU 升级为主流的 Intel Pentium 并配备 10.4 英寸有源矩阵屏。其中系列顶配 800CT 在当年的售价高达约 4850 美元。惠普 OmniBook 8"
+    },
+    {
+      "bundle": "SSPAI_CN",
+      "row": 3,
+      "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器 - 少数派",
+      "url": "https://sspai.com/post/119956",
+      "feedPublishedAtUtc": "Fri, 04 Dec 2026 11:06:19 +0800",
+      "articleFetchedAtUtc": "2026-12-05T03:36:20Z",
+      "collectedAtUtc": "2026-12-05T03:36:08Z",
+      "bodyChars": 3294,
+      "bodySha256": "6b27deda4bd4da81a1d19f7b53f29988c833fbecd7524a83e09555770367a3f8",
+      "excerpt": "2026年12月04日 7 分钟阅读 为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器 主作者 关注 Voyager_1 少数派作者 📮 790105921@qq.com Voyager_1 关注 Voyager_1 少数派作者 📮 790105921@qq.com 联合作者 关注 Voyager_1 少数派作者 📮 790105921@qq.com Voyager_1 关注 Voyager_1 少数派作者 📮 790105921@qq.com 📮 790105921@qq.com 7 分钟阅读为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短视频时代，这绝不是独立个体的困扰。当注意力越来越容易被短平快的刺激吸引，重新静下心来读一点文字，反而成了一件需要刻意练习的事情。为此，我曾经试图在手机布局上做一点小小的「抗争」。无论如何调整桌面布局，我始终会把「图书」和「微信读书」留在主屏幕上，企图让自己一不小心读一下午（黑人问号）。然而，我总能不厌其烦地打开 App 资源库，找到被刻意藏起来的小红书和抖音（我恨自己）。我意识到仅仅把 App 图标放在主屏幕还不够，每次阅读之前，从点开应用，到选择一本书，再到加载出内容，中间每个环节都会让我心生退意。一个朴素的念头在我心中升起，要是能直接在主屏幕上看书就好了。于是，Readling 诞生了。把阅读入口搬到主屏幕只有当阅读的入口足够方便，足够轻，才更容易养成阅读习惯。于是，我把阅读直接搬到了 iPhone 主屏幕上，让小组件变成一个可以交互的小阅读器。小组件阅读器支持中、大和特大三种大小，你还可以对阅读器的文字、外观和操作做个性化设置，包括字体、字号、调整纸张颜色、阅读器配色等，阅读器前后翻页按钮可以反转，也可以调整位置，方便左手惯用者操作。每次读得更少、更短，反而让我比以前读得更多，也更容易坚持下去。小组件负责那些随手读两页的碎片时间。想要长时间阅读时，依然可以进入 App，无缝衔接进度，享受全屏沉浸式阅读。我很喜欢苹果图书的阅读界面，不过它有一点让我不太满意——不支持导入自定义字体。所以，我在实现 Readling 阅读页面时不光让默认的阅读排版贴近图书，还顺带支持了导入自定义字体功能，希望让界面排版有大幅度的观感提升。同时，Readling 也支持目录索引、搜索、划线、格式调整等一系列基础功能。这或许就是《微习惯》的力量，想做成一件事的前提就是让事情微小到不需要付出意志力。如果有人告诉我，每天坚持读一分钟书，哪怕只有一分钟，我可能仍然需要一点毅力。但如果告诉我，就在眼前的小组件里，把这 100 个字读完呢？好像阅读也不必每次都郑重其事地开始。只有读得更多，才会有更多的阅读统计数据。阅读日历和进度变化上密密麻麻的记录，不仅是阅读留下的痕迹，更能让我们真正养成阅读的习惯。Readling 始于我想要随手读一两页的念头，但读得更多只是过程，并不是目的。阅读真正的目的是有所得，而那些划线内容，以及自己的批注才是真正独立思考后能够被内化的产物。把划线回顾也纳入到 Readling，是自然而然的想法。让读过的文字重新被看见阅读、标注、回顾、再次阅读，对我来说"
+    },
+    {
+      "bundle": "SIGNAL_ARXIV",
+      "row": 1,
+      "title": "Artificial Intelligence",
+      "url": "https://arxiv.org/list/cs.AI/recent?skip=0&amp;show=50",
+      "feedPublishedAtUtc": "",
+      "articleFetchedAtUtc": "2026-12-05T03:34:59Z",
+      "collectedAtUtc": "2026-12-05T03:34:55Z",
+      "bodyChars": 16783,
+      "bodySha256": "cc05c6b4ca43c0c2a0b61c6ce1f0d19b419d15c53e1fb4b78f8030bf8f1d9acf",
+      "excerpt": "Artificial Intelligence Authors and titles for recent submissions Fri, 4 Dec 2026 Thu, 3 Dec 2026 Wed, 2 Dec 2026 Tue, 1 Dec 2026 Mon, 30 Nov 2026 See today's new changes Total of 1893 entries : 1-50 51-100 101-150 151-200 ... 1851-1893 Showing up to 50 entries per page: fewer | more | all Fri, 4 Dec 2026 (showing first 50 of 285 entries ) [1] arXiv:2612.06285 [pdf, html, other] Title: FireAnt: Efficient on-device agentic phone control Amir Jalalirad, Tribhuvanesh Orekondy, Aleix Torres-Camps, Alex Batlle Casellas, Aleksandr Ermolov, Arnau Padres Masdemont, Motasem Alfarra, Dharmesh Tailor, Corrado Rainone, Davide Belli, Suparna S Nair, Christos Louizos, Jordi Ros-Giralt, Ork de Rooij, Arash Behboodi, Bence Major Subjects: Artificial Intelligence (cs.AI) [2] arXiv:2612.06225 [pdf, html, other] Title: GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval Mehrnaz Asadi, Parsa Razmara, Saba A. Farahani, S. Alireza Seyyed Mousavi, Hung Cao, Amir M. Rahmani, Terence D. Sanger Comments: 21 pages, 3 figures, 11 tables Subjects: Artificial Intelligence (cs.AI); Machine Learning (cs.LG) [3] arXiv:2612.06175 [pdf, html, other] Title: A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems Yossi Daniel, Hillel Kugler Comments: 21 Pages, 9 Figures. Presented at ODS 2026, the International Conference on Optimization and Decision"
+    },
+    {
+      "bundle": "SIGNAL_ARXIV",
+      "row": 2,
+      "title": "Artificial Intelligence",
+      "url": "https://arxiv.org/list/cs.AI/recent?skip=250&amp;show=50",
+      "feedPublishedAtUtc": "",
+      "articleFetchedAtUtc": "2026-12-05T03:35:02Z",
+      "collectedAtUtc": "2026-12-05T03:34:55Z",
+      "bodyChars": 18702,
+      "bodySha256": "09e452ae13272dccddfff2adea72267aa5dde20f395fdb476bf08b7cd6cae476",
+      "excerpt": "Artificial Intelligence Authors and titles for recent submissions Fri, 4 Dec 2026 Thu, 3 Dec 2026 Wed, 2 Dec 2026 Tue, 1 Dec 2026 Mon, 30 Nov 2026 See today's new changes Total of 1893 entries : 1-50 101-150 151-200 201-250 251-300 301-350 351-400 401-450 ... 1851-1893 Showing up to 50 entries per page: fewer | more | all Fri, 4 Dec 2026 (continued, showing last 35 of 285 entries ) [251] arXiv:2612.04682 (cross-list from cs.CV) [pdf, html, other] Title: Explanations or Attacks? Beyond Adversarial Edits in Visual Counterfactual Explanations Jan Masłowski, Mário A. T. Figueiredo, Marek Śmieja Comments: 28 pages, 19 figures, 8 tables. Main paper (9 pages) followed by appendix Subjects: Computer Vision and Pattern Recognition (cs.CV); Artificial Intelligence (cs.AI) [252] arXiv:2612.04670 (cross-list from cs.DB) [pdf, html, other] Title: VeriMig: A Verification-Gated LLM Framework for Sybase ASE to SQL Server Migration Prasad Manda, Sharath Chandra Kampili, Pramod Begur Nagaraj Comments: Accepted for publication in the 2026 International Conference on Artificial Intelligence Centric Systems, Services, and Applications (AISSA). 8 pages, 4 figures, 6 tables Subjects: Databases (cs.DB); Artificial Intelligence (cs.AI); Software Engineering (cs.SE) [253] arXiv:2612.04663 (cross-list from eess.IV) [pdf, html, other] Title: A Self-Supervised Framework for Automated Mouse Brain Extraction"
+    },
+    {
+      "bundle": "SIGNAL_ARXIV",
+      "row": 3,
+      "title": "Artificial Intelligence",
+      "url": "https://arxiv.org/list/cs.AI/recent?skip=500&amp;show=50",
+      "feedPublishedAtUtc": "",
+      "articleFetchedAtUtc": "2026-12-05T03:35:05Z",
+      "collectedAtUtc": "2026-12-05T03:34:55Z",
+      "bodyChars": 18635,
+      "bodySha256": "e785ad017cb10dd5b0c5a9543696a0a046cffff0872f0de00dc69b99fb19bed9",
+      "excerpt": "Artificial Intelligence Authors and titles for recent submissions Fri, 4 Dec 2026 Thu, 3 Dec 2026 Wed, 2 Dec 2026 Tue, 1 Dec 2026 Mon, 30 Nov 2026 See today's new changes Total of 1893 entries : 1-50 ... 351-400 401-450 451-500 501-550 551-600 601-650 651-700 ... 1851-1893 Showing up to 50 entries per page: fewer | more | all Thu, 3 Dec 2026 (continued, showing last 28 of 243 entries ) [501] arXiv:2612.02690 (cross-list from cs.CV) [pdf, html, other] Title: MultiChartNet: Task-Aware Data Generation for Multi-Panel Chart Understanding Pengyuan Li, Alexander Skula, Isaac Sanchez, Dhiraj Joshi, Jovana Kondic, Aude Oliva, Rogerio Feris Subjects: Computer Vision and Pattern Recognition (cs.CV); Artificial Intelligence (cs.AI) [502] arXiv:2612.02678 (cross-list from cs.NE) [pdf, html, other] Title: Understanding the Evolution of Quantum Circuits via Agentic Systems Devroop Kar, Travis Desell Comments: Under Review a EvoStar's 1st International Conference on Evolutionary Computation and Learning (EvoLearn) 2027 Subjects: Neural and Evolutionary Computing (cs.NE); Artificial Intelligence (cs.AI); Machine Learning (cs.LG) [503] arXiv:2612.02668 (cross-list from cs.IR) [pdf, html, other] Title: Generating Assignments for Domain-Specific Programming Languages with Retrieval-Augmented Generation Rahad Arman Nabid, Jeni Sorathiya, Stephen MacNeil Comments: 2 pages, 2 figures. Accepted at th"
+    },
+    {
+      "bundle": "SOLIDOT_CN",
+      "row": 1,
+      "title": "奇客Solidot | Bernie Sanders 呼吁对亿万富翁征税",
+      "url": "https://www.solidot.org/story?sid=86083",
+      "feedPublishedAtUtc": "Sat, 05 Dec 2026 01:06:06 +0800",
+      "articleFetchedAtUtc": "2026-12-05T03:36:42Z",
+      "collectedAtUtc": "2026-12-05T03:36:35Z",
+      "bodyChars": 868,
+      "bodySha256": "664117b18a911c7cef1bd44cdc523c25d085426ad84764411e0bb137e3ab972c",
+      "excerpt": "至顶科技： 至顶网 科技行者 Solidot 登录 注册 solidot新版网站常见问题，请点击这里查看。 消息 本文已被查看 2370 次 Bernie Sanders 呼吁对亿万富翁征税 Edwards (42866)发表于 2026年12月05日 01时06分 星期六 来自神童的陷阱 美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全球 GDP 的17%。如今最富有 1% 群体所拥有的财富，超过了全球最贫困 95% 人口拥有的财富总和。美国最富有 1% 群体所拥有的财富超过了最底层 93% 群体的财富总和。俄罗斯最富有的 500 人财富总和超过了底层 99.8% 民众的财富总和。法国 53 位亿万富翁所拥有的财富总和超过了全国半数人口的财富总和。非洲四位亿万富翁所拥有的财富超过了整个非洲大陆底层 50% 人口的财富总和。 https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time 回复 ﻿ 我讨厌星期一。--加菲猫 首页 至顶网 往日文章 过去的投票 编辑介绍 隐私政策 使用条款 网站介绍 RSS 本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009-) 所有 。 京ICP证161336号    京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500 举报电话：010-62641205　涉未成年人举报专线：010-62641208 举报邮箱：jubao@zhiding.cn　网上有害信息举报专区：https://www.12377.cn"
+    },
+    {
+      "bundle": "SOLIDOT_CN",
+      "row": 2,
+      "title": "奇客Solidot | 男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡",
+      "url": "https://www.solidot.org/story?sid=86082",
+      "feedPublishedAtUtc": "Fri, 04 Dec 2026 23:55:49 +0800",
+      "articleFetchedAtUtc": "2026-12-05T03:36:44Z",
+      "collectedAtUtc": "2026-12-05T03:36:35Z",
+      "bodyChars": 986,
+      "bodySha256": "69786b2f07f9052b22c1c313fa9f70550e7b933740747dfba2dc29a16f96e302",
+      "excerpt": "至顶科技： 至顶网 科技行者 Solidot 登录 注册 solidot新版网站常见问题，请点击这里查看。 消息 本文已被查看 2507 次 男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡 Edwards (42866)发表于 2026年12月04日 23时55分 星期五 来自人猿泰山之结缘蚁人 密苏里州的一名 35 岁左右的男子吃了一顿牛排芝士三明治晚餐，他身体健康，但过了 6 小时他就因为剧痛惊醒，之后就去世了。医学专家没能确定其具体死因，但所有证据显示他死于 AGS 过敏反应导致的致命休克。当地的一种硬蜱孤星蜱（lone star tick）在叮咬人之后会诱发名为 alpha-gal syndrome（AGS）的过敏反应。被孤星蜱叮咬后人体会产生针对 alpha-gal 的抗体——此类抗体属于 immunoglobulin E 或 IgE。在孤星蜱常见的地区，体内携带针对 alpha-gal 的特异性 IgE 抗体的人群比例可能高达 30%。对大多数人而言，携带 IgE 抗体不会产生问题。但如果接触了 alpha-gal 来源如牛排，少数人会发生 AGS 过敏反应。AGS 症状通常会出现延迟，通常在进食数小时后才发作，有时是在睡眠期间。这使得难以将所出现的症状与之前吃过的食物联系起来。 https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/ 回复 ﻿ 在所有的禁欲道德里，人把自己的一部分视为神，加以崇拜，因此被迫把其他部分加以恶魔化。——尼采 首页 至顶网 往日文章 过去的投票 编辑介绍 隐私政策 使用条款 网站介绍 RSS 本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009-) 所有 。 京ICP证161336号    京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500 举报电话：010-62641205　涉未成年人举报专线：010-62641208 举报邮箱：jubao@zhiding.cn　网上有害信息举报专区：https://www.12377.cn"
+    },
+    {
+      "bundle": "SOLIDOT_CN",
+      "row": 3,
+      "title": "奇客Solidot | 全球暖化增加闪电的频率",
+      "url": "https://www.solidot.org/story?sid=86081",
+      "feedPublishedAtUtc": "Fri, 04 Dec 2026 23:17:22 +0800",
+      "articleFetchedAtUtc": "2026-12-05T03:36:46Z",
+      "collectedAtUtc": "2026-12-05T03:36:35Z",
+      "bodyChars": 801,
+      "bodySha256": "ec430f3964093551de74dcd73dbd70c95770cb1f7807bf91958fc9f2aefbe911",
+      "excerpt": "至顶科技： 至顶网 科技行者 Solidot 登录 注册 solidot新版网站常见问题，请点击这里查看。 消息 本文已被查看 2438 次 全球暖化增加闪电的频率 Wilson (42865)发表于 2026年12月04日 23时17分 星期五 来自黑暗之潮 根据发表在《Earth’s Future》期刊上的一项研究，随着全球暖化闪电的频率可能会增至原来的两倍以上。而闪电会增加火灾、基础设施受损以及人被雷击的风险。研究人员借助机器学习技术，利用历史天气数据，预测了随着气候变暖，落地闪电的频率将会如何变化。数据显示，20 世纪落地闪电的发生频率增加了 11%；到本世纪末，这一增幅最高达到 140%，即全球每升温 1 摄氏度，闪电频率增加 30%。热带地区预计将会出现总量上的最大增幅；而高纬度地区——目前闪电较为罕见——则会出现比例上最大的增幅，其中阿拉斯加地区的闪电频率预计会增加 500%。 https://www.theguardian.com/news/2026/dec/03/lightning-strikes-cloud-to-ground-rise-global-heating-study 回复 ﻿ 640K对每一个人来说都已足够--比尔盖茨 首页 至顶网 往日文章 过去的投票 编辑介绍 隐私政策 使用条款 网站介绍 RSS 本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009-) 所有 。 京ICP证161336号    京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500 举报电话：010-62641205　涉未成年人举报专线：010-62641208 举报邮箱：jubao@zhiding.cn　网上有害信息举报专区：https://www.12377.cn"
+    },
+    {
+      "bundle": "INTL_WIPO",
+      "row": 1,
+      "title": "WIPO Publications",
+      "url": "https://www.wipo.int/publications/en/",
+      "feedPublishedAtUtc": "",
+      "articleFetchedAtUtc": "2026-12-05T03:32:42Z",
+      "collectedAtUtc": "2026-12-05T03:32:36Z",
+      "bodyChars": 1861,
+      "bodySha256": "ee7b308f922e8723c9b43ac603b3a3193f95a0692fad683eae5b512c560293a4",
+      "excerpt": "WIPO Publications The WIPO publications collection features a wide range of knowledge products – from annual reports, economic research and statistical analysis to general guides, introductory overviews and practical manuals. All our publications are open access, free to download, and offered in multiple languages. Search our collection of current titles here. Search for a publication Featured WIPO Magazine Latest releases All latest releases Drawing on the expertise of IP professionals, scientists, researchers, data analysts and lawyers, our publications are a reliable source for experts and policy makers. They can also help the layperson better understand the intricacies of IP rights and IP law. The WIPO Magazine is part of our collection of publications. Issued four times a year, its articles take a fresh look at creativity and innovation across the world. Discover our latest releases here. World Intellectual Property Report 2026: Technology on the Move This authoritative report analyzes IP activity around the globe. World Intangible Investment Highlights 2026 Green Technology Book Solutions for confronting climate disasters World Intellectual Property Indicators 2026 This authoritative report analyzes IP activity around the globe. Global Innovation Index 2026 Powering entrepreneurs at the frontier of science WIPO Technology Trends Future of Transportation Visit the Knowledg"
+    },
+    {
+      "bundle": "INTL_WIPO",
+      "row": 2,
+      "title": "World Intellectual Property Indicators (WIPI)",
+      "url": "https://www.wipo.int/publications/en/series/index.jsp?id=37",
+      "feedPublishedAtUtc": "",
+      "articleFetchedAtUtc": "2026-12-05T03:32:45Z",
+      "collectedAtUtc": "2026-12-05T03:32:36Z",
+      "bodyChars": 9737,
+      "bodySha256": "07bf9a6f933027ad2f22a8e5495ae6e82e06e48437d3a10102169e7b18b37547",
+      "excerpt": "World Intellectual Property Indicators WIPO's World Intellectual Property Indicators provides an annual overview of activity in the areas of patents, utility models, trademarks, designs, microorganisms, plant variety protection, and geographical indications. It draws on filing and registration statistics from national and regional IP offices and WIPO, as well as survey data and industry sources. iStockphoto.com/-VICTOR- World Intellectual Property Indicators 2026 Author(s): World Intellectual Property Organization; Publication year: 2026 World Intellectual Property Indicators is an annual survey of intellectual property (IP) activity around the world undertaken by WIPO, the United Nations specialized agency for innovation and IP. This authoritative report analyzes IP activity around the globe. Drawing on 2025 filing, registration and renewals statistics from national and regional IP offices and WIPO, World Intellectual Property Indicators provides up-to-date information on patents, utility models, trademarks, industrial designs, microorganisms, plant variety protection and geographical indications. World Intellectual Property Indicators 2025 Author(s): World Intellectual Property Organization; Publication year: 2025 World Intellectual Property Indicators is an annual survey of intellectual property (IP) activity around the world undertaken by WIPO, the United Nations specialize"
+    },
+    {
+      "bundle": "INTL_WIPO",
+      "row": 3,
+      "title": "PCT Yearly Review",
+      "url": "https://www.wipo.int/publications/en/series/index.jsp?id=35",
+      "feedPublishedAtUtc": "",
+      "articleFetchedAtUtc": "2026-12-05T03:32:47Z",
+      "collectedAtUtc": "2026-12-05T03:32:36Z",
+      "bodyChars": 9892,
+      "bodySha256": "f4279641f89f47a13b2bd743f35c215f74c82f1cf9a86491248f7d60ec8d2448",
+      "excerpt": "PCT Yearly Review The PCT Yearly Review summarizes PCT activities and contains a comprehensive set of statistics relating to PCT international applications, as well as statistics relating to PCT national phase entries, and to the overall performance of the PCT System. The review also contains a special theme which provides a short descriptive analysis on a topical issue related to the PCT System. iStockphoto.com/Alex_Bond Patent Cooperation Treaty Yearly Review 2026 - Executive Summary The International Patent System Author(s): World Intellectual Property Organization; Publication year: 2026 This executive brief identifies the key trends in the use of the WIPO-administered Patent Cooperation Treaty (PCT) and provides a summary of the statistics reported in the PCT Yearly Review 2026. Patent Cooperation Treaty Yearly Review – 2026 The International Patent System Publication year: 2026 Comprehensive facts, figures and analysis of the international patent system. Patent Cooperation Treaty Yearly Review 2025 - Executive Summary The International Patent System Author(s): World Intellectual Property Organization; Publication year: 2025 This executive brief identifies the key trends in the use of the WIPO-administered Patent Cooperation Treaty (PCT) and provides a summary of the statistics reported in the PCT Yearly Review 2025. Patent Cooperation Treaty Yearly Review – 2025 The Inter"
+    },
+    {
+      "bundle": "IND_IATA",
+      "row": 1,
+      "title": "Publications",
+      "url": "https://www.iata.org/en/publications/",
+      "feedPublishedAtUtc": "",
+      "articleFetchedAtUtc": "2026-12-05T03:32:13Z",
+      "collectedAtUtc": "2026-12-05T03:32:08Z",
+      "bodyChars": 1456,
+      "bodySha256": "7b71f62ed9d43434ff90927c5060667c8b4a8ed55cc3325b3312b6ceebebc77e",
+      "excerpt": "Need Help? Contact us IATA offers the air transport industry a comprehensive suite of information products on a multitude of subjects. More than 300 titles, among which many free downloads are available, covering all aspects of aviation. Manuals, Standards & Regulations Sustainability & Economics Directories Newsletters & Blogs Annual Review IATA Safety Report Airlines Magazine Sign up for IATA News Need Help? Contact us Order your IATA Manuals online Most of IATA Manuals can be purchased online. You can go straight to our Online Store You can view all IATA manuals available on our Manuals, Standards & Regulations page. For those manuals available for online purchase, click on the Buy Now button. For guidance on the new Store and auto-renewal, please visit the IATA Store Help Center. And be sure to review the Shipping Terms and Conditions for important information related to receiving the printed format of IATA’s manuals. For further assistance, please contact our sales team. Digital format  Available on Windows, Apple and Android devices, discover the digital format of IATA's Manuals, Standards & Regulations. Did you know that switching to digital can save you up to 10% including the saving on shipping costs? Advertise in IATA Manuals and on IATA.org Why do 200+ advertisers choose IATA each year? Find out here and see our advertising packages. Resellers A worldwide network of "
+    },
+    {
+      "bundle": "IND_IATA",
+      "row": 2,
+      "title": "Manuals, Standards & Regulations",
+      "url": "https://www.iata.org/en/publications/manuals/",
+      "feedPublishedAtUtc": "",
+      "articleFetchedAtUtc": "2026-12-05T03:32:16Z",
+      "collectedAtUtc": "2026-12-05T03:32:08Z",
+      "bodyChars": 18478,
+      "bodySha256": "0d39c5db4cfd8ac5d55cc309d2f258157cd6e0cf8a97517cf490d16c2ee93d80",
+      "excerpt": "Need Help? Contact us The #1 source for the standards, guidelines and best practices in air transport Need Help? Contact us Select your area of interest Dangerous Goods Special Cargo Cargo Operations Ground Operations Finance, Retailing & Distribution Safety Security Airport Infrastructure Flight & Technical Operations Passenger Experience Travel & Tourism Found 78 Manuals Sort By : Title A-Z Title Z-A Previous 1 Next AIDX ​Aviation Information Data Exchange (AIDX) is the global XML messaging standard for ​exchanging flight data between airlines, airports and third parties Publications Free Airline Operations Free Aircraft Maintenance Optimization Guidelines (AMOG) The Aircraft Maintenance Optimization Guidelines are the most comprehensive summary of aircraft maintenance program basics. Publications Airline Operations Airline Industry Reservations Interline Message Procedures (AIRIMP) The A4A-IATA Reservations Interline Message Procedures (AIRIMP) is the reference for communications standards for the handling of Passenger Reservations Interline Messages. Publications Retailing & Finance Airline Operational Cost Management Guidelines The Guidance Material & Best Practices for Airline Operational Cost Management (AOCM) assists airlines in developing cost reduction program Publications Airline Operations Airline, Airport and Location Coding Databases Airline, Airport and Location "
+    },
+    {
+      "bundle": "IND_IATA",
+      "row": 3,
+      "title": "Sustainability & Economics",
+      "url": "https://www.iata.org/en/publications/economics/",
+      "feedPublishedAtUtc": "",
+      "articleFetchedAtUtc": "2026-12-05T03:32:20Z",
+      "collectedAtUtc": "2026-12-05T03:32:08Z",
+      "bodyChars": 3271,
+      "bodySha256": "8cd6f176350370faf3ca7577de3c51a8948e119e73b3d8f5905e2293b844fbb1",
+      "excerpt": "Analyses and key forecasts for the industry, and perspectives on the world it operates in.  Chart of the Week - 4 December 2026 Can e-HEFA Help Narrow the e-SAF Supply Gap? Learn More October 2026 Air Cargo Market Analysis Learn More October 2026 Air Passenger Market Analysis Learn More November 2026 Quantifying International Catering Waste Learn More . Learn More . Learn More More on Sustainability See all Sustainability Reports Explore our library of sustainability publications. More on Economics See all Economics Reports Browse through all the IATA Economics reports published since 2005. Economics Publications Air Passenger: Monthly Market Analysis Subdued Passenger Traffic in October. Air Cargo: Monthly Market Analysis Air Cargo Growth Remains Solid as Capacity Barely Expands. Jet Fuel Price Monitor: Weekly Update Average prices paid at the refinery for aviation jet fuel.   Value of Aviation - Country Reports A list of IATA's reports about the value of air transport in over 90 countries. Global Outlook for Air Transport - June 2026 A semi-annual report about developments in the airline industry, the context in which it is operating, and the challenges it is facing. Quarterly Air Transport Chartbook - Q3 2026 A quarterly review of the industry passenger, cargo, and financial performance. Subscribe to IATA Economics Briefings Sign up for IATA News See all Economics Publicatio"
+    },
+    {
+      "bundle": "US_BROOKINGS",
+      "row": 1,
+      "title": "Centers, projects, and initiatives | Brookings",
+      "url": "https://www.brookings.edu/programs/foreign-policy/centers-projects-and-initiatives/",
+      "feedPublishedAtUtc": "",
+      "articleFetchedAtUtc": "2026-12-05T03:35:56Z",
+      "collectedAtUtc": "2026-12-05T03:35:50Z",
+      "bodyChars": 3648,
+      "bodySha256": "fb22fe64c4277395bd7f1e0f60c6b64f27156427bd692d6f4a639b9c8a65731c",
+      "excerpt": "Centers, projects, and initiatives The Foreign Policy program conducts its research through its five major regionally and functionally oriented centers, as well as an array of dedicated projects and initiatives, staffed by independent experts with expertise ranging from military reform to the geopolitics of energy. For information on general employment, fellowships, internships, and guest affiliations, please reference the employment section of the Brookings website. Centers Expand Centers Center for Asia Policy Studies Center for Asia Policy Studies The Center for Asia Policy Studies conducts research, analysis, and exchange on issues facing Asia and the United States in the region. Center for Middle East Policy Center for Middle East Policy The Center for Middle East Policy is dedicated to the formulation of more effective and sustainable U.S. policy toward the Middle East. Center on the United States and Europe Center on the United States and Europe The Center on the United States and Europe’s mission is to offer research and recommendations on developments in Europe and global challenges that affect trans-Atlantic relations. John L. Thornton China Center John L. Thornton China Center The John L. Thornton China Center develops timely, independent analyses and policy recommendations to address long-standing challenges related to U.S.-China relations and China’s internal devel"
+    },
+    {
+      "bundle": "US_BROOKINGS",
+      "row": 2,
+      "title": "Experts and staff | Brookings",
+      "url": "https://www.brookings.edu/programs/foreign-policy/experts/",
+      "feedPublishedAtUtc": "",
+      "articleFetchedAtUtc": "2026-12-05T03:36:00Z",
+      "collectedAtUtc": "2026-12-05T03:35:50Z",
+      "bodyChars": 12253,
+      "bodySha256": "b81ca60f6db8d1ab07288891fd2e1e4a9a29b14e4408aa32ccbca80cb983152b",
+      "excerpt": "Experts and staff Our scholars engage in in-depth, nonpartisan research and analysis aimed at advancing solutions to the toughest problems by providing concrete policy recommendations. Experts Marsin Alshamary Nonresident Fellow - Foreign Policy, Center for Middle East Policy Hady Amr Nonresident Senior Fellow - Foreign Policy, Center for Middle East Policy Aslı Aydıntaşbaş Fellow - Foreign Policy, Center on the United States and Europe, Director - The Turkey Project Pavel K. Baev Nonresident Senior Fellow - Foreign Policy, Center on the United States and Europe Jeffrey Ball Nonresident Senior Fellow - Foreign Policy, Energy Security and Climate Initiative Carlo Bastasin Nonresident Senior Fellow - Foreign Policy, Center on the United States and Europe Mariana Budjeryn Nonresident Senior Fellow - Foreign Policy, Center on the United States and Europe Richard C. Bush Nonresident Senior Fellow - Foreign Policy, Center for Asia Policy Studies, John L. Thornton China Center David Cadier Visiting Fellow - Foreign Policy, Center on the United States and Europe Bruno Cardoso Reis Nonresident Senior Fellow - Foreign Policy, Center on the United States and Europe Kyle Chan Fellow - Foreign Policy, John L. Thornton China Center John Culver Nonresident Senior Fellow - Foreign Policy, John L. Thornton China Center Jonathan A. Czin Michael H. Armacost Chair in Foreign Policy Studies, Fellow"
+    },
+    {
+      "bundle": "US_BROOKINGS",
+      "row": 3,
+      "title": "Books",
+      "url": "https://www.brookings.edu/programs/foreign-policy/books/",
+      "feedPublishedAtUtc": "",
+      "articleFetchedAtUtc": null,
+      "collectedAtUtc": "2026-12-05T03:35:50Z",
+      "bodyChars": 5,
+      "bodySha256": "9da7f76bc81d2f4e5ee6a83817f7a1db2aadbc9ca13726b0c40b6ace756dce0c",
+      "excerpt": "Books"
+    }
+  ],
+  "deliveryIdentity": [
+    {
+      "bundle": "IFANR_CN",
+      "taskId": "MODELSCOPE:CN:IFANR:0001",
+      "idempotencyKey": "2db3d7188cabe97e7545bcdeaea180ab724e30e72101c14b0f360d35b18cfe67",
+      "originalUrl": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+      "contentSha256": "93da1129cfb4fd7d767c335ae5245013c200ee9b6df81dcc5b3cd9e8151d9647",
+      "recordSha256": "c9797116e7806cd3537dbfddff29d89577cd274b2c10e531516894dbdfcce4f8",
+      "collectedAtUtc": "2026-12-05T03:36:22Z",
+      "sourceCode": "IFANR_CN",
+      "domainCode": "research_institutes"
+    },
+    {
+      "bundle": "IFANR_CN",
+      "taskId": "MODELSCOPE:CN:IFANR:0002",
+      "idempotencyKey": "5063eb88fdd078a894226d1b2c063208e9c454fe17cc4f44677fc153daae7dc2",
+      "originalUrl": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+      "contentSha256": "bc540d88b7df9bdac58582a3ee1ff713e5b5e93f9ef9dce2869ce718c4390dce",
+      "recordSha256": "e11ac60abcc60fc0b774084cc26c67889d24d80a776fc2a421963a94626e1ebd",
+      "collectedAtUtc": "2026-12-05T03:36:22Z",
+      "sourceCode": "IFANR_CN",
+      "domainCode": "research_institutes"
+    },
+    {
+      "bundle": "IFANR_CN",
+      "taskId": "MODELSCOPE:CN:IFANR:0003",
+      "idempotencyKey": "16ce8420b54c7637da0957329c8e02c5bdb055a10abec369ac1fd38d1dfaba7d",
+      "originalUrl": "https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign",
+      "contentSha256": "3148abf2aabb942d74b32250f808aafa534a27e02871f3bbf94ff52ff236f117",
+      "recordSha256": "cf711460540b082efd6f89979e2be8751f014a54d92fab7079c68d9b1a4cefe9",
+      "collectedAtUtc": "2026-12-05T03:36:22Z",
+      "sourceCode": "IFANR_CN",
+      "domainCode": "research_institutes"
+    },
+    {
+      "bundle": "SSPAI_CN",
+      "taskId": "MODELSCOPE:CN:SSPAI:0001",
+      "idempotencyKey": "8f7095d5c079144572fc36d68619a709c069345a2e96c73cf287f6eac899b438",
+      "originalUrl": "https://sspai.com/post/120038",
+      "contentSha256": "2465fd10dbc253d2cf892e9a6ff2e7b5cd6d259f65f89c42e072b714682dbaf0",
+      "recordSha256": "cfa432ce6eaaed09c401dfb86c0c45e97ea829a90bd7f38c87ab53d19690549b",
+      "collectedAtUtc": "2026-12-05T03:36:08Z",
+      "sourceCode": "SSPAI_CN",
+      "domainCode": "research_institutes"
+    },
+    {
+      "bundle": "SSPAI_CN",
+      "taskId": "MODELSCOPE:CN:SSPAI:0002",
+      "idempotencyKey": "8c1d01f1d48f06835f74dcac7af7ae3287e21ee794c3d703edaee536f461ac04",
+      "originalUrl": "https://sspai.com/post/119145",
+      "contentSha256": "34986fe31ce8c5fd85f5299638c77487fc0214623dfb8b55aaaa876930b95c58",
+      "recordSha256": "5fcb37b461019f787a69aa61553bd0bc3dfe2fd55fc260cb70920183b40f7ab7",
+      "collectedAtUtc": "2026-12-05T03:36:08Z",
+      "sourceCode": "SSPAI_CN",
+      "domainCode": "research_institutes"
+    },
+    {
+      "bundle": "SSPAI_CN",
+      "taskId": "MODELSCOPE:CN:SSPAI:0003",
+      "idempotencyKey": "d457963382798ca646d003abf5d6a1f9e0ff28d17f57e1147ae85527da747209",
+      "originalUrl": "https://sspai.com/post/119956",
+      "contentSha256": "6b27deda4bd4da81a1d19f7b53f29988c833fbecd7524a83e09555770367a3f8",
+      "recordSha256": "d3e15190db78d132813b20cdea504275d637672c9925279fc382076202e0e5b6",
+      "collectedAtUtc": "2026-12-05T03:36:08Z",
+      "sourceCode": "SSPAI_CN",
+      "domainCode": "research_institutes"
+    },
+    {
+      "bundle": "SIGNAL_ARXIV",
+      "taskId": "KAGGLE:GLOBAL:SIGNAL_ARXIV:0001",
+      "idempotencyKey": "f71b2b0748cd1095e84fda366d50a3a7417e0c797c153a31667ad67a18c925a5",
+      "originalUrl": "https://arxiv.org/list/cs.AI/recent?skip=0&amp;show=50",
+      "contentSha256": "cc05c6b4ca43c0c2a0b61c6ce1f0d19b419d15c53e1fb4b78f8030bf8f1d9acf",
+      "recordSha256": "32a42d4c91985b6f75dc15a7b7a27e1054eaa6eab4f917d60c6a98ef4431745d",
+      "collectedAtUtc": "2026-12-05T03:34:55Z",
+      "sourceCode": "SIGNAL_ARXIV",
+      "domainCode": "research_institutes"
+    },
+    {
+      "bundle": "SIGNAL_ARXIV",
+      "taskId": "KAGGLE:GLOBAL:SIGNAL_ARXIV:0002",
+      "idempotencyKey": "f3b90cd1017a0252bfd378833eb59f14d847a998ac1ac0c4b8d773ae1963cb81",
+      "originalUrl": "https://arxiv.org/list/cs.AI/recent?skip=250&amp;show=50",
+      "contentSha256": "09e452ae13272dccddfff2adea72267aa5dde20f395fdb476bf08b7cd6cae476",
+      "recordSha256": "b488ddae9cf0aa8c35d73a311d1755a4a03e486d91927eb399f2228ef6731fc3",
+      "collectedAtUtc": "2026-12-05T03:34:55Z",
+      "sourceCode": "SIGNAL_ARXIV",
+      "domainCode": "research_institutes"
+    },
+    {
+      "bundle": "SIGNAL_ARXIV",
+      "taskId": "KAGGLE:GLOBAL:SIGNAL_ARXIV:0003",
+      "idempotencyKey": "6774ee4e7b02c0a68a9fb52a42564426acf4301a9deb4e75a6eecd66500f4a01",
+      "originalUrl": "https://arxiv.org/list/cs.AI/recent?skip=500&amp;show=50",
+      "contentSha256": "e785ad017cb10dd5b0c5a9543696a0a046cffff0872f0de00dc69b99fb19bed9",
+      "recordSha256": "43589363a07fdf822bafc123c03b9dc4b2db4ec6993aaf1e09c1fa00576293bf",
+      "collectedAtUtc": "2026-12-05T03:34:55Z",
+      "sourceCode": "SIGNAL_ARXIV",
+      "domainCode": "research_institutes"
+    },
+    {
+      "bundle": "SOLIDOT_CN",
+      "taskId": "MODELSCOPE:CN:SOLIDOT:0001",
+      "idempotencyKey": "bbd6cb0c091aed73e4402983b86e8314960c13c3bae7fd3ff0b48afa6aad025c",
+      "originalUrl": "https://www.solidot.org/story?sid=86083",
+      "contentSha256": "664117b18a911c7cef1bd44cdc523c25d085426ad84764411e0bb137e3ab972c",
+      "recordSha256": "c5f4e374a9227488457ebfaeacaa5b7ec7f8a3421a93c1fd62d31d8fa23faa15",
+      "collectedAtUtc": "2026-12-05T03:36:35Z",
+      "sourceCode": "SOLIDOT_CN",
+      "domainCode": "research_institutes"
+    },
+    {
+      "bundle": "SOLIDOT_CN",
+      "taskId": "MODELSCOPE:CN:SOLIDOT:0002",
+      "idempotencyKey": "f9347bffad48cfc37d7ccdb987cfeaee50fc111516fa72ee08d10b943b5ba2ee",
+      "originalUrl": "https://www.solidot.org/story?sid=86082",
+      "contentSha256": "69786b2f07f9052b22c1c313fa9f70550e7b933740747dfba2dc29a16f96e302",
+      "recordSha256": "03b989e53677088ab7800f3dfb77cb4ea9f14afdfdda52045403e86da2e7cba7",
+      "collectedAtUtc": "2026-12-05T03:36:35Z",
+      "sourceCode": "SOLIDOT_CN",
+      "domainCode": "research_institutes"
+    },
+    {
+      "bundle": "SOLIDOT_CN",
+      "taskId": "MODELSCOPE:CN:SOLIDOT:0003",
+      "idempotencyKey": "4c8142e3e281589d7e520b659523c3c7dd31f0963871cede07d168ea753b8d5a",
+      "originalUrl": "https://www.solidot.org/story?sid=86081",
+      "contentSha256": "ec430f3964093551de74dcd73dbd70c95770cb1f7807bf91958fc9f2aefbe911",
+      "recordSha256": "45f27fc0daba42bbdbecd501ca4df61ce9e8880e844b0189066120873a894447",
+      "collectedAtUtc": "2026-12-05T03:36:35Z",
+      "sourceCode": "SOLIDOT_CN",
+      "domainCode": "research_institutes"
+    },
+    {
+      "bundle": "INTL_WIPO",
+      "taskId": "KAGGLE:GLOBAL:INTL_WIPO:0001",
+      "idempotencyKey": "ac32ec815d6277c16d5068398920e507090c11a2cbe97f9f450284348078f844",
+      "originalUrl": "https://www.wipo.int/publications/en/",
+      "contentSha256": "ee7b308f922e8723c9b43ac603b3a3193f95a0692fad683eae5b512c560293a4",
+      "recordSha256": "78aa38aa1da0272620ec842b7c864fda7e4aa2166106d9e83861bcf9200b5c46",
+      "collectedAtUtc": "2026-12-05T03:32:36Z",
+      "sourceCode": "INTL_WIPO",
+      "domainCode": "governance_regulation"
+    },
+    {
+      "bundle": "INTL_WIPO",
+      "taskId": "KAGGLE:GLOBAL:INTL_WIPO:0002",
+      "idempotencyKey": "71c9d6de3d7813b417e105b12e4596ec67b5f884c288f56ea2bdc45163c7332c",
+      "originalUrl": "https://www.wipo.int/publications/en/series/index.jsp?id=37",
+      "contentSha256": "07bf9a6f933027ad2f22a8e5495ae6e82e06e48437d3a10102169e7b18b37547",
+      "recordSha256": "e84ffc7dc9c775ef51d50f210eaa73581e1565a022531023d244fd3a8f7bb075",
+      "collectedAtUtc": "2026-12-05T03:32:36Z",
+      "sourceCode": "INTL_WIPO",
+      "domainCode": "governance_regulation"
+    },
+    {
+      "bundle": "INTL_WIPO",
+      "taskId": "KAGGLE:GLOBAL:INTL_WIPO:0003",
+      "idempotencyKey": "572be23e76e217a444ed871756e61882c865594c9b02d9a4afbde905a1598ed3",
+      "originalUrl": "https://www.wipo.int/publications/en/series/index.jsp?id=35",
+      "contentSha256": "f4279641f89f47a13b2bd743f35c215f74c82f1cf9a86491248f7d60ec8d2448",
+      "recordSha256": "17d63cf80133716eccfe8a6dd595c90464ebb47874210d17c636b22030ec2cfc",
+      "collectedAtUtc": "2026-12-05T03:32:36Z",
+      "sourceCode": "INTL_WIPO",
+      "domainCode": "governance_regulation"
+    },
+    {
+      "bundle": "IND_IATA",
+      "taskId": "KAGGLE:GLOBAL:IND_IATA:0001",
+      "idempotencyKey": "3aa53986a8c863c917fcd32d7e3ba0d93877e71506d7a431e5763ada1a63b18c",
+      "originalUrl": "https://www.iata.org/en/publications/",
+      "contentSha256": "7b71f62ed9d43434ff90927c5060667c8b4a8ed55cc3325b3312b6ceebebc77e",
+      "recordSha256": "bead6f2f452f7bc19078937b759403f18e8b2f0bed2f7ccad49a3bc0b727f677",
+      "collectedAtUtc": "2026-12-05T03:32:08Z",
+      "sourceCode": "IND_IATA",
+      "domainCode": "business_capital_insiders"
+    },
+    {
+      "bundle": "IND_IATA",
+      "taskId": "KAGGLE:GLOBAL:IND_IATA:0002",
+      "idempotencyKey": "3849657616b5d84d67878e8c6c82b9e67d9c3af18b00687ad5580f9bfa2ebba4",
+      "originalUrl": "https://www.iata.org/en/publications/manuals/",
+      "contentSha256": "0d39c5db4cfd8ac5d55cc309d2f258157cd6e0cf8a97517cf490d16c2ee93d80",
+      "recordSha256": "b95e78626bb75ec7eff265c27e32232334b89f130b80a15b98c191f82b55847b",
+      "collectedAtUtc": "2026-12-05T03:32:08Z",
+      "sourceCode": "IND_IATA",
+      "domainCode": "business_capital_insiders"
+    },
+    {
+      "bundle": "IND_IATA",
+      "taskId": "KAGGLE:GLOBAL:IND_IATA:0003",
+      "idempotencyKey": "ae170e9ef48c1cdb86d6c917ceda8badb741c804d27e0963c489f47eac464fd6",
+      "originalUrl": "https://www.iata.org/en/publications/economics/",
+      "contentSha256": "8cd6f176350370faf3ca7577de3c51a8948e119e73b3d8f5905e2293b844fbb1",
+      "recordSha256": "be995da8e80ad49c913b42eec14a3ede207ca6fd4357dec840387d3329326a29",
+      "collectedAtUtc": "2026-12-05T03:32:08Z",
+      "sourceCode": "IND_IATA",
+      "domainCode": "business_capital_insiders"
+    },
+    {
+      "bundle": "US_BROOKINGS",
+      "taskId": "KAGGLE:US:US_BROOKINGS:0001",
+      "idempotencyKey": "4a685be09efe021e8a1f732c0ccd9ec071c0eb2c487e9c3b7d068dc8788bfa3f",
+      "originalUrl": "https://www.brookings.edu/programs/foreign-policy/centers-projects-and-initiatives/",
+      "contentSha256": "fb22fe64c4277395bd7f1e0f60c6b64f27156427bd692d6f4a639b9c8a65731c",
+      "recordSha256": "54bddd43d6a4519cb72500b939c14955a72b741a99f2053cf16dce4bdc3e2571",
+      "collectedAtUtc": "2026-12-05T03:35:50Z",
+      "sourceCode": "US_BROOKINGS",
+      "domainCode": "research_institutes"
+    },
+    {
+      "bundle": "US_BROOKINGS",
+      "taskId": "KAGGLE:US:US_BROOKINGS:0002",
+      "idempotencyKey": "dcf8bc51928ee4bcdfcbc0132fd0f9d8382e94b9865503d441e030290c100a0d",
+      "originalUrl": "https://www.brookings.edu/programs/foreign-policy/experts/",
+      "contentSha256": "b81ca60f6db8d1ab07288891fd2e1e4a9a29b14e4408aa32ccbca80cb983152b",
+      "recordSha256": "f1b5c3385ee70177ac24e4e22dc32caca06dd596945f2d085c14fc8d39064a63",
+      "collectedAtUtc": "2026-12-05T03:35:50Z",
+      "sourceCode": "US_BROOKINGS",
+      "domainCode": "research_institutes"
+    },
+    {
+      "bundle": "US_BROOKINGS",
+      "taskId": "KAGGLE:US:US_BROOKINGS:0003",
+      "idempotencyKey": "a6f4cbb55603bfd413bba48b288f7d2eb36aaf5d609af48559b1dea90763dd74",
+      "originalUrl": "https://www.brookings.edu/programs/foreign-policy/books/",
+      "contentSha256": "9da7f76bc81d2f4e5ee6a83817f7a1db2aadbc9ca13726b0c40b6ace756dce0c",
+      "recordSha256": "d7ac5f34bd0e1d1f41440c68f4963669a910497ddf8c2cce7e975d6b36c33c41",
+      "collectedAtUtc": "2026-12-05T03:35:50Z",
+      "sourceCode": "US_BROOKINGS",
+      "domainCode": "research_institutes"
+    }
+  ],
+  "manifests": {
+    "IFANR_CN": {
+      "schemaVersion": "gavi.crawler.delivery-manifest/v1-draft",
+      "platform": "MODELSCOPE",
+      "batchId": "REAL-02-ifanr",
+      "idempotencyKey": "1e93bb7152660dfa9dd668d78c1d922ecf96b3982f43288732b05a14b85243b3",
+      "windowStartUtc": "2026-12-05T03:36:34Z",
+      "windowEndUtc": "2026-12-05T03:36:34Z",
+      "manifestSha256": "1a06c7aa70e7d413a8b2b18f182689a0ebeae372b4fe9f2503d5c79bc2286ebf",
+      "state": "PENDING",
+      "records": 3
+    },
+    "SSPAI_CN": {
+      "schemaVersion": "gavi.crawler.delivery-manifest/v1-draft",
+      "platform": "MODELSCOPE",
+      "batchId": "REAL-01-sspai",
+      "idempotencyKey": "7678c7da0d16562d2aad3e5a6022dcb9152e7ff84e838b52972010bee73b8cc8",
+      "windowStartUtc": "2026-12-05T03:36:20Z",
+      "windowEndUtc": "2026-12-05T03:36:20Z",
+      "manifestSha256": "3775f301a67ece57de39e092ce9ad3dfa08139132e5ace3c33342b5e705647eb",
+      "state": "PENDING",
+      "records": 3
+    },
+    "SIGNAL_ARXIV": {
+      "schemaVersion": "gavi.crawler.delivery-manifest/v1-draft",
+      "platform": "KAGGLE",
+      "batchId": "REAL-r2-signal_arxiv",
+      "idempotencyKey": "579fecf3155c33f556e8cec4e461b169b427dd8af1216c764e26aa3bc69d04ab",
+      "windowStartUtc": "2026-12-05T03:35:05Z",
+      "windowEndUtc": "2026-12-05T03:35:05Z",
+      "manifestSha256": "62964fae3af25c6aeddfe9355667bb0d269e243813e6211a6b6497d700733423",
+      "state": "PENDING",
+      "records": 3
+    },
+    "SOLIDOT_CN": {
+      "schemaVersion": "gavi.crawler.delivery-manifest/v1-draft",
+      "platform": "MODELSCOPE",
+      "batchId": "REAL-03-solidot",
+      "idempotencyKey": "538321852429cc1cca384d3d3cf931ec604a5c89510a8c552af09162a960582d",
+      "windowStartUtc": "2026-12-05T03:36:46Z",
+      "windowEndUtc": "2026-12-05T03:36:46Z",
+      "manifestSha256": "c5482dfe22ec2da74bfd856df805d25c9d78e20f9710582045c13df380715227",
+      "state": "PENDING",
+      "records": 3
+    },
+    "INTL_WIPO": {
+      "schemaVersion": "gavi.crawler.delivery-manifest/v1-draft",
+      "platform": "KAGGLE",
+      "batchId": "REAL-r2-intl_wipo",
+      "idempotencyKey": "6bb63a4ee6f2a7742457925804f9827caef13cb60090a00e701fa6f3e739c738",
+      "windowStartUtc": "2026-12-05T03:32:47Z",
+      "windowEndUtc": "2026-12-05T03:32:47Z",
+      "manifestSha256": "35b569d4a103487002fd2c438730c0eb706dd009b7e50e7807b872b212f49f9e",
+      "state": "PENDING",
+      "records": 3
+    },
+    "IND_IATA": {
+      "schemaVersion": "gavi.crawler.delivery-manifest/v1-draft",
+      "platform": "KAGGLE",
+      "batchId": "REAL-r2-ind_iata",
+      "idempotencyKey": "64bc6e8beb1a43ef1a1a96bbae7863a67d27266718ac8e9a53d1c0bf8247820b",
+      "windowStartUtc": "2026-12-05T03:32:20Z",
+      "windowEndUtc": "2026-12-05T03:32:20Z",
+      "manifestSha256": "6577dd4aa6761c3ab337dc1995d2220a9775fcf5fd2b429ae940664342fdffba",
+      "state": "PENDING",
+      "records": 3
+    },
+    "US_BROOKINGS": {
+      "schemaVersion": "gavi.crawler.delivery-manifest/v1-draft",
+      "platform": "KAGGLE",
+      "batchId": "REAL-r2-us_brookings",
+      "idempotencyKey": "3e6f379a9806d07c1b63c0ee0dcf3459ae587e54177c64b837d29291ee74cedd",
+      "windowStartUtc": "2026-12-05T03:36:04Z",
+      "windowEndUtc": "2026-12-05T03:36:04Z",
+      "manifestSha256": "0af3fbc57cb652d4702286b1765f91a003402b53e2ca778f462badce1f246c80",
+      "state": "PENDING",
+      "records": 3
+    }
+  },
+  "platformRunEvidence": {
+    "IFANR_CN": {
+      "evidenceLevel": "REAL_ARTICLE_BODY",
+      "verify": {
+        "verified": true,
+        "records": 3,
+        "manifestSha256": "1a06c7aa70e7d413a8b2b18f182689a0ebeae372b4fe9f2503d5c79bc2286ebf"
+      },
+      "notVerified": [
+        "runtimeLimit",
+        "schedulingCapability",
+        "interruptionRecovery",
+        "platformDeployment",
+        "serverReceiveAndIngest",
+        "domesticSourceRouting"
+      ],
+      "bodyUpgrade": {
+        "status": "OK",
+        "articlesTried": 3,
+        "bodiesUpgraded": 3,
+        "evidenceLevel": "REAL_ARTICLE_BODY"
+      },
+      "collection": {
+        "collectedAtUtc": "2026-12-05T03:36:22Z",
+        "recordsWritten": 3,
+        "evidenceLevel": "REAL_SOURCE_FEED"
+      }
+    },
+    "SSPAI_CN": {
+      "evidenceLevel": "REAL_ARTICLE_BODY",
+      "verify": {
+        "verified": true,
+        "records": 3,
+        "manifestSha256": "3775f301a67ece57de39e092ce9ad3dfa08139132e5ace3c33342b5e705647eb"
+      },
+      "notVerified": [
+        "runtimeLimit",
+        "schedulingCapability",
+        "interruptionRecovery",
+        "platformDeployment",
+        "serverReceiveAndIngest",
+        "domesticSourceRouting"
+      ],
+      "bodyUpgrade": {
+        "status": "OK",
+        "articlesTried": 3,
+        "bodiesUpgraded": 3,
+        "evidenceLevel": "REAL_ARTICLE_BODY"
+      },
+      "collection": {
+        "collectedAtUtc": "2026-12-05T03:36:08Z",
+        "recordsWritten": 3,
+        "evidenceLevel": "REAL_SOURCE_FEED"
+      }
+    },
+    "SIGNAL_ARXIV": {
+      "evidenceLevel": "REAL_ARTICLE_BODY",
+      "verify": {
+        "verified": true,
+        "records": 3,
+        "manifestSha256": "62964fae3af25c6aeddfe9355667bb0d269e243813e6211a6b6497d700733423"
+      },
+      "notVerified": [
+        "runtimeLimit",
+        "schedulingCapability",
+        "interruptionRecovery",
+        "platformDeployment",
+        "serverReceiveAndIngest",
+        "domesticSourceRouting",
+        "robotsTxtPreCheckByScopePolicy"
+      ],
+      "bodyUpgrade": {
+        "status": "OK",
+        "articlesTried": 3,
+        "bodiesUpgraded": 3,
+        "evidenceLevel": "REAL_ARTICLE_BODY"
+      },
+      "collection": {
+        "collectedAtUtc": "2026-12-05T03:34:55Z",
+        "recordsWritten": 3,
+        "evidenceLevel": "REAL_HTML_COLUMN"
+      }
+    },
+    "SOLIDOT_CN": {
+      "evidenceLevel": "REAL_ARTICLE_BODY",
+      "verify": {
+        "verified": true,
+        "records": 3,
+        "manifestSha256": "c5482dfe22ec2da74bfd856df805d25c9d78e20f9710582045c13df380715227"
+      },
+      "notVerified": [
+        "runtimeLimit",
+        "schedulingCapability",
+        "interruptionRecovery",
+        "platformDeployment",
+        "serverReceiveAndIngest",
+        "domesticSourceRouting"
+      ],
+      "bodyUpgrade": {
+        "status": "OK",
+        "articlesTried": 3,
+        "bodiesUpgraded": 3,
+        "evidenceLevel": "REAL_ARTICLE_BODY"
+      },
+      "collection": {
+        "collectedAtUtc": "2026-12-05T03:36:35Z",
+        "recordsWritten": 3,
+        "evidenceLevel": "REAL_SOURCE_FEED"
+      }
+    },
+    "INTL_WIPO": {
+      "evidenceLevel": "REAL_ARTICLE_BODY",
+      "verify": {
+        "verified": true,
+        "records": 3,
+        "manifestSha256": "35b569d4a103487002fd2c438730c0eb706dd009b7e50e7807b872b212f49f9e"
+      },
+      "notVerified": [
+        "runtimeLimit",
+        "schedulingCapability",
+        "interruptionRecovery",
+        "platformDeployment",
+        "serverReceiveAndIngest",
+        "domesticSourceRouting",
+        "robotsTxtPreCheckByScopePolicy"
+      ],
+      "bodyUpgrade": {
+        "status": "OK",
+        "articlesTried": 3,
+        "bodiesUpgraded": 3,
+        "evidenceLevel": "REAL_ARTICLE_BODY"
+      },
+      "collection": {
+        "collectedAtUtc": "2026-12-05T03:32:36Z",
+        "recordsWritten": 3,
+        "evidenceLevel": "REAL_HTML_COLUMN"
+      }
+    },
+    "IND_IATA": {
+      "evidenceLevel": "REAL_ARTICLE_BODY",
+      "verify": {
+        "verified": true,
+        "records": 3,
+        "manifestSha256": "6577dd4aa6761c3ab337dc1995d2220a9775fcf5fd2b429ae940664342fdffba"
+      },
+      "notVerified": [
+        "runtimeLimit",
+        "schedulingCapability",
+        "interruptionRecovery",
+        "platformDeployment",
+        "serverReceiveAndIngest",
+        "domesticSourceRouting",
+        "robotsTxtPreCheckByScopePolicy"
+      ],
+      "bodyUpgrade": {
+        "status": "OK",
+        "articlesTried": 3,
+        "bodiesUpgraded": 3,
+        "evidenceLevel": "REAL_ARTICLE_BODY"
+      },
+      "collection": {
+        "collectedAtUtc": "2026-12-05T03:32:08Z",
+        "recordsWritten": 3,
+        "evidenceLevel": "REAL_HTML_COLUMN"
+      }
+    },
+    "US_BROOKINGS": {
+      "evidenceLevel": "REAL_ARTICLE_BODY",
+      "verify": {
+        "verified": true,
+        "records": 3,
+        "manifestSha256": "0af3fbc57cb652d4702286b1765f91a003402b53e2ca778f462badce1f246c80"
+      },
+      "notVerified": [
+        "runtimeLimit",
+        "schedulingCapability",
+        "interruptionRecovery",
+        "platformDeployment",
+        "serverReceiveAndIngest",
+        "domesticSourceRouting",
+        "robotsTxtPreCheckByScopePolicy"
+      ],
+      "bodyUpgrade": {
+        "status": "OK",
+        "articlesTried": 3,
+        "bodiesUpgraded": 2,
+        "evidenceLevel": "REAL_ARTICLE_BODY"
+      },
+      "collection": {
+        "collectedAtUtc": "2026-12-05T03:35:50Z",
+        "recordsWritten": 3,
+        "evidenceLevel": "REAL_HTML_COLUMN"
+      }
+    }
+  }
+}
