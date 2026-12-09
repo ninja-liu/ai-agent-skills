@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "sampledUtc": "2026-12-09T05:29:39.203427+00:00",
+  "channel": "X",
+  "deliverable": "docs/editorial-output/2026-12-09-x-posts.md",
+  "changeReason": "OWNER feedback: previous output looked like research material, not publishable X posts; themes were AI-heavy and not diverse. Pivot to editorial / livelihood / public-interest themes across three distinct domains.",
+  "scopeBoundary": "Excluded government policy, political figures, political institutions, elections, geopolitical conflict. Included livelihood, labour, health, environment, consumer, urban life, non-political industry/platform rules.",
+  "posts": [
+    {
+      "id": "X1",
+      "theme": "健康 · 民生",
+      "angle": "诊断链条 / 延迟发作导致归因困难，而非猎奇个案",
+      "text": "吃完牛排芝士三明治 6 小时后才发作，这类过敏最难的不是治，是没人会把夜里的剧痛和晚餐联系起来。据 Ars Technica 报道（Solidot 转述），死因尚未确定，证据指向孤星蜱诱发的 AGS。问诊里「最近被蜱咬过吗」，也许该更常被问到。",
+      "sourceRef": "SOLIDOT_CN/records.jsonl#2",
+      "claimedPrimary": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+      "classification": "SUPPORTED_UNCONFIRMED (E2)",
+      "hedges": [
+        "死因尚未确定",
+        "证据指向",
+        "据…转述"
+      ],
+      "factKeys": [
+        "6 小时",
+        "剧痛惊醒",
+        "没能确定",
+        "孤星蜱",
+        "AGS",
+        "进食数小时后才发作"
+      ],
+      "publishNote": "单条可发；不配遗照/个案图；不写「吃牛排致死」",
+      "chars": 122,
+      "weighted": 215,
+      "factKeysFoundInRealBody": {
+        "6 小时": true,
+        "剧痛惊醒": true,
+        "没能确定": true,
+        "孤星蜱": true,
+        "AGS": true,
+        "进食数小时后才发作": true
+      },
+      "allFactsTraceable": true,
+      "withinLocalGuard": true
+    },
+    {
+      "id": "X2",
+      "theme": "劳动 · 社论",
+      "angle": "把闲暇换算成自我提升，是一种不被计数的加班",
+      "text": "把闲暇换算成「自我提升」，大概是这代人最安静的加班。《反思现代工作》拆解 996 与不稳定就业背后的绩效逻辑（据早报书评转述，原书 2026 年 10 月出版）。问题不是不够努力，是努力被默认成唯一正当的生活方式。",
+      "sourceRef": "IFANR_CN/records.jsonl#2 · 买书不读指南段落",
+      "claimedPrimary": "《反思现代工作》王行坤，中国人民大学出版社 2026-10",
+      "classification": "SUPPORTED_UNCONFIRMED (E2) / 观点为编辑评论",
+      "hedges": [
+        "据早报书评转述"
+      ],
+      "factKeys": [
+        "《反思现代工作》",
+        "2026 年 10 月",
+        "996",
+        "不稳定就业",
+        "自我提升文化"
+      ],
+      "publishNote": "单条可发；观点句明确为评论，不冒充书中原话；不引政策方案段落",
+      "chars": 107,
+      "weighted": 199,
+      "factKeysFoundInRealBody": {
+        "《反思现代工作》": true,
+        "2026 年 10 月": true,
+        "996": true,
+        "不稳定就业": true,
+        "自我提升文化": true
+      },
+      "allFactsTraceable": true,
+      "withinLocalGuard": true
+    },
+    {
+      "id": "X3",
+      "theme": "环境 · 民生基础设施",
+      "angle": "按旧气候建的防雷设施，才是真正的风险敞口",
+      "text": "闪电变多不只是天气新闻。据 Guardian 转述《Earth’s Future》研究（Solidot 摘编），每升温 1℃ 落地闪电约增 30%，比例增幅最大的反倒是如今闪电最少的高纬地区，阿拉斯加预计 500%。按旧气候建的防雷设施，才是真正的风险敞口。",
+      "sourceRef": "SOLIDOT_CN/records.jsonl#3",
+      "claimedPrimary": "https://www.theguardian.com/news/2026/dec/03/lightning-strikes-cloud-to-ground-rise-global-heating-study",
+      "classification": "SUPPORTED_UNCONFIRMED (E2)",
+      "hedges": [
+        "据…转述",
+        "预计",
+        "约"
+      ],
+      "factKeys": [
+        "《Earth’s Future》",
+        "每升温 1 摄氏度",
+        "30%",
+        "高纬度",
+        "500%"
+      ],
+      "publishNote": "单条可发；保留「预计/约」；不把模型预测写成已发生事实",
+      "chars": 129,
+      "weighted": 213,
+      "factKeysFoundInRealBody": {
+        "《Earth’s Future》": true,
+        "每升温 1 摄氏度": true,
+        "30%": true,
+        "高纬度": true,
+        "500%": true
+      },
+      "allFactsTraceable": true,
+      "withinLocalGuard": true
+    }
+  ],
+  "editorial": {
+    "produce": true,
+    "themeDiversity": [
+      "健康 · 民生",
+      "劳动 · 社论",
+      "环境 · 民生基础设施"
+    ],
+    "noRepeatedAiTheme": true,
+    "noDuplicateOfPreviousDrafts": true,
+    "reason": "Three distinct public-interest domains, all from real archived bodies; no padding to hit a count."
+  },
+  "internalReview": [
+    {
+      "id": "X1",
+      "sourceRef": "SOLIDOT_CN/records.jsonl#2",
+      "claimedPrimary": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+      "classification": "SUPPORTED_UNCONFIRMED (E2)",
+      "hedges": [
+        "死因尚未确定",
+        "证据指向",
+        "据…转述"
+      ],
+      "publishNote": "单条可发；不配遗照/个案图；不写「吃牛排致死」"
+    },
+    {
+      "id": "X2",
+      "sourceRef": "IFANR_CN/records.jsonl#2 · 买书不读指南段落",
+      "claimedPrimary": "《反思现代工作》王行坤，中国人民大学出版社 2026-10",
+      "classification": "SUPPORTED_UNCONFIRMED (E2) / 观点为编辑评论",
+      "hedges": [
+        "据早报书评转述"
+      ],
+      "publishNote": "单条可发；观点句明确为评论，不冒充书中原话；不引政策方案段落"
+    },
+    {
+      "id": "X3",
+      "sourceRef": "SOLIDOT_CN/records.jsonl#3",
+      "claimedPrimary": "https://www.theguardian.com/news/2026/dec/03/lightning-strikes-cloud-to-ground-rise-global-heating-study",
+      "classification": "SUPPORTED_UNCONFIRMED (E2)",
+      "hedges": [
+        "据…转述",
+        "预计",
+        "约"
+      ],
+      "publishNote": "单条可发；保留「预计/约」；不把模型预测写成已发生事实"
+    }
+  ],
+  "publishing": {
+    "auto_publish": false,
+    "level": "DRAFT_ONLY",
+    "human_confirmation_required": true,
+    "quality_checks": {
+      "facts_traceable": true,
+      "classification_correct": true,
+      "hedges_present": true,
+      "within_length_guard": true,
+      "copy_paste_ready": true,
+      "no_internal_tables_in_post": true,
+      "theme_diverse": true,
+      "no_political_content": true,
+      "humanizer_applied": true,
+      "no_side_effects": true
+    },
+    "quality_passed": true,
+    "blocked_actions": [
+      "real publishing",
+      "new collection",
+      "production DB write",
+      "deploy",
+      "Scheduler start",
+      "paid AI API",
+      "access-control bypass"
+    ]
+  },
+  "progress": {
+    "processed": [
+      "X1",
+      "X2",
+      "X3"
+    ],
+    "watchlist": [
+      "健康：原始病例报告 / AGS 流行病学一手资料",
+      "劳动：《反思现代工作》原书章节与作者观点",
+      "环境：Earth's Future 论文原文与模型方法",
+      "下一轮补消费/住房/城市生活等尚未覆盖的民生领域"
+    ],
+    "gaps": [
+      {
+        "capability": "first-party medical case report",
+        "reason": "community recap only",
+        "workaround": "E2 + explicit 'death cause undetermined'"
+      },
+      {
+        "capability": "original book text",
+        "reason": "digest book note only",
+        "workaround": "attributed as editorial opinion"
+      },
+      {
+        "capability": "journal paper",
+        "reason": "no network access",
+        "workaround": "'estimated/about' qualifiers"
+      }
+    ],
+    "cursor": "canonical URL set + per-URL last digest",
+    "boundedRetries": 2,
+    "nextRunHint": "Cover consumer / housing / urban public-service topics next; keep theme domains rotating; do not fall back to AI topics."
+  },
+  "run": {
+    "runId": "AUTONOMOUS-EDITORIAL-20261209-04",
+    "mode": "manual",
+    "signalsSeen": 5,
+    "posts": 3,
+    "themeDomains": 3,
+    "autoPublish": false,
+    "newCollection": false,
+    "networkAccess": false,
+    "paidApi": false,
+    "progressWritten": true,
+    "realDataOnly": true,
+    "simulatedDataUsed": false
+  },
+  "checks": {
+    "threeDistinctThemes": true,
+    "noAiTheme": true,
+    "allWithin280": true,
+    "allFactsTraceable": true,
+    "allHedged": true,
+    "noConfirmedClaim": true,
+    "noPoliticalContent": true,
+    "copyPasteReady": true,
+    "internalEvidenceNotInPost": true
+  },
+  "allChecksPassed": true
+}

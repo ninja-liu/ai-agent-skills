@@ -1,0 +1,120 @@
+{
+  "sampledUtc": "2026-12-09T05:27:27.625363+00:00",
+  "channel": "X (single post, copy-paste ready)",
+  "dataClass": "REAL_ARCHIVED_2026-12-05",
+  "themePolicy": "livelihood / editorial / public-interest; NO political figures, government policy, elections, geopolitical conflict; NO repeated AI themes",
+  "internalVerificationSeparate": true,
+  "posts": [
+    {
+      "id": "X1",
+      "theme": "健康 · 民生",
+      "angle": "诊断链条 / 延迟发作导致归因困难，而非猎奇个案",
+      "text": "吃完牛排芝士三明治 6 小时后才发作，这类过敏最难的不是治，是没人会把夜里的剧痛和晚餐联系起来。据 Ars Technica 报道（Solidot 转述），死因尚未确定，证据指向孤星蜱诱发的 AGS。问诊里「最近被蜱咬过吗」，也许该更常被问到。",
+      "sourceRef": "SOLIDOT_CN/records.jsonl#2",
+      "claimedPrimary": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+      "classification": "SUPPORTED_UNCONFIRMED (E2)",
+      "hedges": [
+        "死因尚未确定",
+        "证据指向",
+        "据…转述"
+      ],
+      "factKeys": [
+        "6 小时",
+        "剧痛惊醒",
+        "没能确定",
+        "孤星蜱",
+        "AGS",
+        "进食数小时后才发作"
+      ],
+      "publishNote": "单条可发；不配遗照/个案图；不写「吃牛排致死」",
+      "chars": 122,
+      "weighted": 215,
+      "factKeysFoundInRealBody": {
+        "6 小时": true,
+        "剧痛惊醒": true,
+        "没能确定": true,
+        "孤星蜱": true,
+        "AGS": true,
+        "进食数小时后才发作": true
+      },
+      "allFactsTraceable": true,
+      "withinLocalGuard": true
+    },
+    {
+      "id": "X2",
+      "theme": "劳动 · 社论",
+      "angle": "把闲暇换算成自我提升，是一种不被计数的加班",
+      "text": "把闲暇换算成「自我提升」，大概是这代人最安静的加班。《反思现代工作》拆解 996 与不稳定就业背后的绩效逻辑（据早报书评转述，原书 2026 年 10 月出版）。问题不是不够努力，是努力被默认成唯一正当的生活方式。",
+      "sourceRef": "IFANR_CN/records.jsonl#2 · 买书不读指南段落",
+      "claimedPrimary": "《反思现代工作》王行坤，中国人民大学出版社 2026-10",
+      "classification": "SUPPORTED_UNCONFIRMED (E2) / 观点为编辑评论",
+      "hedges": [
+        "据早报书评转述"
+      ],
+      "factKeys": [
+        "《反思现代工作》",
+        "2026 年 10 月",
+        "996",
+        "不稳定就业",
+        "自我提升文化"
+      ],
+      "publishNote": "单条可发；观点句明确为评论，不冒充书中原话；不引政策方案段落",
+      "chars": 107,
+      "weighted": 199,
+      "factKeysFoundInRealBody": {
+        "《反思现代工作》": true,
+        "2026 年 10 月": true,
+        "996": true,
+        "不稳定就业": true,
+        "自我提升文化": true
+      },
+      "allFactsTraceable": true,
+      "withinLocalGuard": true
+    },
+    {
+      "id": "X3",
+      "theme": "环境 · 民生基础设施",
+      "angle": "按旧气候建的防雷设施，才是真正的风险敞口",
+      "text": "闪电变多不只是天气新闻。据 Guardian 转述《Earth’s Future》研究（Solidot 摘编），每升温 1℃ 落地闪电约增 30%，比例增幅最大的反倒是如今闪电最少的高纬地区，阿拉斯加预计 500%。按旧气候建的防雷设施，才是真正的风险敞口。",
+      "sourceRef": "SOLIDOT_CN/records.jsonl#3",
+      "claimedPrimary": "https://www.theguardian.com/news/2026/dec/03/lightning-strikes-cloud-to-ground-rise-global-heating-study",
+      "classification": "SUPPORTED_UNCONFIRMED (E2)",
+      "hedges": [
+        "据…转述",
+        "预计",
+        "约"
+      ],
+      "factKeys": [
+        "《Earth’s Future》",
+        "每升温 1 摄氏度",
+        "30%",
+        "高纬度",
+        "500%"
+      ],
+      "publishNote": "单条可发；保留「预计/约」；不把模型预测写成已发生事实",
+      "chars": 129,
+      "weighted": 213,
+      "factKeysFoundInRealBody": {
+        "《Earth’s Future》": true,
+        "每升温 1 摄氏度": true,
+        "30%": true,
+        "高纬度": true,
+        "500%": true
+      },
+      "allFactsTraceable": true,
+      "withinLocalGuard": true
+    }
+  ],
+  "checks": {
+    "threeDistinctThemes": true,
+    "noAiTheme": true,
+    "allWithin280": true,
+    "allFactsTraceable": true,
+    "allHedged": true,
+    "noConfirmedClaim": true,
+    "noPoliticalContent": true,
+    "copyPasteReady": true,
+    "internalEvidenceNotInPost": true
+  },
+  "allPassed": true
+}

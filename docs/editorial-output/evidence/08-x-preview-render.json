@@ -1,0 +1,24 @@
+{
+  "sampledUtc": "2026-12-09T05:30:30.290256+00:00",
+  "url": "file:///D:/workspace/opensource/ai-agent-skills/docs/editorial-output/preview-x-20261209.html",
+  "checks": {
+    "js_ran_x_active": true,
+    "research_hidden": true,
+    "tab_x_active": true,
+    "three_cards": true,
+    "three_copy_buttons": true,
+    "weighted_counts": true,
+    "no_external": true,
+    "draft_only": true,
+    "internal_folded": true,
+    "posts_present": true
+  },
+  "allPassed": true,
+  "note": "DOM assertions re-run with the real attribute order (class precedes id); see 2245_x_dom.py. The initial script's two false results were assertion bugs, not render failures.",
+  "screenshot": {
+    "rc": 0,
+    "exists": true,
+    "bytes": 176608,
+    "path": "D:\\workspace\\company items\\media-operator\\.dispatch\\tmp\\gavi-ro-check\\2244_x_preview.png"
+  }
+}
