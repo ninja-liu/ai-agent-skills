@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "SIMULATED": true,
+  "notice": "OFFLINE SIMULATION FIXTURE. Every item is fictitious and marked SIMULATED. Not real sources, facts, quotes or URLs. Never use as evidence, never publish.",
+  "mode": "manual",
+  "since": "2026-12-08T00:00:00Z",
+  "prior_progress": {
+    "processed_events": ["EVT-SIM-2026-001"],
+    "cursor": "2026-12-08T00:00:00Z"
+  },
+  "signals": [
+    {
+      "SIMULATED": true,
+      "id": "SIG-SIM-001",
+      "title": "[SIM] Pro AV 互操作标准草案公开征求意见",
+      "url": "https://example.invalid/sim/standard-draft",
+      "canonical_key": "https://example.invalid/sim/standard-draft",
+      "source": "SIMULATED-INDUSTRY-BODY",
+      "published_at": "2026-12-09T00:30:00Z",
+      "fetch_method": "RSS",
+      "source_type": "OFFICIAL_PRIMARY",
+      "related_event": "EVT-SIM-2026-101"
+    },
+    {
+      "SIMULATED": true,
+      "id": "SIG-SIM-002",
+      "title": "[SIM] 同一标准的独立技术解读（转载链）",
+      "url": "https://example.invalid/sim/standard-analysis",
+      "canonical_key": "https://example.invalid/sim/standard-draft",
+      "source": "SIMULATED-TRADE-PRESS",
+      "published_at": "2026-12-09T01:10:00Z",
+      "fetch_method": "HTML",
+      "source_type": "SECONDARY_REPRINT",
+      "related_event": "EVT-SIM-2026-101"
+    },
+    {
+      "SIMULATED": true,
+      "id": "SIG-SIM-003",
+      "title": "[SIM] 匿名论坛帖：某企业将退出该标准",
+      "url": "https://example.invalid/sim/forum-rumor",
+      "canonical_key": "https://example.invalid/sim/forum-rumor",
+      "source": "SIMULATED-ANON-FORUM",
+      "published_at": "2026-12-09T01:40:00Z",
+      "fetch_method": "HTML",
+      "source_type": "ANONYMOUS",
+      "related_event": "EVT-SIM-2026-102"
+    },
+    {
+      "SIMULATED": true,
+      "id": "SIG-SIM-004",
+      "title": "[SIM] 已在上轮产出的旧事件重复出现",
+      "url": "https://example.invalid/sim/old-event",
+      "canonical_key": "https://example.invalid/sim/old-event",
+      "source": "SIMULATED-FEED",
+      "published_at": "2026-12-09T02:00:00Z",
+      "fetch_method": "RSS",
+      "source_type": "SECONDARY",
+      "related_event": "EVT-SIM-2026-001"
+    },
+    {
+      "SIMULATED": true,
+      "id": "SIG-SIM-005",
+      "title": "[SIM] 需登录才能读取的资料（应记录 blocked，不绕过）",
+      "url": "https://example.invalid/sim/paywalled",
+      "canonical_key": "https://example.invalid/sim/paywalled",
+      "source": "SIMULATED-PAYWALL",
+      "published_at": "2026-12-09T02:05:00Z",
+      "fetch_method": "HTML",
+      "source_type": "BLOCKED",
+      "related_event": "EVT-SIM-2026-103"
+    }
+  ],
+  "score_inputs": [
+    {
+      "SIMULATED": true,
+      "event_id": "EVT-SIM-2026-101",
+      "scores": {
+        "heat_growth": 4, "impact": 4, "controversy": 3, "novelty": 4,
+        "spread_potential": 3, "industry_value": 5, "investigation_space": 4,
+        "source_credibility": 4, "non_duplication": 5
+      },
+      "notes": "官方一手草案 + 独立技术解读；转载链来源不重复计可信度分"
+    },
+    {
+      "SIMULATED": true,
+      "event_id": "EVT-SIM-2026-102",
+      "scores": {
+        "heat_growth": 3, "impact": 2, "controversy": 4, "novelty": 3,
+        "spread_potential": 4, "industry_value": 2, "investigation_space": 2,
+        "source_credibility": 1, "non_duplication": 4
+      },
+      "notes": "匿名单一来源，可信度<=1，命中硬门槛"
+    },
+    {
+      "SIMULATED": true,
+      "event_id": "EVT-SIM-2026-103",
+      "scores": {
+        "heat_growth": 2, "impact": 2, "controversy": 1, "novelty": 2,
+        "spread_potential": 2, "industry_value": 3, "investigation_space": 1,
+        "source_credibility": 2, "non_duplication": 5
+      },
+      "notes": "来源需绕过访问控制，硬门槛淘汰"
+    }
+  ],
+  "evidence_pack": {
+    "SIMULATED": true,
+    "event_id": "EVT-SIM-2026-101",
+    "claim": "[SIM] 某行业组织发布了一份互操作标准征求意见草案",
+    "sources": [
+      {"id": "S1", "url": "https://example.invalid/sim/standard-draft", "publisher": "SIMULATED-INDUSTRY-BODY", "published_at": "2026-12-09T00:30:00Z", "type": "OFFICIAL_PRIMARY", "independence_group": "G1"},
+      {"id": "S2", "url": "https://example.invalid/sim/standard-analysis", "publisher": "SIMULATED-TRADE-PRESS", "published_at": "2026-12-09T01:10:00Z", "type": "SECONDARY_REPRINT", "independence_group": "G1"}
+    ],
+    "timeline": [
+      {"at": "2026-12-09T00:30:00Z", "fact": "[SIM] 草案公开", "source_ref": "S1", "evidence_grade": "E3"},
+      {"at": "2026-12-09T01:10:00Z", "fact": "[SIM] 二手解读出现", "source_ref": "S2", "evidence_grade": "E2"}
+    ],
+    "party_responses": [{"party": "SIMULATED-VENDOR", "status": "not_found", "note": "未找到当事方回应"}],
+    "contradictions": [],
+    "background": [{"item": "[SIM] 既有互操作规范", "source_ref": "S1", "status": "found"}],
+    "open_questions": ["[SIM] 草案具体条款与适用范围", "[SIM] 主要厂商是否提交意见"],
+    "access_blocked": [{"url": "https://example.invalid/sim/paywalled", "reason": "requires login, not bypassed"}],
+    "independence_note": "S1 与 S2 属同一转载链，不得计为两份独立印证"
+  }
+}

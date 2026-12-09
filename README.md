@@ -17,6 +17,7 @@
 |---|---|---|
 | [ui-humanize](skills/ui-humanize) | 去除 AI 生成 UI 的「模板味」，注入手作感：扫描 AI 信号 → 品牌令牌 → 视觉替换 → 文案去套话 → 加人味动效 → 验证 | Android / iOS / 微信小程序 / Web |
 | [ui-humanize-pro](skills/ui-humanize-pro) | **完整版综合设计 agent**：整合 hallmark（58 门 slop 测试 + 21 宏观结构 + 21 主题）、taste-skill（三拨盘 + 禁止模式）、ui-ux-pro-max（多端设计情报）、open-design（GSAP 动效 + 跨端规则）、pencilplaybook（感知默认值）。支持设计新页面、去 AI 味改造、UI 审计、动效专项、跨端落地五类工作流 | Android / iOS / 微信小程序 / Web |
+| [global-av-insider-chief-editor](skills/global-av-insider-chief-editor) | **主编与全球情报分析工作流**：全球热点 + Pro AV 产业双层扫描 → 九维选题评分 → 精确事件去重/关联 → 多来源深度调查 → 五级事实核验 → 编辑判断 → 原创分析稿 → 12 项质量审核 → 草稿与发布建议 → 增量进度保存。五种专业视角由单个 Agent 完成；通用方法论与 GLOBAL AV INSIDER 适配分层；第一阶段只产出草稿、不自动发布。含离线模拟与静态校验脚本 | 通用（首个应用场景：GLOBAL AV INSIDER） |
 
 ## ui-humanize-pro 整合来源
 
