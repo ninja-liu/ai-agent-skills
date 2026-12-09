@@ -107,10 +107,12 @@ def main() -> int:
             fail.append("reference lacks a markdown title: " + name)
     ok.append("8 references checked")
 
-    # README registration
+    # README registration: strict inside the source repo, SKIP after the skill
+    # has been copied into an agent's skills directory (no repo README there).
     readme = repo / "README.md"
+    skipped: list[str] = []
     if not readme.is_file():
-        fail.append("repo README.md missing")
+        skipped.append("repo README.md not present (installed copy; registration check skipped)")
     elif SKILL_NAME not in readme.read_text(encoding="utf-8", errors="replace"):
         fail.append("README.md does not register " + SKILL_NAME)
     else:
@@ -119,9 +121,11 @@ def main() -> int:
     print("=== validate_skill.py ===")
     for o in ok:
         print("  PASS " + o)
+    for s in skipped:
+        print("  SKIP " + s)
     for f in fail:
         print("  FAIL " + f)
-    print("result: %d passed, %d failed" % (len(ok), len(fail)))
+    print("result: %d passed, %d skipped, %d failed" % (len(ok), len(skipped), len(fail)))
     return 1 if fail else 0
 
 
