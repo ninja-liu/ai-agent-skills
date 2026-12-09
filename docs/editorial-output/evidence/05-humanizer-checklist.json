@@ -1,0 +1,93 @@
+{
+  "sampledUtc": "2026-12-09T04:56:35.541371+00:00",
+  "skillUsed": "humanizer-zh (real runtime use_skill call, applied at FIRST-DRAFT stage)",
+  "stage": "Step 9 writing, before quality review / publishing recommendation",
+  "priority": "facts & certainty > genre/voice > style; no new facts, no strengthened claims, no removed qualifiers",
+  "polished": {
+    "title": "据早报转述：全 AI 歌曲被移出订阅分成，广告分成仍可能保留",
+    "dek": "",
+    "body": [
+      "## 背景",
+      "据该早报转述，平台开始把完全由 AI 生成的歌曲排除在订阅分成之外。",
+      "## 规则变化",
+      "据该早报转述，平台把完全由 AI 生成的歌曲移出订阅分成，同时在调整 YouTube 和 YouTube Music 的推荐，减少低质量 AI 歌曲的曝光，并对制作过程中大量使用 AI 的歌曲加上标签。平台还开始推出歌声检测工具：参与的艺人及其代理人可以发现平台上用 AI 模仿本人歌声的内容，并决定是否申请移除。",
+      "## 一个容易被忽略的差异",
+      "YouTube 的唱片业务负责人告诉 Axios，完全由 AI 生成的内容仍有可能获得广告收入，具体适用平台的广告分成规则。订阅分成与广告分成是两条不同的通道，不能简单等同。略去这一点，容易读成「平台全面停付 AI 音乐」。",
+      "## 产业意义",
+      "现有材料能确认的只有早报转述的这几项做法：分成通道、推荐降权、标签、歌声检测工具。它们是否会成为行业统一标准，材料不足以判断。",
+      "## 边界",
+      "本轮只使用 GAVI 已归档的真实采集正文，未联网，未取得平台一手政策文本、Axios 原报道或任何当事方回应。上述企业侧规则均为该早报的转述，不构成已核实的平台声明。本稿为待发布草稿，不自动对外发布，需人工确认。"
+    ]
+  },
+  "checklist": {
+    "slopPatternsRemoved": [
+      "在 AI 技术不断发展的时代背景下",
+      "深刻改变",
+      "近日",
+      "标志着",
+      "全新的阶段",
+      "充分体现了",
+      "高度重视",
+      "深入探讨",
+      "彰显",
+      "至关重要",
+      "可以说",
+      "完整闭环",
+      "值得注意的是",
+      "这不仅仅是",
+      "关键的信息增量",
+      "从某种意义上说",
+      "赋能",
+      "我们有理由相信",
+      "奠定坚实基础",
+      "持续完善"
+    ],
+    "slopRemovedCount": 20,
+    "preservedFactsAndHedges": {
+      "完全由 AI 生成": true,
+      "订阅分成": true,
+      "广告分成": true,
+      "仍有可能": true,
+      "YouTube Music": true,
+      "低质量 AI 歌曲": true,
+      "大量使用 AI": true,
+      "歌声检测工具": true,
+      "艺人及其代理人": true,
+      "决定是否申请移除": true,
+      "告诉 Axios": true,
+      "具体适用平台的广告分成规则": true,
+      "据": true,
+      "未联网": true,
+      "未取得": true,
+      "不构成已核实的平台声明": true,
+      "不自动对外发布": true,
+      "需人工确认": true,
+      "材料不足以判断": true
+    },
+    "allFactsPreserved": true,
+    "noStrengthenedClaims": {
+      "no_ban_all_payments_claim": true,
+      "no_platform_official_claim": true,
+      "no_certain_ad_revenue": true,
+      "hedge_still_possible": true,
+      "recap_attribution_present": true
+    },
+    "allNoStrengthenPass": true,
+    "structure": {
+      "headings_raw": 5,
+      "headings_pol": 5,
+      "same": true
+    },
+    "rawChars": 808,
+    "polishedChars": 553,
+    "dekEmptyInsteadOfHype": true,
+    "titleHedgedWithAttribution": true,
+    "note": "humanizer-zh does NOT guarantee passing AI detectors; only editorial de-templating is claimed."
+  },
+  "outOfScopeFix": {
+    "what": "产业意义段原为纯空泛赞美 + 无依据预测（「将逐步形成统一标准」），删套话后该段无剩余信息；改用本轮 factCheck 中已有的 INFERENCE/E1 结论表述证据缺口。背景段与规则变化段统一补回「据该早报转述」归因，标题同样加限定。",
+    "why": "Both chief-editor fact-checking rules and humanizer-zh require preserving attribution and certainty; the raw draft had inconsistent claim strength across sections.",
+    "newFactsAdded": false
+  },
+  "allChecksPass": true
+}

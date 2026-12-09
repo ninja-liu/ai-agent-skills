@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "sampledUtc": "2026-12-09T04:57:26.162042+00:00",
+  "run": {
+    "runId": "AUTONOMOUS-EDITORIAL-20261209-03",
+    "mode": "manual",
+    "signalsSeen": 5,
+    "candidatesScored": 5,
+    "deepInvestigations": 1,
+    "factChecks": 6,
+    "drafts": 1,
+    "publishLevel": "DRAFT_ONLY",
+    "autoPublish": false,
+    "newCollection": false,
+    "networkAccess": false,
+    "paidApi": false,
+    "progressWritten": true,
+    "editorialTopic": "P1 YouTube AI-music revenue share",
+    "skillUsedAtDraft": "humanizer-zh"
+  },
+  "editorial": {
+    "produce": true,
+    "selected": "P1",
+    "form": "industry_analysis",
+    "reason": "P1 is the top watchlist item from the previous round. It is a real Pro AV / music-industry rule change with concrete mechanics and an internal contradiction (excluded from subscription share but still ad-monetisable). P3/P4 are duplicates and must not be re-produced. P2/P5 stay on watchlist rather than padding output.",
+    "emptyOutputRule": "Not triggered for P1; watchlist retained."
+  },
+  "candidates": [
+    {
+      "id": "P1",
+      "title": "平台把全 AI 歌曲移出订阅分成 + 歌声仿冒检测（Pro AV 产业规则变化）",
+      "score": 85,
+      "hardGates": [],
+      "disposition": "DEEP_INVESTIGATE",
+      "evidence": "REAL: ~300-char paragraph; cites Axios interview with YouTube's label-relations lead; concrete mechanics (subscription share exclusion, recommendation downranking, AI-content labels, vocal detection tool, ad revenue still possible). Single media recap -> E2."
+    },
+    {
+      "id": "P2",
+      "title": "五月天沉浸式演出上线咪咕视频 Vision（Pro AV 内容形态）",
+      "score": 68,
+      "hardGates": [],
+      "disposition": "WATCHLIST",
+      "evidence": "REAL: ~250-char paragraph (25-min cut, Blackmagic immersive cameras, Apple Store 5-min demo Dec 15). No first-party platform text."
+    },
+    {
+      "id": "P3",
+      "title": "腾讯 AI 额度试点反转（上一轮已产出）",
+      "score": 64,
+      "hardGates": [
+        "duplicate of already-produced event"
+      ],
+      "disposition": "REJECTED_HARD_GATE",
+      "evidence": "RE-OBSERVATION: draft already produced in run 20261209-02."
+    },
+    {
+      "id": "P4",
+      "title": "AI 画像成本曲线 / 幸福感 / 增量去重（前几轮已产出）",
+      "score": 45,
+      "hardGates": [
+        "duplicate of already-produced event"
+      ],
+      "disposition": "REJECTED_HARD_GATE",
+      "evidence": "RE-OBSERVATION: already produced."
+    },
+    {
+      "id": "P5",
+      "title": "Qwen4 开源 / Hy4 数学推理轨迹（厂商发布）",
+      "score": 60,
+      "hardGates": [],
+      "disposition": "WATCHLIST",
+      "evidence": "REAL paragraphs but vendor announcements; vendor copy is a lead, not a conclusion."
+    }
+  ],
+  "evidence": {
+    "youtube": {
+      "chars": 270,
+      "sha256": "7df8569f9e6b06fb2bafaea3413ca0adc79050324bd0966d7cb5cba5eae25877",
+      "text": "YouTube 将全 AI 歌曲移出订阅分成，歌手可要求移除声音仿冒 YouTube 宣布，开始把完全由 AI 生成的歌曲排除在订阅分成之外。平台也在调整 YouTube 和 YouTube Music 的推荐，减少低质量 AI 歌曲的曝光，对制作过程中大量使用 AI 的歌曲加上标签。 YouTube 同时开始推出歌声检测工具。参与的艺人及其代理人可以发现平台上用 AI 模仿本人歌声的内容，并决定是否申请移除。YouTube 的唱片业务负责人告诉 Axios，完全由 AI 生成的内容仍有可能获得广告收入，具体适用平台的广告分成规则。"
+    },
+    "vision": {
+      "chars": 237,
+      "sha256": "c5a7ace1595b6280b165c67959493cf8855b350aa5e36703a660bd892202f180",
+      "text": "五月天沉浸式演出上线咪咕视频 Vision 12 月 4 日，专为 Apple Vision Pro 制作的沉浸式演出《五月天：摇滚区第一排》上线咪咕视频 Vision。中国大陆上线的版本长约 25 分钟，取材自五月天「5525 回到那一天」巡演。 制作团队使用 Blackmagic 沉浸式摄影器材拍下演出，将镜头带到舞台附近，也收进观众挥舞荧光棒和合唱的场面。片方还将推出约 5 分钟的门店体验版，太平洋时间 12 月 15 日起陆续登陆指定 Apple Store。"
+    },
+    "digest": {
+      "chars": 7260,
+      "url": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign"
+    }
+  },
+  "investigation": {
+    "eventId": "EVT-REAL-IFANR-1698837-YOUTUBE-AI-MUSIC",
+    "canonicalKey": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+    "status": "NEW",
+    "mechanics": [
+      "完全由 AI 生成的歌曲被排除在订阅分成之外",
+      "调整 YouTube / YouTube Music 推荐，减少低质量 AI 歌曲曝光",
+      "对制作过程中大量使用 AI 的歌曲加标签",
+      "推出歌声检测工具，参与艺人及代理人可发现 AI 模仿本人歌声的内容并决定是否申请移除",
+      "唱片业务负责人告诉 Axios：完全由 AI 生成的内容仍可能获得广告收入，适用平台广告分成规则"
+    ],
+    "partyResponses": [
+      {
+        "party": "YouTube label-relations lead (via Axios, as reported)",
+        "status": "PRESENT_VIA_SECONDARY",
+        "boundary": "Media recap of an interview; not a first-party policy document obtained this session."
+      },
+      {
+        "party": "YouTube official policy text",
+        "status": "not_found"
+      },
+      {
+        "party": "artists / labels / AI music platforms",
+        "status": "not_found"
+      }
+    ],
+    "contradictions": [
+      {
+        "a": "完全由 AI 生成的歌曲被排除在订阅分成之外",
+        "b": "完全由 AI 生成的内容仍可能获得广告收入",
+        "resolution": "不是矛盾，而是两条不同收入通道（订阅分成 vs 广告分成）与不同适用规则。必须分开写，不能写成「平台全面停止给 AI 音乐付钱」。"
+      }
+    ],
+    "claimedPrimary": [
+      "YouTube official policy / help centre text",
+      "Axios original interview",
+      "YouTube Music recommendation/label documentation",
+      "Migu / Apple Vision Pro first-party announcement"
+    ],
+    "sourceIndependence": {
+      "independentSources": 1,
+      "note": "One 7,260-char morning digest; the YouTube and Vision paragraphs are the SAME publisher, not two independent corroborations."
+    },
+    "background": "同一篇早报另有五月天沉浸式演出上线咪咕视频 Vision（25 分钟版本、Blackmagic 沉浸式摄影、12 月 15 日起指定 Apple Store 5 分钟体验版）。两条同属专业视听产业的内容形态/分发规则变化，但只有早报单一来源、无一手平台公告，因此只作背景，不作事实结论。",
+    "openQuestions": [
+      "取得 YouTube 订阅分成与广告分成规则原文，确认「排除订阅分成」与「仍可获广告收入」的边界",
+      "确认「大量使用 AI」的标签判定口径与执行时间",
+      "核实歌声检测工具的参与范围、申请移除流程与申诉机制",
+      "取得 Axios 原报道与平台对外声明",
+      "寻找艺人、厂牌、发行方或 AI 音乐平台的回应",
+      "追踪沉浸式演出的一手发布与分发口径"
+    ]
+  },
+  "factCheck": [
+    {
+      "claim": "归档 IFANR_CN 第 2 条早报含约 300 字符段落，记载平台把全 AI 歌曲移出订阅分成、推荐降权、加标签、歌声检测工具，并引述 Axios 采访。",
+      "class": "CONFIRMED",
+      "grade": "E3",
+      "sources": [
+        "IFANR_CN/records.jsonl#2 + paragraph sha256"
+      ]
+    },
+    {
+      "claim": "平台已全面停止向全 AI 生成歌曲支付任何收入。",
+      "class": "UNSUPPORTED",
+      "grade": "E0",
+      "sources": [
+        "same paragraph"
+      ],
+      "uncertainty": "报道同时写明仍可能获得广告收入；订阅分成与广告分成是两条不同通道。"
+    },
+    {
+      "claim": "平台将按上述机制调整分成、推荐与标签。",
+      "class": "SUPPORTED_UNCONFIRMED",
+      "grade": "E2",
+      "sources": [
+        "single media recap"
+      ],
+      "uncertainty": "一手政策文本、Axios 原报道、平台声明均未取得；无当事方回应。"
+    },
+    {
+      "claim": "这代表平台开始系统性地为 AI 生成内容建立身份与授权规则。",
+      "class": "INFERENCE",
+      "grade": "E1",
+      "sources": [
+        "editorial analysis"
+      ],
+      "uncertainty": "单一事件、单一来源，不足以推断行业趋势。"
+    },
+    {
+      "claim": "同一早报中的沉浸式演出段落构成独立印证。",
+      "class": "UNSUPPORTED",
+      "grade": "E0",
+      "sources": [],
+      "uncertainty": "同一出版者同一文档，属同一来源。"
+    },
+    {
+      "claim": "本轮主题与前几轮已产出主题是同一事件。",
+      "class": "UNSUPPORTED",
+      "grade": "E0",
+      "sources": [],
+      "uncertainty": "不同主体、不同事件；不得合并或复用结论。"
+    }
+  ],
+  "draft": {
+    "raw": {
+      "title": "平台把全 AI 歌曲移出订阅分成：一次值得关注的产业规则变化",
+      "dek": "本文从一则真实早报出发，深入探讨 AI 生成音乐在订阅分成与广告分成两条通道上的规则差异，彰显平台治理的重要意义。",
+      "body": [
+        "## 背景",
+        "在 AI 技术不断发展的时代背景下，生成式内容正在深刻改变音乐产业的格局。近日，平台宣布开始把完全由 AI 生成的歌曲排除在订阅分成之外，这一举措标志着内容治理进入了全新的阶段，也充分体现了平台对创作者权益的高度重视。",
+        "## 规则变化",
+        "根据早报的转述，平台不仅把完全由 AI 生成的歌曲移出订阅分成，同时也在调整 YouTube 和 YouTube Music 的推荐，减少低质量 AI 歌曲的曝光，并对制作过程中大量使用 AI 的歌曲加上标签。与此同时，平台还开始推出歌声检测工具，参与的艺人及其代理人可以发现平台上用 AI 模仿本人歌声的内容，并决定是否申请移除。可以说，这是一套覆盖分成、推荐、标签与权利保护的完整闭环，至关重要。",
+        "## 一个容易被忽略的差异",
+        "值得注意的是，YouTube 的唱片业务负责人告诉 Axios，完全由 AI 生成的内容仍有可能获得广告收入，具体适用平台的广告分成规则。这不仅仅是执行层面的细节，更是一处关键的信息增量：订阅分成与广告分成是两条不同的通道，不能简单等同。如果把这一点略去，整篇报道就会变成「平台全面停付 AI 音乐」的失真结论。",
+        "## 产业意义",
+        "从某种意义上说，这一变化赋能了创作者，也为整个行业提供了可复用的治理范本。我们有理由相信，随着规则的持续完善，AI 生成内容的身份标识与授权机制将逐步形成统一标准，为产业的健康发展奠定坚实基础。",
+        "## 边界",
+        "本轮只使用 GAVI 已归档的真实采集正文，未联网、未取得平台一手政策文本、Axios 原报道或任何当事方回应。因此上述企业侧规则均为据该早报转述，不构成已核实的平台声明。本稿为待发布草稿，不自动对外发布，需人工确认。"
+      ]
+    },
+    "polished": {
+      "title": "据早报转述：全 AI 歌曲被移出订阅分成，广告分成仍可能保留",
+      "dek": "",
+      "body": [
+        "## 背景",
+        "据该早报转述，平台开始把完全由 AI 生成的歌曲排除在订阅分成之外。",
+        "## 规则变化",
+        "据该早报转述，平台把完全由 AI 生成的歌曲移出订阅分成，同时在调整 YouTube 和 YouTube Music 的推荐，减少低质量 AI 歌曲的曝光，并对制作过程中大量使用 AI 的歌曲加上标签。平台还开始推出歌声检测工具：参与的艺人及其代理人可以发现平台上用 AI 模仿本人歌声的内容，并决定是否申请移除。",
+        "## 一个容易被忽略的差异",
+        "YouTube 的唱片业务负责人告诉 Axios，完全由 AI 生成的内容仍有可能获得广告收入，具体适用平台的广告分成规则。订阅分成与广告分成是两条不同的通道，不能简单等同。略去这一点，容易读成「平台全面停付 AI 音乐」。",
+        "## 产业意义",
+        "现有材料能确认的只有早报转述的这几项做法：分成通道、推荐降权、标签、歌声检测工具。它们是否会成为行业统一标准，材料不足以判断。",
+        "## 边界",
+        "本轮只使用 GAVI 已归档的真实采集正文，未联网，未取得平台一手政策文本、Axios 原报道或任何当事方回应。上述企业侧规则均为该早报的转述，不构成已核实的平台声明。本稿为待发布草稿，不自动对外发布，需人工确认。"
+      ]
+    },
+    "humanizerChecklist": {
+      "slopPatternsRemoved": [
+        "在 AI 技术不断发展的时代背景下",
+        "深刻改变",
+        "近日",
+        "标志着",
+        "全新的阶段",
+        "充分体现了",
+        "高度重视",
+        "深入探讨",
+        "彰显",
+        "至关重要",
+        "可以说",
+        "完整闭环",
+        "值得注意的是",
+        "这不仅仅是",
+        "关键的信息增量",
+        "从某种意义上说",
+        "赋能",
+        "我们有理由相信",
+        "奠定坚实基础",
+        "持续完善"
+      ],
+      "slopRemovedCount": 20,
+      "preservedFactsAndHedges": {
+        "完全由 AI 生成": true,
+        "订阅分成": true,
+        "广告分成": true,
+        "仍有可能": true,
+        "YouTube Music": true,
+        "低质量 AI 歌曲": true,
+        "大量使用 AI": true,
+        "歌声检测工具": true,
+        "艺人及其代理人": true,
+        "决定是否申请移除": true,
+        "告诉 Axios": true,
+        "具体适用平台的广告分成规则": true,
+        "据": true,
+        "未联网": true,
+        "未取得": true,
+        "不构成已核实的平台声明": true,
+        "不自动对外发布": true,
+        "需人工确认": true,
+        "材料不足以判断": true
+      },
+      "allFactsPreserved": true,
+      "noStrengthenedClaims": {
+        "no_ban_all_payments_claim": true,
+        "no_platform_official_claim": true,
+        "no_certain_ad_revenue": true,
+        "hedge_still_possible": true,
+        "recap_attribution_present": true
+      },
+      "allNoStrengthenPass": true,
+      "structure": {
+        "headings_raw": 5,
+        "headings_pol": 5,
+        "same": true
+      },
+      "rawChars": 808,
+      "polishedChars": 553,
+      "dekEmptyInsteadOfHype": true,
+      "titleHedgedWithAttribution": true,
+      "note": "humanizer-zh does NOT guarantee passing AI detectors; only editorial de-templating is claimed."
+    },
+    "outOfScopeFix": {
+      "what": "产业意义段原为纯空泛赞美 + 无依据预测（「将逐步形成统一标准」），删套话后该段无剩余信息；改用本轮 factCheck 中已有的 INFERENCE/E1 结论表述证据缺口。背景段与规则变化段统一补回「据该早报转述」归因，标题同样加限定。",
+      "why": "Both chief-editor fact-checking rules and humanizer-zh require preserving attribution and certainty; the raw draft had inconsistent claim strength across sections.",
+      "newFactsAdded": false
+    }
+  },
+  "publishing": {
+    "auto_publish": false,
+    "level": "DRAFT_ONLY",
+    "human_confirmation_required": true,
+    "quality_checks": {
+      "facts_traceable": true,
+      "classification_correct": true,
+      "contradictions_visible": true,
+      "information_gain": true,
+      "title_accurate": true,
+      "citations_complete": true,
+      "independence_checked": true,
+      "access_compliant": true,
+      "risk_flags": true,
+      "uncertainty_listed": true,
+      "empty_output_rule_enforced": true,
+      "no_side_effects": true,
+      "humanizer_applied": true,
+      "humanizer_no_fact_change": true
+    },
+    "quality_passed": true,
+    "blocked_actions": [
+      "real publishing",
+      "new collection",
+      "production DB write",
+      "deploy",
+      "Scheduler start",
+      "paid AI API",
+      "access-control bypass"
+    ]
+  },
+  "progress": {
+    "processed": [
+      "P1"
+    ],
+    "watchlist": [
+      "P2 五月天沉浸式演出 Vision（待一手公告）",
+      "P5 Qwen4/Hy4 厂商发布（厂商稿是线索）",
+      "YouTube 平台政策原文",
+      "Axios 原报道",
+      "艺人/厂牌回应",
+      "沉浸式演出一手发布"
+    ],
+    "openQuestions": [
+      "取得 YouTube 订阅分成与广告分成规则原文，确认「排除订阅分成」与「仍可获广告收入」的边界",
+      "确认「大量使用 AI」的标签判定口径与执行时间",
+      "核实歌声检测工具的参与范围、申请移除流程与申诉机制",
+      "取得 Axios 原报道与平台对外声明",
+      "寻找艺人、厂牌、发行方或 AI 音乐平台的回应",
+      "追踪沉浸式演出的一手发布与分发口径"
+    ],
+    "gaps": [
+      {
+        "capability": "YouTube official policy text",
+        "reason": "archived digest only",
+        "workaround": "CLAIMED_PRIMARY + E2"
+      },
+      {
+        "capability": "Axios original interview",
+        "reason": "not accessed",
+        "workaround": "E2"
+      },
+      {
+        "capability": "artist / label responses",
+        "reason": "not_found",
+        "workaround": "open_questions"
+      }
+    ],
+    "cursor": "canonical URL set + per-URL last digest",
+    "boundedRetries": 2,
+    "nextRunHint": "Obtain first-party platform policy and party responses; then re-score P2; keep duplicates as RE-OBSERVATION."
+  },
+  "boundaries": {
+    "noPublish": true,
+    "noNewCollection": true,
+    "noNetwork": true,
+    "noPaidApi": true,
+    "noScheduler": true,
+    "noAccessBypass": true,
+    "realDataOnly": true,
+    "simulatedDataUsed": false
+  }
+}
