@@ -48,7 +48,19 @@
       "file_count": 11,
       "official_spec": "https://open.workbuddy.cn/docs/skill",
       "platform_upload": "NOT_PERFORMED"
+    },
+    {
+      "skill": "global-av-insider-chief-editor",
+      "version": "1.0.4",
+      "package": "global-av-insider-chief-editor-1.0.4.zip",
+      "package_sha256": "c78011bcea16144988723761f1323b20b40fe99e09a175d931a418a8955d3e9c",
+      "source_sha256": "fac3ae829ab87c209b1f6b63e41da19b8319412e4c100ed73f98b05ead8e7551",
+      "source_commit": "479174519611065458aa505ae5cfaa279da3f70d",
+      "built_at_utc": "2026-12-09T06:32:46Z",
+      "file_count": 11,
+      "official_spec": "https://open.workbuddy.cn/docs/skill",
+      "platform_upload": "NOT_PERFORMED"
     }
   ],
-  "last_updated_utc": "2026-12-09T05:31:44Z"
+  "last_updated_utc": "2026-12-09T06:32:46Z"
 }

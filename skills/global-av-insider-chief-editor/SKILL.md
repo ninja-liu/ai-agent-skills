@@ -67,7 +67,7 @@ description: "Chief editor and global intelligence analyst workflow for discover
 | `investigation` | 原始资料、时间线、当事方回应、报道差异、背景、公开报告、社区讨论 |
 | `fact_check` | 每条重要事实的来源、链接、时间、证据等级、不确定性、矛盾标记 |
 | `editorial` | 本轮是否产出、产出理由、编辑判断 |
-| `drafts` | 对外交付物：按渠道定形态（X 短帖 / 长文 / 内部研究稿），不含内部核验表格 |
+| `drafts` | 对外交付物：按渠道定形态（X 短帖 / 长文 / 内部研究稿），不含内部核验表格；**每篇必须带 `image`**，无图不通过质检 |
 | `internal_review` | 事实核验表、证据等级、来源、限定词、待补查与发布前确认项（**不进对外文本**） |
 | `publishing` | 质量审核结果、发布建议、人工确认项 |
 | `progress` | 已处理事件集合、失败项、有限重试记录、下一轮追踪点 |

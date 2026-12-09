@@ -1,0 +1,32 @@
+{
+  "sampledUtc": "2026-12-09T06:31:35.165631+00:00",
+  "url": "file:///D:/workspace/opensource/ai-agent-skills/docs/editorial-output/preview.html",
+  "dom": {
+    "rc": 0,
+    "checks": {
+      "x_active_by_default": true,
+      "three_research_hidden": true,
+      "three_x_cards": true,
+      "three_images": true,
+      "all_images_local": true,
+      "all_images_have_alt": true,
+      "three_figcaptions": true,
+      "no_external": true,
+      "weighted_counts": true,
+      "draft_only": true,
+      "no_duplicate_body": true
+    },
+    "allPassed": true,
+    "imgTags": [
+      "<img src=\"images/x-x1-editorial.png\" alt=\"编辑示意图：非新闻照片\">",
+      "<img src=\"images/x-x2-editorial.png\" alt=\"编辑示意图：非新闻照片\">",
+      "<img src=\"images/x-x3-editorial.png\" alt=\"编辑示意图：非新闻照片\">"
+    ]
+  },
+  "screenshot": {
+    "rc": 0,
+    "exists": true,
+    "bytes": 428696,
+    "path": "D:\\workspace\\company items\\media-operator\\.dispatch\\tmp\\gavi-ro-check\\2266_preview_with_images.png"
+  }
+}

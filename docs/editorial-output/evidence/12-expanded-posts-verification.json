@@ -1,0 +1,80 @@
+{
+  "sampledUtc": "2026-12-09T06:32:43.660766+00:00",
+  "skillValidator": {
+    "rc": 0,
+    "tail": "ll 11 referenced resource paths exist\n  PASS 8 references checked\n  PASS README.md registers the skill\nresult: 9 passed, 0 skipped, 0 failed"
+  },
+  "dryRunSelfTest": {
+    "rc": 0,
+    "tail": "SELF-TEST PASS: 9 output sections, SIMULATED, no auto-publish, graded facts, information gain, next-run hint, hard gates enforced"
+  },
+  "packagerSuite": {
+    "rc": 0,
+    "tail": "aging offline test ===\nSELF-TEST PASS: valid accepted; bad version / secret / missing ref / assets/ all rejected\nresult: 43 passed, 0 failed"
+  },
+  "imageChecks": [
+    {
+      "id": "X1",
+      "exists": true,
+      "png": true,
+      "size": [
+        1200,
+        675
+      ],
+      "bytes": 439576,
+      "notNewsPhoto": true
+    },
+    {
+      "id": "X2",
+      "exists": true,
+      "png": true,
+      "size": [
+        1200,
+        675
+      ],
+      "bytes": 414777,
+      "notNewsPhoto": true
+    },
+    {
+      "id": "X3",
+      "exists": true,
+      "png": true,
+      "size": [
+        1200,
+        675
+      ],
+      "bytes": 416857,
+      "notNewsPhoto": true
+    }
+  ],
+  "checks": {
+    "posts_fit_length": true,
+    "posts_longer_than_before": true,
+    "all_facts_traceable": true,
+    "all_hedged": true,
+    "every_post_has_image": true,
+    "images_all_png_1200x675": true,
+    "images_distinct": true,
+    "images_marked_not_news_photo": true,
+    "rule_length_target": true,
+    "rule_every_post_image": true,
+    "rule_no_real_photos": true,
+    "skill_md_image_contract": true,
+    "quality_passed": true,
+    "auto_publish_false": true,
+    "draft_only": true,
+    "no_new_collection": true,
+    "no_paid_api": true,
+    "no_scheduler": true,
+    "no_simulated": true,
+    "real_data_only": true
+  },
+  "allPassed": true,
+  "installedIdentical": true,
+  "package": {
+    "rc": 0,
+    "tail": "ip_path\": \"D:\\\\workspace\\\\opensource\\\\ai-agent-skills\\\\dist\\\\workbuddy\\\\global-av-insider-chief-editor-1.0.4.zip\",\n  \"zip_sha256\": \"c78011bcea16144988723761f1323b20b40fe99e09a175d931a418a8955d3e9c\",\n  \"ledger\": \"1.0.4\"\n}"
+  },
+  "zipOk": true,
+  "version": "1.0.4"
+}

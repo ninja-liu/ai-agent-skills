@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "sampledUtc": "2026-12-09T05:29:39.203427+00:00",
+  "sampledUtc": "2026-12-09T06:30:09.296510+00:00",
   "channel": "X",
   "deliverable": "docs/editorial-output/2026-12-09-x-posts.md",
   "changeReason": "OWNER feedback: previous output looked like research material, not publishable X posts; themes were AI-heavy and not diverse. Pivot to editorial / livelihood / public-interest themes across three distinct domains.",
@@ -9,101 +9,152 @@
     {
       "id": "X1",
       "theme": "健康 · 民生",
-      "angle": "诊断链条 / 延迟发作导致归因困难，而非猎奇个案",
-      "text": "吃完牛排芝士三明治 6 小时后才发作，这类过敏最难的不是治，是没人会把夜里的剧痛和晚餐联系起来。据 Ars Technica 报道（Solidot 转述），死因尚未确定，证据指向孤星蜱诱发的 AGS。问诊里「最近被蜱咬过吗」，也许该更常被问到。",
+      "angle": "延迟发作让因果难以建立；问诊缺一句话",
+      "text": "吃完牛排芝士三明治 6 小时后才发作，这类过敏最难的不是治，是没人会把夜里的剧痛和晚餐联系起来。据 Ars Technica 报道（Solidot 转述），一名 35 岁左右男子疑因 AGS 去世，医学专家没能确定死因。当地携带相关 IgE 抗体者可能高达 30%，多数却不出问题。真正缺的是问诊里那句：最近被蜱咬过吗？",
       "sourceRef": "SOLIDOT_CN/records.jsonl#2",
       "claimedPrimary": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
       "classification": "SUPPORTED_UNCONFIRMED (E2)",
       "hedges": [
-        "死因尚未确定",
-        "证据指向",
+        "疑因",
+        "没能确定死因",
+        "可能高达",
         "据…转述"
       ],
       "factKeys": [
         "6 小时",
-        "剧痛惊醒",
+        "牛排芝士三明治",
+        "35 岁",
+        "疑因 AGS",
         "没能确定",
-        "孤星蜱",
-        "AGS",
-        "进食数小时后才发作"
+        "IgE",
+        "30%",
+        "孤星蜱"
       ],
-      "publishNote": "单条可发；不配遗照/个案图；不写「吃牛排致死」",
-      "chars": 122,
-      "weighted": 215,
+      "imageNote": "时间轴 0h→6h + 抽象蜱形标记；不用遗照、食物实拍或医院场景",
+      "publishNote": "配示意图并标注非新闻照片；不写「吃牛排致死」",
+      "chars": 160,
+      "weighted": 277,
       "factKeysFoundInRealBody": {
         "6 小时": true,
-        "剧痛惊醒": true,
+        "牛排芝士三明治": true,
+        "35 岁": true,
+        "疑因 AGS": true,
         "没能确定": true,
-        "孤星蜱": true,
-        "AGS": true,
-        "进食数小时后才发作": true
+        "IgE": true,
+        "30%": true,
+        "孤星蜱": true
       },
       "allFactsTraceable": true,
-      "withinLocalGuard": true
+      "withinLocalGuard": true,
+      "image": {
+        "file": "images/x-x1-editorial.png",
+        "kind": "EDITORIAL_DIAGRAM",
+        "notNewsPhoto": true,
+        "note": "时间轴 0h→6h + 抽象蜱形标记；不用遗照、食物实拍或医院场景"
+      }
     },
     {
       "id": "X2",
       "theme": "劳动 · 社论",
-      "angle": "把闲暇换算成自我提升，是一种不被计数的加班",
-      "text": "把闲暇换算成「自我提升」，大概是这代人最安静的加班。《反思现代工作》拆解 996 与不稳定就业背后的绩效逻辑（据早报书评转述，原书 2026 年 10 月出版）。问题不是不够努力，是努力被默认成唯一正当的生活方式。",
+      "angle": "闲暇被换算成自我提升，是未被计数的加班",
+      "text": "把闲暇换算成「自我提升」，大概是这代人最安静的加班。《反思现代工作》（王行坤，中国人民大学出版社 2026 年 10 月）拆解 996、不稳定就业与自我提升文化背后的绩效逻辑；据早报书评转述，还讨论全民基本收入、家务劳动社会化与「后工作」。问题不是不够努力，是努力被默认成唯一正当的生活方式。",
       "sourceRef": "IFANR_CN/records.jsonl#2 · 买书不读指南段落",
       "claimedPrimary": "《反思现代工作》王行坤，中国人民大学出版社 2026-10",
       "classification": "SUPPORTED_UNCONFIRMED (E2) / 观点为编辑评论",
       "hedges": [
+        "大概是",
         "据早报书评转述"
       ],
       "factKeys": [
         "《反思现代工作》",
+        "王行坤",
+        "中国人民大学出版社",
         "2026 年 10 月",
         "996",
         "不稳定就业",
-        "自我提升文化"
+        "自我提升文化",
+        "全民基本收入",
+        "家务劳动社会化",
+        "后工作"
       ],
-      "publishNote": "单条可发；观点句明确为评论，不冒充书中原话；不引政策方案段落",
-      "chars": 107,
-      "weighted": 199,
+      "imageNote": "书封抽象轮廓 + 工时/闲暇分区条；不用真人加班照片或企业标识",
+      "publishNote": "观点句为评论，不冒充书中原话；配图不出现具体企业",
+      "chars": 146,
+      "weighted": 278,
       "factKeysFoundInRealBody": {
         "《反思现代工作》": true,
+        "王行坤": true,
+        "中国人民大学出版社": true,
         "2026 年 10 月": true,
         "996": true,
         "不稳定就业": true,
-        "自我提升文化": true
+        "自我提升文化": true,
+        "全民基本收入": true,
+        "家务劳动社会化": true,
+        "后工作": true
       },
       "allFactsTraceable": true,
-      "withinLocalGuard": true
+      "withinLocalGuard": true,
+      "image": {
+        "file": "images/x-x2-editorial.png",
+        "kind": "EDITORIAL_DIAGRAM",
+        "notNewsPhoto": true,
+        "note": "书封抽象轮廓 + 工时/闲暇分区条；不用真人加班照片或企业标识"
+      }
     },
     {
       "id": "X3",
       "theme": "环境 · 民生基础设施",
-      "angle": "按旧气候建的防雷设施，才是真正的风险敞口",
-      "text": "闪电变多不只是天气新闻。据 Guardian 转述《Earth’s Future》研究（Solidot 摘编），每升温 1℃ 落地闪电约增 30%，比例增幅最大的反倒是如今闪电最少的高纬地区，阿拉斯加预计 500%。按旧气候建的防雷设施，才是真正的风险敞口。",
+      "angle": "按旧气候建的防雷设施，是真正的风险敞口",
+      "text": "闪电变多不只是天气新闻。据 Guardian 转述《Earth’s Future》研究（Solidot 摘编），20 世纪落地闪电增加 11%，本世纪末增幅最高可达 140%，即每升温 1 摄氏度增加 30%；比例增幅最大的反倒是如今闪电罕见的高纬地区，阿拉斯加预计 500%。火灾、基础设施受损与雷击风险，都得按新基线重算。",
       "sourceRef": "SOLIDOT_CN/records.jsonl#3",
       "claimedPrimary": "https://www.theguardian.com/news/2026/dec/03/lightning-strikes-cloud-to-ground-rise-global-heating-study",
       "classification": "SUPPORTED_UNCONFIRMED (E2)",
       "hedges": [
         "据…转述",
+        "摘编",
+        "最高可达",
         "预计",
-        "约"
+        "增幅"
       ],
       "factKeys": [
         "《Earth’s Future》",
+        "20 世纪",
+        "11%",
+        "140%",
         "每升温 1 摄氏度",
         "30%",
         "高纬度",
-        "500%"
+        "阿拉斯加",
+        "500%",
+        "基础设施",
+        "火灾"
       ],
-      "publishNote": "单条可发；保留「预计/约」；不把模型预测写成已发生事实",
-      "chars": 129,
-      "weighted": 213,
+      "imageNote": "抽象闪电符号 + 三段数值条 11% / 140% / 500%；不用灾害现场照片",
+      "publishNote": "保留「最高可达/预计」；不把模型预测写成已发生事实",
+      "chars": 163,
+      "weighted": 270,
       "factKeysFoundInRealBody": {
         "《Earth’s Future》": true,
+        "20 世纪": true,
+        "11%": true,
+        "140%": true,
         "每升温 1 摄氏度": true,
         "30%": true,
         "高纬度": true,
-        "500%": true
+        "阿拉斯加": true,
+        "500%": true,
+        "基础设施": true,
+        "火灾": true
       },
       "allFactsTraceable": true,
-      "withinLocalGuard": true
+      "withinLocalGuard": true,
+      "image": {
+        "file": "images/x-x3-editorial.png",
+        "kind": "EDITORIAL_DIAGRAM",
+        "notNewsPhoto": true,
+        "note": "抽象闪电符号 + 三段数值条 11% / 140% / 500%；不用灾害现场照片"
+      }
     }
   ],
   "editorial": {
@@ -124,11 +175,18 @@
       "claimedPrimary": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
       "classification": "SUPPORTED_UNCONFIRMED (E2)",
       "hedges": [
-        "死因尚未确定",
-        "证据指向",
+        "疑因",
+        "没能确定死因",
+        "可能高达",
         "据…转述"
       ],
-      "publishNote": "单条可发；不配遗照/个案图；不写「吃牛排致死」"
+      "publishNote": "配示意图并标注非新闻照片；不写「吃牛排致死」",
+      "image": {
+        "file": "images/x-x1-editorial.png",
+        "kind": "EDITORIAL_DIAGRAM",
+        "notNewsPhoto": true,
+        "note": "时间轴 0h→6h + 抽象蜱形标记；不用遗照、食物实拍或医院场景"
+      }
     },
     {
       "id": "X2",
@@ -136,9 +194,16 @@
       "claimedPrimary": "《反思现代工作》王行坤，中国人民大学出版社 2026-10",
       "classification": "SUPPORTED_UNCONFIRMED (E2) / 观点为编辑评论",
       "hedges": [
+        "大概是",
         "据早报书评转述"
       ],
-      "publishNote": "单条可发；观点句明确为评论，不冒充书中原话；不引政策方案段落"
+      "publishNote": "观点句为评论，不冒充书中原话；配图不出现具体企业",
+      "image": {
+        "file": "images/x-x2-editorial.png",
+        "kind": "EDITORIAL_DIAGRAM",
+        "notNewsPhoto": true,
+        "note": "书封抽象轮廓 + 工时/闲暇分区条；不用真人加班照片或企业标识"
+      }
     },
     {
       "id": "X3",
@@ -147,10 +212,18 @@
       "classification": "SUPPORTED_UNCONFIRMED (E2)",
       "hedges": [
         "据…转述",
+        "摘编",
+        "最高可达",
         "预计",
-        "约"
+        "增幅"
       ],
-      "publishNote": "单条可发；保留「预计/约」；不把模型预测写成已发生事实"
+      "publishNote": "保留「最高可达/预计」；不把模型预测写成已发生事实",
+      "image": {
+        "file": "images/x-x3-editorial.png",
+        "kind": "EDITORIAL_DIAGRAM",
+        "notNewsPhoto": true,
+        "note": "抽象闪电符号 + 三段数值条 11% / 140% / 500%；不用灾害现场照片"
+      }
     }
   ],
   "publishing": {
@@ -167,7 +240,11 @@
       "theme_diverse": true,
       "no_political_content": true,
       "humanizer_applied": true,
-      "no_side_effects": true
+      "no_side_effects": true,
+      "every_post_has_image": true,
+      "images_not_news_photos": true,
+      "image_figure_values_traceable": true,
+      "length_target_met": true
     },
     "quality_passed": true,
     "blocked_actions": [
@@ -225,18 +302,63 @@
     "paidApi": false,
     "progressWritten": true,
     "realDataOnly": true,
-    "simulatedDataUsed": false
+    "simulatedDataUsed": false,
+    "images": 3,
+    "revision": 2
   },
   "checks": {
     "threeDistinctThemes": true,
     "noAiTheme": true,
+    "allLongerThanBefore": true,
+    "allInTargetBand": true,
     "allWithin280": true,
     "allFactsTraceable": true,
     "allHedged": true,
-    "noConfirmedClaim": true,
+    "everyPostHasImage": true,
     "noPoliticalContent": true,
     "copyPasteReady": true,
     "internalEvidenceNotInPost": true
   },
-  "allChecksPassed": true
+  "allChecksPassed": true,
+  "revision": "2 — expanded all three posts to 250–278 weighted characters and added one editorial diagram per post (OWNER feedback: too short; every post needs an image).",
+  "lengthPolicy": "Single X post: CJK counts 2 (local conservative guard, NOT a claimed platform rule). Target 250-278 to use the budget without padding, hard ceiling 280. No filler, no facts outside source.",
+  "images": {
+    "generator": "local HTML/CSS rendered by system Edge headless (no AI image API, no network, no photos)",
+    "size": "1200x675",
+    "kind": "EDITORIAL_DIAGRAM",
+    "notNewsPhoto": true,
+    "results": [
+      {
+        "id": "X1",
+        "file": "docs/editorial-output/images/x-x1-editorial.png",
+        "rc": 0,
+        "exists": true,
+        "bytes": 439576,
+        "png": true,
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "id": "X2",
+        "file": "docs/editorial-output/images/x-x2-editorial.png",
+        "rc": 0,
+        "exists": true,
+        "bytes": 414777,
+        "png": true,
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "id": "X3",
+        "file": "docs/editorial-output/images/x-x3-editorial.png",
+        "rc": 0,
+        "exists": true,
+        "bytes": 416857,
+        "png": true,
+        "width": 1200,
+        "height": 675
+      }
+    ],
+    "allPassed": true
+  }
 }
