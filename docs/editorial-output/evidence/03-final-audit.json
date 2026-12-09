@@ -1,0 +1,48 @@
+{
+  "sampledUtc": "2026-12-09T04:25:23.767083+00:00",
+  "checks": {
+    "draft_cites_all_three_costs": true,
+    "draft_97pct_in_real_body": true,
+    "draft_8_2_in_real_body": true,
+    "draft_13pct_in_real_body": true,
+    "draft_140_in_real_body": true,
+    "draft_12800_in_real_body": true,
+    "draft_arxiv_link_in_real_body": true,
+    "rumor_denial_in_real_body": true,
+    "draft_marks_rumor": true,
+    "draft_draft_only": true,
+    "draft_claimed_primary_limitation": true,
+    "draft_no_confirmed_study_claim": true,
+    "new_rules_present": true,
+    "fact_rules_present": true,
+    "cursor_rules_present": true,
+    "installed_identical": true,
+    "workbuddy_version_101": true,
+    "ledger_has_101": true,
+    "zip_101_exists": true,
+    "no_auto_publish": true,
+    "zip_one_level": true,
+    "zip_no_assets": true,
+    "zip_rules_included": true,
+    "zip_11_files": true
+  },
+  "allPassed": true,
+  "failed": [],
+  "packagerSuite": {
+    "rc": 0,
+    "tail": "aging offline test ===\nSELF-TEST PASS: valid accepted; bad version / secret / missing ref / assets/ all rejected\nresult: 43 passed, 0 failed"
+  },
+  "skillValidator": {
+    "rc": 0,
+    "tail": "s exist\n  PASS 8 references checked\n  PASS README.md registers the skill\nresult: 9 passed, 0 skipped, 0 failed"
+  },
+  "gitStatus": [
+    "M scripts/workbuddy/release-ledger.json",
+    " M skills/global-av-insider-chief-editor/references/daily-workflow.md",
+    " M skills/global-av-insider-chief-editor/references/fact-checking.md",
+    " M skills/global-av-insider-chief-editor/references/investigation-method.md",
+    " M skills/global-av-insider-chief-editor/workbuddy.json",
+    "?? docs/editorial-output/2026-12-09-ai-mass-profiling-cost-curves.md",
+    "?? docs/editorial-output/2026-12-09-ai-mass-profiling-run.json"
+  ]
+}

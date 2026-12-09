@@ -17,6 +17,8 @@
 - 用规范化 URL / canonical URL / 项目已有 ID 做已处理去重（见 `investigation-method.md`），**不靠标题相似或内容相似匹配**。
 - 已处理事件再次出现 → 记 `RE-OBSERVATION`，仅更新 `last_seen` 与新来源，不重复产出。
 - Feed 内容变化但 URL 不变 → 记 `UPDATED`，比较证据与摘要差异后决定是否补查，不直接新开内容。
+- **判定依据用内容 digest，不用快照数量或抓取时间。** 真实增量观测（2026-12-09，78 个快照 / 10 个 canonical URL / 8 个调度周期）：digest 恒定（如 9 个快照、正文恒 555 字符）= `RE-OBSERVATION`；digest 变化但 URL 不变（如 6 个快照出现 6 个不同 digest、正文 6,712→6,738 字符）= `UPDATED`；新 canonical URL = `NEW`。仅有"新快照"既不等于新事件，也不等于内容变化。
+- **游标不是单一时间戳**：`cursor` 至少保存「已处理 canonical URL 集合 + 每 URL 最后一次 digest」。单一 `last_run_at` 会漏掉同 URL 的内容变化，也会把 append-only 快照误判为新事件。
 - 重复投递/同一任务多次调用 → 按 `run_id + event_id` 幂等，结果追加而非覆盖。
 
 ## 3. 进度文件结构

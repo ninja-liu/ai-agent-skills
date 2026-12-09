@@ -1,0 +1,332 @@
+{
+  "sampledUtc": "2026-12-09T04:23:32.221466+00:00",
+  "runId": "AUTONOMOUS-EDITORIAL-20261209-01",
+  "mode": "manual",
+  "dataClass": "REAL_ARCHIVED_2026-12-05 (no SIMULATED data in conclusions)",
+  "scope": "Technology/industry signals only; political, government-policy and geopolitical material excluded from topic selection.",
+  "candidates": [
+    {
+      "id": "S1",
+      "title": "AI 大规模个人画像研究（论文转述，含一手链接）",
+      "bundle": "IFANR_CN#3",
+      "scores": {
+        "heat_growth": 5,
+        "impact": 5,
+        "controversy": 5,
+        "novelty": 5,
+        "spread_potential": 5,
+        "industry_value": 4,
+        "investigation_space": 5,
+        "source_credibility": 3,
+        "non_duplication": 5
+      },
+      "score": 91,
+      "hardGates": [],
+      "disposition": "DEEP_INVESTIGATE",
+      "evidence": "REAL: 3,512-char body; outbound link to arxiv.org/abs/2612.02638 (CLAIMED_PRIMARY, not accessed); provides 16 USD vs 284 USD cost comparison, 97% error rate, 140 volunteers, 12,800-word dossiers. Single media recap of a paper -> credibility 3."
+    },
+    {
+      "id": "S2",
+      "title": "Anthropic 幸福感与 AI 使用研究转述",
+      "bundle": "IFANR_CN#1",
+      "scores": {
+        "heat_growth": 4,
+        "impact": 4,
+        "controversy": 4,
+        "novelty": 3,
+        "spread_potential": 4,
+        "industry_value": 4,
+        "investigation_space": 4,
+        "source_credibility": 3,
+        "non_duplication": 3
+      },
+      "score": 73,
+      "hardGates": [],
+      "disposition": "DEEP_INVESTIGATE",
+      "evidence": "REAL: 5,155-char body, anthropic.com/research/wellbeing-ai-use link. Phase 2 already produced a draft on the evidence-chain boundary; this round's angle is the headline-vs-data contradiction, so it is a supporting case, not the main story."
+    },
+    {
+      "id": "S3",
+      "title": "五月天沉浸式演出上线咪咕视频 Vision（Pro AV）",
+      "bundle": "IFANR_CN#2",
+      "scores": {
+        "heat_growth": 3,
+        "impact": 3,
+        "controversy": 2,
+        "novelty": 4,
+        "spread_potential": 4,
+        "industry_value": 5,
+        "investigation_space": 3,
+        "source_credibility": 2,
+        "non_duplication": 5
+      },
+      "score": 68,
+      "hardGates": [
+        "no first-party material; digest-only single source"
+      ],
+      "disposition": "REJECTED_HARD_GATE",
+      "evidence": "REAL: expanded paragraph in a morning digest (25-min version, Blackmagic immersive cameras, Apple Store 5-min experience from Dec 15). No first-party platform announcement in archive."
+    },
+    {
+      "id": "S4",
+      "title": "YouTube 将全 AI 歌曲移出订阅分成 / 声音仿冒移除",
+      "bundle": "IFANR_CN#2",
+      "scores": {
+        "heat_growth": 3,
+        "impact": 4,
+        "controversy": 4,
+        "novelty": 4,
+        "spread_potential": 4,
+        "industry_value": 5,
+        "investigation_space": 4,
+        "source_credibility": 1,
+        "non_duplication": 5
+      },
+      "score": 73,
+      "hardGates": [
+        "single-line mention; no primary policy text -> human confirmation"
+      ],
+      "disposition": "REJECTED_HARD_GATE",
+      "evidence": "REAL: one bullet line in morning digest, no platform policy document, no date, no link."
+    },
+    {
+      "id": "S5",
+      "title": "AI 攻破比特币密码导致暴跌（传言）",
+      "bundle": "IFANR_CN#3",
+      "scores": {
+        "heat_growth": 5,
+        "impact": 5,
+        "controversy": 5,
+        "novelty": 2,
+        "spread_potential": 5,
+        "industry_value": 1,
+        "investigation_space": 2,
+        "source_credibility": 0,
+        "non_duplication": 5
+      },
+      "score": 61,
+      "hardGates": [
+        "RUMOR with explicit absence of public evidence -> must not be written as fact"
+      ],
+      "disposition": "REJECTED_HARD_GATE",
+      "evidence": "REAL text explicitly says '目前还没有公开证据表明 AI 已经攻破了比特币的密码算法'. Rumor only."
+    },
+    {
+      "id": "S6",
+      "title": "气候/AGS/阅读器 等社区短文",
+      "bundle": "SOLIDOT_CN / SSPAI_CN",
+      "scores": {
+        "heat_growth": 2,
+        "impact": 2,
+        "controversy": 2,
+        "novelty": 2,
+        "spread_potential": 3,
+        "industry_value": 2,
+        "investigation_space": 2,
+        "source_credibility": 2,
+        "non_duplication": 4
+      },
+      "score": 46,
+      "hardGates": [],
+      "disposition": "WATCHLIST",
+      "evidence": "REAL: 801-986 char posts quoting Guardian/Ars Technica; secondary community recap."
+    }
+  ],
+  "editorial": {
+    "produce": true,
+    "selected": "S1",
+    "form": "industry_analysis",
+    "reason": "Only S1 passes scoring AND hard gates with a fully traceable real body plus a claimed primary paper. It carries real controversy, non-official research, policy/industry implications and an internal contradiction (headline vs 97% error rate) that a plain recap would miss.",
+    "emptyOutputRule": "Not triggered for S1; 3 candidates were rejected/held rather than padded."
+  },
+  "factCheck": [
+    {
+      "claim": "A 3,512-char Chinese tech article titled 'AI 已经能「开盒」所有人' exists in the archived IFANR_CN bundle and links to arxiv.org/abs/2612.02638.",
+      "class": "CONFIRMED",
+      "grade": "E3",
+      "sources": [
+        "IFANR_CN/records.jsonl#3",
+        "sha256 3148abf2…"
+      ]
+    },
+    {
+      "claim": "The article reports ~140 volunteers, 89 who read their dossier, 12,800-word dossiers, 16 USD vs 284 USD, 55%/78% scores, 97% error rate, 13% of errors potentially seriously harmful.",
+      "class": "CONFIRMED (as reported)",
+      "grade": "E3",
+      "sources": [
+        "real archived body"
+      ],
+      "boundary": "These are statements made BY the article, not independently verified facts about the world."
+    },
+    {
+      "claim": "The ETH Zurich / Cedar Research / METR paper 'AI Agents Enable Mass Profiling' establishes those figures.",
+      "class": "SUPPORTED_UNCONFIRMED",
+      "grade": "E2",
+      "sources": [
+        "single media recap + CLAIMED_PRIMARY arxiv link"
+      ],
+      "uncertainty": "Primary paper NOT accessed this session; authors deliberately withheld the agent implementation; sample limited to online investigation with informed consent."
+    },
+    {
+      "claim": "AI has broken Bitcoin's underlying cryptography, causing a ~14% drop and ~200 billion USD market loss.",
+      "class": "RUMOR",
+      "grade": "E1",
+      "sources": [
+        "same article explicitly says no public evidence exists"
+      ],
+      "uncertainty": "Must be excluded from facts; at most described as a market rumour with explicit denial."
+    },
+    {
+      "claim": "AI agents can now reliably de-anonymise anyone at low cost.",
+      "class": "INFERENCE",
+      "grade": "E1",
+      "sources": [
+        "editorial analysis"
+      ],
+      "uncertainty": "97% of dossiers contained at least one error; conflating capability with reliability."
+    },
+    {
+      "claim": "13 .gov.cn rows / 3 CGTN subdomains are independent sources.",
+      "class": "UNSUPPORTED",
+      "grade": "E0",
+      "sources": [
+        "36 real bundles"
+      ],
+      "uncertainty": "Registrable-domain grouping mislabels 7 distinct institutions as one publisher; CGTN subdomains are one media group."
+    }
+  ],
+  "draft": {
+    "form": "industry_analysis",
+    "title": "16 美元、70 美元、100 美元：一份 AI 画像研究里被混用的三个成本数字",
+    "dek": "一篇中文科技报道转述了一份关于 AI 大规模个人画像的论文。真正值得注意的不是「AI 能开盒所有人」，而是能力、可靠性和成本被压缩成了同一句话。",
+    "status": "DRAFT_ONLY / auto_publish=false / human confirmation required",
+    "facts": [
+      "F1: 归档批次 IFANR_CN 第 3 条记录（3,512 字符，sha256 3148abf2…）转述了 12 月 1 日一篇名为《AI Agents Enable Mass Profiling》的研究，正文给出 arxiv.org/abs/2612.02638 链接。[S1]",
+      "F2: 该报道称：约 140 名志愿者、89 人完整阅读档案；每份档案平均 12,800 英文单词、12 张照片、成本约 100 美元；80% 的人至少有一项发现令其震惊，准确性自评 8.2/10。[S1]",
+      "F3: 同一报道给出三组成本：AI 以 16 美元达到三位专业私家侦探花 284 美元、约 4 小时取得的 55% 得分；继续到 70 美元把得分提到 78%；生成一份完整档案约 100 美元。[S1]",
+      "F4: 同一报道明确写道：高达 97% 的志愿者在档案中发现至少一处错误，被评估的错误陈述中 13% 被认为可能造成重大伤害；论文因滥用风险未公开 Agent 具体实现。[S1]",
+      "F5: 报道开头提到「AI 攻破比特币底层密码」的传言导致市场波动，并紧接着写明「目前还没有公开证据表明 AI 已经攻破了比特币的密码算法」。[S1]"
+    ],
+    "context": "报道借用了 Practical Obscurity（事实上的隐蔽性）概念：公开信息散落在不同站点，过去是「逐条收集的人力成本」在保护普通人的隐私，而不是加密或权限。若关联成本下降，隐私保护的机制本身就变了。[S1] 本轮只使用 GAVI 已归档的真实采集正文，未联网访问论文、平台公告或任何一手材料。",
+    "analysis": [
+      "A1（编辑判断，核心信息增量）：标题「AI 已经能开盒所有人」把三件不同的事压成一句——能关联出多少信息（能力）、关联结果有多可靠（97% 档案含错）、做到哪一步要花多少钱（三组成本）。这三件事必须分开写。把 16 美元写成「AI 花 16 美元就能把一个人查个底朝天」是最容易出现的失真：16 美元对应的是「达到私家侦探 55% 得分」，既不是完整档案（100 美元），也不是最高得分（78% / 70 美元）。",
+      "A2（矛盾证据不自行择一）：报道同时给出「准确性 8.2/10、80% 的人感到震惊」与「97% 的档案至少一处错误、13% 的错误可能造成重大伤害」。这不是互相否定的两组数据，而是同一系统在高召回下的低精确度特征：一份上万字、含大量真实信息的报告里混入错误，反而更容易被相信。编辑侧应保留这个张力，不能只取耸动的一半。",
+      "A3（一手 vs 二手，不冒充）：归档里只有中文媒体转述和一个 arxiv 链接（CLAIMED_PRIMARY，本轮未访问）。论文作者还刻意未公开实现，可复现性受限。因此所有数字只能写「据该报道转述」，不能写「研究证实」；当事方与论文作者回应为 not_found，登记为缺口。",
+      "A4（传言隔离）：F5 的市场波动是 RUMOR/E1，且报道自己给出了「无公开证据」的否定。它与论文是两件事，不能用来给论文的可信度背书，也不能写成事实。",
+      "A5（来源独立性）：本轮 100 条真实归档记录中，跨出版商共同引用同一外部链接的样本为 0；IFANR 三条与 SOLIDOT 三条各自引用不同外部站点，不构成同一事件的多来源印证。按注册域聚合会把 gov.cn 下 7 个不同机构误算为一个出版实体，也会把 CGTN 三个子域误算成三个独立来源——两者都错。"
+    ],
+    "dissent": "反方视角：16 美元与 284 美元的对比即便口径有限，仍显示了数量级差异；97% 错误率不代表能力无效，只代表不能自动化采信。本轮未访问论文，因此也不否定论文的结论，只否定把转述升级为已证实事实。",
+    "industryImplications": [
+      "对内容与视听产业：当「把散落公开信息关联成个人画像」的成本下降，沉浸式演出采集观众影像/合唱、平台处理 AI 生成音乐与声音仿冒，都属于同一类「采集与生成成本重排权利结构」的问题。归档早报里确有两条相关线索（沉浸式演出上线 Vision 平台、平台调整全 AI 歌曲订阅分成），但都只有单行、无一手的平台公告，按硬门槛只列观察项，不写入结论。",
+      "对编辑流程：涉及具体个人或企业的严重指控、以及含未证实传言的市场波动，必须人工确认；本稿全部为 DRAFT_ONLY。",
+      "对增量处理：同一 canonical URL 在不同采集周期正文 digest 会变化（真实增量中已观测到 6 个 digest），判「新事件」不能只看有没有新快照。"
+    ],
+    "openQuestions": [
+      "取得并核对 arxiv 2612.02638 原文、样本构成与 55%/78% 的评分口径",
+      "确认 16/70/100 美元三组成本各自对应的任务边界",
+      "查证 97% 错误率与 13% 重大伤害的评估方法",
+      "寻找论文作者、Anthropic 或平台的原始回应 / 独立复现",
+      "取得沉浸式演出与平台音乐分成政策的一手公告，再评估 Pro AV 选题"
+    ],
+    "sources": [
+      "S1 docs/acceptance/evidence/2026-12-05-real-crawl/bundles/IFANR_CN/records.jsonl#3 (real archived article body, 3,512 chars, sha256 3148abf2aabb942d74b32250f808aafa534a27e02871f3bbf94ff52ff236f117)",
+      "S2 GAVI Private Preview read-only runtime_probe 48224951997 (digest drift / snapshot semantics, 2026-12-09)",
+      "S3 skills/global-av-insider-chief-editor/references/fact-checking.md (five-level classification)"
+    ],
+    "reviewFlags": [
+      "All paper figures are SUPPORTED_UNCONFIRMED E2 via a single media recap",
+      "arxiv link is CLAIMED_PRIMARY only; not accessed this session",
+      "Bitcoin rumour is RUMOR E1 with explicit absence of public evidence; excluded from facts",
+      "DRAFT_ONLY; auto_publish=false; no first-party response found"
+    ],
+    "informationGain": [
+      "new_fact: three distinct cost figures (16/70/100 USD) separated by task boundary",
+      "independent_judgement: capability vs reliability vs cost are three different curves; headline collapses them",
+      "contradiction preserved: 8.2/10 accuracy alongside 97% error rate",
+      "actionable: claimed-primary vs verified-primary distinction; registrable-domain misuse as a source-independence trap"
+    ]
+  },
+  "publishing": {
+    "auto_publish": false,
+    "level": "DRAFT_ONLY",
+    "human_confirmation_required": true,
+    "quality_checks": {
+      "facts_traceable": true,
+      "classification_correct": true,
+      "contradictions_visible": true,
+      "information_gain": true,
+      "title_accurate": true,
+      "citations_complete": true,
+      "independence_checked": true,
+      "access_compliant": true,
+      "risk_flags": true,
+      "uncertainty_listed": true,
+      "empty_output_rule_enforced": true,
+      "no_side_effects": true
+    },
+    "quality_passed": true,
+    "blocked_actions": [
+      "real publishing",
+      "new collection",
+      "production DB write",
+      "deploy",
+      "Scheduler start",
+      "paid AI API",
+      "access-control bypass"
+    ],
+    "owner_authorization_ref": "OWNER autonomous mandate 2026-12-09 (no external publishing)"
+  },
+  "progress": {
+    "processed": [
+      "S1"
+    ],
+    "watchlist": [
+      "S3 immersive concert (Pro AV)",
+      "S4 platform AI-music policy",
+      "S2 Anthropic wellbeing headline-vs-data",
+      "arxiv 2612.02638 primary paper"
+    ],
+    "openQuestions": [
+      "取得并核对 arxiv 2612.02638 原文、样本构成与 55%/78% 的评分口径",
+      "确认 16/70/100 美元三组成本各自对应的任务边界",
+      "查证 97% 错误率与 13% 重大伤害的评估方法",
+      "寻找论文作者、Anthropic 或平台的原始回应 / 独立复现",
+      "取得沉浸式演出与平台音乐分成政策的一手公告，再评估 Pro AV 选题"
+    ],
+    "gaps": [
+      {
+        "capability": "arxiv primary paper",
+        "reason": "no network access this round",
+        "workaround": "CLAIMED_PRIMARY only"
+      },
+      {
+        "capability": "first-party platform announcements",
+        "reason": "digest-only single line",
+        "workaround": "watchlist"
+      },
+      {
+        "capability": "cross-publisher reprint chain",
+        "reason": "0 shared external links in 100 real records",
+        "workaround": "recorded as NOT_EXERCISED_ON_REAL_DATA"
+      }
+    ],
+    "cursor": "canonical URL set + per-URL last digest (not a single timestamp)",
+    "nextRunHint": "Re-check watchlist with first-party documents; verify arxiv paper; do not lower the hard gates.",
+    "duplicatePolicy": "exact canonical URL / recordSha256 only",
+    "boundedRetries": 2
+  },
+  "run": {
+    "signalsSeen": 100,
+    "bundles": 36,
+    "candidatesScored": 6,
+    "deepInvestigations": 1,
+    "factChecks": 6,
+    "drafts": 1,
+    "publishLevel": "DRAFT_ONLY",
+    "autoPublish": false,
+    "newCollection": false,
+    "networkAccess": false,
+    "paidApi": false,
+    "progressWritten": true
+  }
+}

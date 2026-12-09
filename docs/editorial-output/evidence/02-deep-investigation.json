@@ -1,0 +1,205 @@
+{
+  "sampledUtc": "2026-12-09T04:21:53.505136+00:00",
+  "dataClass": "REAL_ARCHIVED_2026-12-05 + REAL_LIVE_INCREMENT_2026-12-09",
+  "aiWellbeing": {
+    "title": "用了 AI 之后，我变得不幸福了",
+    "url": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+    "bodyChars": 5155,
+    "sha256": "93da1129cfb4fd7d767c335ae5245013c200ee9b6df81dcc5b3cd9e8151d9647",
+    "feedAt": "Sat, 05 Dec 2026 02:03:35 +0000",
+    "fetchedAt": "2026-12-05T03:36:29Z",
+    "claimedPrimary": "https://www.anthropic.com/research/wellbeing-ai-use",
+    "claimedFiguresSample": [
+      "25%",
+      "7%",
+      "4.21",
+      "4.12",
+      "0.09",
+      "0.27",
+      "61%",
+      "44%",
+      "29%",
+      "15%",
+      "31%",
+      "32%",
+      "17%",
+      "1%",
+      "38%",
+      "3.54",
+      "4.50",
+      "86%",
+      "89%",
+      "75%",
+      "0.12",
+      "0.10",
+      "10%",
+      "8%"
+    ],
+    "figuresInRealText": {
+      "4.21": true,
+      "4.12": true,
+      "0.27": true,
+      "25%": true,
+      "7%": true,
+      "624": true,
+      "535": true,
+      "1221": true,
+      "61%": true,
+      "44%": true,
+      "29%": true,
+      "15%": true
+    }
+  },
+  "aiPrivacy": {
+    "title": "AI 已经能「开盒」所有人",
+    "url": "https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign",
+    "bodyChars": 3512,
+    "sha256": "3148abf2aabb942d74b32250f808aafa534a27e02871f3bbf94ff52ff236f117",
+    "claimedPrimary": "https://arxiv.org/abs/2612.02638"
+  },
+  "solidotClimate": {
+    "title": "奇客Solidot | 全球暖化增加闪电的频率",
+    "url": "https://www.solidot.org/story?sid=86081",
+    "bodyChars": 801,
+    "claimedPrimary": "https://www.theguardian.com/news/2026/dec/03/lightning-strikes-cloud-to-ground-rise-global-heating-study",
+    "journalClaim": "Earth's Future"
+  },
+  "solidotHealth": {
+    "title": "奇客Solidot | 男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡",
+    "url": "https://www.solidot.org/story?sid=86082",
+    "bodyChars": 986,
+    "claimedPrimary": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"
+  },
+  "registrableDomainFamilies": {
+    "gov.cn": [
+      "CN_MOF",
+      "CN_NBS",
+      "CN_NEA",
+      "CN_NFRA",
+      "CN_SAFE",
+      "CN_SAMR",
+      "CN_SHANGHAI_GOV"
+    ],
+    "or.jp": [
+      "IND_KEIDANREN",
+      "JP_BOJ"
+    ],
+    "go.jp": [
+      "JP_ESTAT",
+      "JP_MOF",
+      "JP_RIETI"
+    ],
+    "gov.tw": [
+      "TW_CBC",
+      "TW_FSC"
+    ]
+  },
+  "registrableDomainMistake": {
+    "gov.cn": "13 rows from 7 DIFFERENT institutions (MOF/NBS/NEA/NFRA/SAFE/SAMR/Shanghai gov) -> NOT one publisher",
+    "go.jp": "9 rows from 3 institutions (e-Stat/MOF/RIETI) -> NOT one publisher",
+    "or.jp": "6 rows from 2 institutions (Keidanren/BOJ) -> NOT one publisher",
+    "correctCgtnGroup": "news.cgtn.com / newsus.cgtn.com / newsaf.cgtn.com = one media group"
+  },
+  "ambiguousPairs": [
+    {
+      "pair": [
+        3269,
+        3409
+      ],
+      "label": "Roman first images",
+      "a": {
+        "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+        "publishedAt": "2026-12-07 20:37:09.000",
+        "editorialStatus": "DISCOVERED",
+        "verificationStatus": "UNVERIFIED",
+        "createdAt": "2026-12-07 21:43:53.054"
+      },
+      "b": {
+        "title": "NASA�s Roman Space Telescope First Images Revealed",
+        "publishedAt": "2026-12-07 23:12:16.000",
+        "editorialStatus": "DISCOVERED",
+        "verificationStatus": "UNVERIFIED",
+        "createdAt": "2026-12-07 23:43:53.974"
+      },
+      "timeGapHours": 2.6,
+      "exactKeyAvailable": false,
+      "decision": "AMBIGUOUS retained: no shared document id / event id / canonical key; a primary document was not available in the read-only probe."
+    },
+    {
+      "pair": [
+        2700,
+        4824
+      ],
+      "label": "Italy moon base",
+      "a": {
+        "title": "NASA, Italy to Provide Update on Moon Base Plans",
+        "publishedAt": "2026-12-04 15:22:27.000",
+        "editorialStatus": "DISCOVERED",
+        "verificationStatus": "UNVERIFIED",
+        "createdAt": "2026-12-07 12:43:47.296"
+      },
+      "b": {
+        "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+        "publishedAt": "2026-12-08 22:09:10.000",
+        "editorialStatus": "DISCOVERED",
+        "verificationStatus": "UNVERIFIED",
+        "createdAt": "2026-12-08 22:44:13.837"
+      },
+      "timeGapHours": 102.8,
+      "exactKeyAvailable": false,
+      "decision": "AMBIGUOUS retained: no shared document id / event id / canonical key; a primary document was not available in the read-only probe."
+    }
+  ],
+  "factCheck": [
+    {
+      "claim": "IFANR article '用了 AI 之后，我变得不幸福了' (5,155 chars) contains an outbound link to an Anthropic research page and reports specific figures (4.21->4.12, 0.27 for 18-24, 25% vs 7%).",
+      "class": "CONFIRMED",
+      "grade": "E3",
+      "sources": [
+        "IFANR_CN/records.jsonl#1 (real archived body + sha256)"
+      ]
+    },
+    {
+      "claim": "Anthropic's study proves AI erodes young developers' skills / makes them unhappy.",
+      "class": "SUPPORTED_UNCONFIRMED",
+      "grade": "E2",
+      "sources": [
+        "single media recap; primary report NOT accessed this session"
+      ],
+      "uncertainty": "Vendor-run self-selected Claude-user sample, self-reported scale, no control group; the same article says life satisfaction/self-concept/relationships stayed stable and admits skill-degradation reporters showed no clear confidence drop."
+    },
+    {
+      "claim": "IFANR 'AI 已经能开盒所有人' and SOLIDOT climate/health posts each cite an external primary URL.",
+      "class": "CONFIRMED",
+      "grade": "E3",
+      "sources": [
+        "4 real archived bodies with outbound links"
+      ]
+    },
+    {
+      "claim": "Those outbound URLs were independently verified in this session.",
+      "class": "UNSUPPORTED",
+      "grade": "E0",
+      "sources": [],
+      "uncertainty": "No network access; links are CLAIMED_PRIMARY only and must be recorded as gaps."
+    },
+    {
+      "claim": "13 .gov.cn rows are one publisher / source group.",
+      "class": "UNSUPPORTED",
+      "grade": "E0",
+      "sources": [
+        "36 real bundles"
+      ],
+      "uncertainty": "Registrable-domain grouping is wrong: 7 distinct institutions."
+    },
+    {
+      "claim": "CGTN subdomains are three independent sources.",
+      "class": "UNSUPPORTED",
+      "grade": "E0",
+      "sources": [
+        "CGTN_EN bundle"
+      ],
+      "uncertainty": "One media group; three subdomains."
+    }
+  ]
+}

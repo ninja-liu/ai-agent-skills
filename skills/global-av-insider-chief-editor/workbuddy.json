@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "name": "global-av-insider-chief-editor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "display_name": "全球情报主编",
   "display_name_en": "Global Intelligence Chief Editor",
   "description": "全球新闻与行业情报的主编工作流：热点发现、九维选题评分、精确事件去重、多来源深度调查、五级事实核验、编辑判断、原创分析稿撰写、质量审核与草稿交付。触发词：全球热点扫描、选题评估、深度调查、事实核验、行业分析、新闻评论、每日情报、chief editor、news hunting、Pro AV industry。默认只产出草稿，不自动发布。",
@@ -29,17 +29,23 @@
   },
   "content_rewrites": [
     {
-      "files": ["scripts/dry_run.py"],
+      "files": [
+        "scripts/dry_run.py"
+      ],
       "from": "DEFAULT_FIXTURE = SKILL / \"assets\" / \"dry-run-fixture.json\"",
       "to": "DEFAULT_FIXTURE = SKILL / \"templates\" / \"dry-run-fixture.json\""
     },
     {
-      "files": ["references/editorial-policy.md"],
+      "files": [
+        "references/editorial-policy.md"
+      ],
       "from": "> 通用规范。项目特有的定位、工具与流程见 `global-av-insider-adapter.md`。",
       "to": "> 通用规范。宿主项目适配方式见 @references/host-project-adapter.md；未获得项目资料时不假定任何私有系统可用。"
     },
     {
-      "files": ["references/publishing-policy.md"],
+      "files": [
+        "references/publishing-policy.md"
+      ],
       "from": "目标项目已有草稿/送审/发布接口时，按 `global-av-insider-adapter.md` 复用其**读接口与草稿结构**，不新建发布链路。接口不存在或不可用时，输出本地草稿文件 + `progress.gaps` 记录缺口，不自行搭建替代服务。",
       "to": "目标项目已有草稿/送审/发布接口时，按 @references/host-project-adapter.md 复用其**读接口与草稿结构**，不新建发布链路。接口不存在或不可用时，输出本地草稿文件 + `progress.gaps` 记录缺口，不自行搭建替代服务。"
     }

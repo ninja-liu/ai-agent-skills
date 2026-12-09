@@ -1,0 +1,270 @@
+{
+  "sampledUtc": "2026-12-09T04:20:50.702896+00:00",
+  "dataClass": "REAL_ARCHIVED_2026-12-05 (100 real archived records, no SIMULATED)",
+  "recordCount": 100,
+  "distinctOutboundLinks": 12,
+  "sharedExternalLinks": {},
+  "sharedLinkCount": 0,
+  "externalHostsTop": {
+    "www.hp.com": 4,
+    "www.12377.cn": 3,
+    "www.theguardian.com": 2,
+    "www.anthropic.com": 1,
+    "arxiv.org": 1,
+    "www.appliedpolicyfellowship.com": 1,
+    "doi.org": 1,
+    "arstechnica.com": 1
+  },
+  "registrableFamilyGroups": {
+    "gov.cn": [
+      "CN_MOF:政策发布",
+      "CN_NBS:数据发布 - 国家统计局",
+      "CN_NBS:2026年11月下旬流通领域重要生产资料市场价格变动情况 - 国家统计局",
+      "CN_NBS:《中国妇女发展纲要（2021—2030年）》中期统计监测报告 - 国家统计局",
+      "CN_NEA:更多&gt;&gt;",
+      "CN_NFRA:国家金融监督管理总局",
+      "CN_SAFE:政策法规_国家外汇管理局门户网站",
+      "CN_SAFE:政策法规_国家外汇管理局门户网站",
+      "CN_SAFE:政策法规_国家外汇管理局门户网站",
+      "CN_SAMR:法规司",
+      "CN_SHANGHAI_GOV:近期信息公开_上海市人民政府",
+      "CN_SHANGHAI_GOV:上海市人民政府办公厅关于印发《上海市强化跨部门协同管理 推进知识产权全链条高质量发展行动方案》的通知",
+      "CN_SHANGHAI_GOV:上海市人民政府办公厅印发《关于加快发展上海市保障性租赁住房的实施意见》的通知"
+    ],
+    "or.jp": [
+      "IND_KEIDANREN:Policy Proposals What's New",
+      "IND_KEIDANREN:Policy Proposals Latin America and Caribbean Joint Stat",
+      "IND_KEIDANREN:Policy Proposals Trade, Investment, EPA/FTA Joint State",
+      "JP_BOJ:Statistics  : 日本銀行 Bank of Japan",
+      "JP_BOJ:Outline of Statistics and Statistical Release Schedule ",
+      "JP_BOJ:Notices of Changes and Corrections 2026  : 日本銀行 Bank of"
+    ],
+    "go.jp": [
+      "JP_ESTAT:Inquiry",
+      "JP_ESTAT:Statistics",
+      "JP_ESTAT:Public Relations",
+      "JP_MOF:The Policy : Ministry of Finance",
+      "JP_MOF:Budget : Ministry of Finance",
+      "JP_MOF:Tax Policy : Ministry of Finance",
+      "JP_RIETI:Discussion Papers (English)",
+      "JP_RIETI:Discussion Papers (Japanese)",
+      "JP_RIETI:Policy Discussion Papers (English)"
+    ],
+    "gov.tw": [
+      "TW_CBC:中央銀行-中文版",
+      "TW_CBC:中央銀行-中文版",
+      "TW_CBC:中央銀行-中文版",
+      "TW_FSC:Financial Supervisory Commission",
+      "TW_FSC:-Financial Supervisory Commission",
+      "TW_FSC:FAQ-Financial Supervisory Commission"
+    ]
+  },
+  "sameTitleGroups": [
+    {
+      "title": "政策法规_国家外汇管理局门户网站",
+      "count": 3,
+      "distinctUrls": 3,
+      "hosts": [
+        "www.safe.gov.cn"
+      ]
+    },
+    {
+      "title": "Artificial Intelligence",
+      "count": 3,
+      "distinctUrls": 3,
+      "hosts": [
+        "arxiv.org"
+      ]
+    },
+    {
+      "title": "中央銀行-中文版",
+      "count": 3,
+      "distinctUrls": 3,
+      "hosts": [
+        "www.cbc.gov.tw"
+      ]
+    }
+  ],
+  "secondaryToPrimaryChains": [
+    {
+      "bundle": "IFANR_CN",
+      "row": 1,
+      "title": "用了 AI 之后，我变得不幸福了",
+      "ownUrl": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+      "claimedPrimaryLinks": [
+        "https://www.anthropic.com/research/wellbeing-ai-use"
+      ],
+      "bodyChars": 5155
+    },
+    {
+      "bundle": "IFANR_CN",
+      "row": 3,
+      "title": "AI 已经能「开盒」所有人",
+      "ownUrl": "https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign",
+      "claimedPrimaryLinks": [
+        "https://arxiv.org/abs/2612.02638"
+      ],
+      "bodyChars": 3512
+    },
+    {
+      "bundle": "SIGNAL_ARXIV",
+      "row": 2,
+      "title": "Artificial Intelligence",
+      "ownUrl": "https://arxiv.org/list/cs.AI/recent?skip=250&amp;show=50",
+      "claimedPrimaryLinks": [
+        "https://doi.org/10.5281/zenodo.24734526"
+      ],
+      "bodyChars": 18702
+    },
+    {
+      "bundle": "SOLIDOT_CN",
+      "row": 1,
+      "title": "奇客Solidot | Bernie Sanders 呼吁对亿万富翁征税",
+      "ownUrl": "https://www.solidot.org/story?sid=86083",
+      "claimedPrimaryLinks": [
+        "https://www.12377.cn",
+        "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time"
+      ],
+      "bodyChars": 868
+    },
+    {
+      "bundle": "SOLIDOT_CN",
+      "row": 2,
+      "title": "奇客Solidot | 男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡",
+      "ownUrl": "https://www.solidot.org/story?sid=86082",
+      "claimedPrimaryLinks": [
+        "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+        "https://www.12377.cn"
+      ],
+      "bodyChars": 986
+    },
+    {
+      "bundle": "SOLIDOT_CN",
+      "row": 3,
+      "title": "奇客Solidot | 全球暖化增加闪电的频率",
+      "ownUrl": "https://www.solidot.org/story?sid=86081",
+      "claimedPrimaryLinks": [
+        "https://www.12377.cn",
+        "https://www.theguardian.com/news/2026/dec/03/lightning-strikes-cloud-to-ground-rise-global-heating-study"
+      ],
+      "bodyChars": 801
+    },
+    {
+      "bundle": "SSPAI_CN",
+      "row": 2,
+      "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本 - 少数派",
+      "ownUrl": "https://sspai.com/post/119145",
+      "claimedPrimaryLinks": [
+        "https://www.hp.com/下期预告：东芝",
+        "https://www.hp.com/仅一年之后，惠普又推出了",
+        "https://www.hp.com/惠普将全新的",
+        "https://www.hp.com/所以当今你依旧能够在惠普的官网看到历史"
+      ],
+      "bodyChars": 7883
+    }
+  ],
+  "industrySignals": [
+    {
+      "bundle": "IFANR_CN",
+      "row": 1,
+      "title": "用了 AI 之后，我变得不幸福了",
+      "categories": [
+        "AI"
+      ],
+      "chars": 5155,
+      "links": [
+        "https://www.anthropic.com/research/wellbeing-ai-use"
+      ]
+    },
+    {
+      "bundle": "IFANR_CN",
+      "row": 2,
+      "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+      "categories": [
+        "AI",
+        "av"
+      ],
+      "chars": 7260,
+      "links": []
+    },
+    {
+      "bundle": "IFANR_CN",
+      "row": 3,
+      "title": "AI 已经能「开盒」所有人",
+      "categories": [
+        "AI",
+        "privacy"
+      ],
+      "chars": 3512,
+      "links": [
+        "https://arxiv.org/abs/2612.02638"
+      ]
+    },
+    {
+      "bundle": "SOLIDOT_CN",
+      "row": 1,
+      "title": "奇客Solidot | Bernie Sanders 呼吁对亿万富翁征税",
+      "categories": [
+        "privacy"
+      ],
+      "chars": 868,
+      "links": [
+        "https://www.12377.cn",
+        "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time"
+      ]
+    },
+    {
+      "bundle": "SOLIDOT_CN",
+      "row": 2,
+      "title": "奇客Solidot | 男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡",
+      "categories": [
+        "privacy",
+        "health"
+      ],
+      "chars": 986,
+      "links": [
+        "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+        "https://www.12377.cn"
+      ]
+    },
+    {
+      "bundle": "SOLIDOT_CN",
+      "row": 3,
+      "title": "奇客Solidot | 全球暖化增加闪电的频率",
+      "categories": [
+        "privacy",
+        "climate"
+      ],
+      "chars": 801,
+      "links": [
+        "https://www.12377.cn",
+        "https://www.theguardian.com/news/2026/dec/03/lightning-strikes-cloud-to-ground-rise-global-heating-study"
+      ]
+    },
+    {
+      "bundle": "SSPAI_CN",
+      "row": 2,
+      "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本 - 少数派",
+      "categories": [
+        "AI"
+      ],
+      "chars": 7883,
+      "links": [
+        "https://www.hp.com/下期预告：东芝",
+        "https://www.hp.com/仅一年之后，惠普又推出了",
+        "https://www.hp.com/惠普将全新的",
+        "https://www.hp.com/所以当今你依旧能够在惠普的官网看到历史"
+      ]
+    },
+    {
+      "bundle": "SSPAI_CN",
+      "row": 3,
+      "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器 - 少数派",
+      "categories": [
+        "av"
+      ],
+      "chars": 3294,
+      "links": []
+    }
+  ]
+}

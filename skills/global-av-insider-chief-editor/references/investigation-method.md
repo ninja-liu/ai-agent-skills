@@ -60,6 +60,14 @@ status:          NEW | RE-OBSERVATION | UPDATED | AMBIGUOUS
 
 **独立性判据**：两个来源只有在机构、采编与原始材料上彼此独立时才算两份印证。转载、通稿转发、同一通讯社供稿视为同一来源。
 
+**禁止用注册域（registrable domain）或公共后缀判定来源集团。** 按 `independence_group` 分组时以**发布实体**（机构全称、采编主体、一手文档的发布方）为准；主机或子域只作辅助线索。真实反例（36 个真实归档 bundle 实测）：
+
+- `gov.cn` 下 13 条记录来自 7 个不同机构（财政、统计、能源、金融监管、外汇、市场监管、地方门户），`go.jp` / `or.jp` / `gov.tw` 同理 ⇒ **不是**一个出版实体；
+- 反向：`news.cgtn.com` / `newsus.cgtn.com` / `newsaf.cgtn.com` 是同一媒体集团的三个子域 ⇒ **不是**三个独立来源；
+- 同一 host 的多条记录、同一 feed 的多次抓取、同一 URL 的跨轮快照，都只算**一次**来源印证。
+
+**链接存在 ≠ 来源独立 ≠ 已核验**：正文出现外部 URL 时记为 `CLAIMED_PRIMARY`，写入 `evidence_pack.sources` 的 `claimed_primary` 字段；只有确实取得并核对该文档后才可升级为 `primary_source`。未访问的一手链接不得计入独立来源数，也不得用于提高证据等级。
+
 ## 4. RIE 与调查类 Skill 的复用边界
 
 - 若目标环境存在 RIE（Research Intelligence Entity）或专门调查 Skill：在 Step 5 **可选**调用，传入事件簇与已有关联键，接收其证据包。
