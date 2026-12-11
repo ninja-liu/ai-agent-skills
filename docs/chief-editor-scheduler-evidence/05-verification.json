@@ -1,0 +1,29 @@
+{
+  "sampledUtc": "2026-12-11T02:55:55.634620+00:00",
+  "doc": {
+    "path": "docs/chief-editor-scheduler.md",
+    "bytes": 2237,
+    "hasDisable": true,
+    "honestBoundary": true
+  },
+  "skillValidator": {
+    "rc": 0,
+    "tail": "renced resource paths exist\n  PASS 8 references checked\n  PASS README.md registers the skill\nresult: 9 passed, 0 skipped, 0 failed"
+  },
+  "packagerSuite": {
+    "rc": 0,
+    "tail": "ine test ===\nSELF-TEST PASS: valid accepted; bad version / secret / missing ref / assets/ all rejected\nresult: 43 passed, 0 failed"
+  },
+  "runtimeTest": {
+    "rc": 0,
+    "tail": "\"gaps\": true,\n  \"autoPublishFalse\": true,\n  \"noNewCollection\": true,\n  \"schedulerInitiallyDisabled\": true\n },\n \"allPassed\": true\n}"
+  },
+  "cycleTest": {
+    "rc": 0,
+    "tail": "e,\n  \"noNetwork\": true,\n  \"autoPublishFalse\": true,\n  \"noNewCollection\": true,\n  \"schedulerEnabled\": true\n },\n \"allPassed\": true\n}"
+  },
+  "acpVerify": {
+    "rc": 1,
+    "tail": "WIP (6 files)\n    ✓ CURRENT-STATE 清晰记录了 4 个测试套件: Scenario 1–12 有序全量:12/0/0/0, 离线全量 `mvn -o test`:278/0/0/33, 隔离 E2E（clean MySQL 独立执行）:10/0/0/0, Redis E2E:11/0/0/0\n\n⚠️   WARN:   3\n    ! HEAD 与 CURRENT-STATE 记录不匹配: recorded=0b4b13127414 actual=e3beff7c5254 (开发中自然前进，建议重要交接时更新 CURRENT-STATE)\n    ! 工作区有 4 tracked 修改 + 2 untracked\n    ! OWNER-DECISIONS.md 中未找到 G1–G6 既有授权记录\n\n❌  FAIL:   0\n\n结论: 全部 OK 但有 WARN — 可以接手，建议先处理 WARN"
+  }
+}

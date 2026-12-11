@@ -1,0 +1,66 @@
+{
+  "sampledUtc": "2026-12-11T02:56:01.243292+00:00",
+  "cycle1": {
+    "rc": 0,
+    "out": "{\"run_id\": \"SCHED-20261211T025601Z-morning\", \"status\": \"OK\", \"signals_seen\": 100, \"new_urls\": 0, \"updated\": 0, \"re_observations\": 100, \"brief\": \"C:\\\\Users\\\\iamli\\\\.codebuddy\\\\chief-editor-runtime\\\\brief-20261211T025601Z-morning.json\"}"
+  },
+  "cycle2": {
+    "rc": 0,
+    "out": "{\"run_id\": \"SCHED-20261211T025601Z-evening\", \"status\": \"OK\", \"signals_seen\": 100, \"new_urls\": 0, \"updated\": 0, \"re_observations\": 100, \"brief\": \"C:\\\\Users\\\\iamli\\\\.codebuddy\\\\chief-editor-runtime\\\\brief-20261211T025601Z-evening.json\"}"
+  },
+  "state": {
+    "runHistoryBefore": 3,
+    "runHistoryAfter": 5,
+    "cursorUrls": 101,
+    "digestSet": 98,
+    "scheduler": {
+      "enabled": true,
+      "frequency": "twice daily",
+      "mode": "manual|scheduled",
+      "enabled_at_utc": "2026-12-11T02:50:05.087442+00:00"
+    },
+    "boundaries": {
+      "auto_publish": false,
+      "publish_level": "DRAFT_ONLY",
+      "no_new_collection": true,
+      "no_paid_api": true,
+      "no_access_control_bypass": true,
+      "bounded_retries": 2
+    }
+  },
+  "briefs": [
+    "brief-20261211T025443Z-evening.json",
+    "brief-20261211T025443Z-morning.json",
+    "brief-20261211T025601Z-evening.json",
+    "brief-20261211T025601Z-morning.json"
+  ],
+  "lastBrief": {
+    "signals_seen": 100,
+    "new_urls": 0,
+    "updated": 0,
+    "re_observations": 100,
+    "network_access": false,
+    "data_class": "REAL_ARCHIVED_LOCAL_SCAN",
+    "boundaries": {
+      "auto_publish": false,
+      "publish_level": "DRAFT_ONLY",
+      "no_new_collection": true,
+      "no_paid_api": true,
+      "no_access_control_bypass": true,
+      "bounded_retries": 2
+    }
+  },
+  "checks": {
+    "cycle1Ok": true,
+    "cycle2Ok": true,
+    "historyAppendOnly": true,
+    "cursorPopulated": true,
+    "digestsRecorded": true,
+    "briefCreated": true,
+    "noNetwork": true,
+    "autoPublishFalse": true,
+    "noNewCollection": true,
+    "schedulerEnabled": true
+  },
+  "allPassed": true
+}

@@ -1,0 +1,185 @@
+{
+  "sampledUtc": "2026-12-11T02:46:23.892589+00:00",
+  "workflows": [
+    "ci.yml",
+    "db-gated-tests.yml",
+    "private-preview-cd.yml",
+    "private-preview-ci.yml"
+  ],
+  "workflowSchedule": {
+    "ci.yml": {
+      "cron": [],
+      "hasSchedule": false,
+      "jobs": [
+        "defaults",
+        "steps",
+        "defaults",
+        "steps",
+        "steps",
+        "services",
+        "steps"
+      ]
+    },
+    "private-preview-cd.yml": {
+      "cron": [],
+      "hasSchedule": false,
+      "jobs": [
+        "push",
+        "workflow_dispatch",
+        "apply_v47_precheck",
+        "apply_v47",
+        "apply_phase_c",
+        "runtime_probe",
+        "images",
+        "deploy"
+      ]
+    }
+  },
+  "progressLikeFiles": [
+    "backend/src/main/java/com/globalavinsider/module/content/ContentCursorCodec.java",
+    "backend/src/main/java/com/globalavinsider/module/content/ContentEventCursorCodec.java",
+    "backend/src/main/java/com/globalavinsider/module/discovery/ai/DiscoveryScanScheduler.java",
+    "backend/src/main/java/com/globalavinsider/module/discovery/feed/InvalidFeedCursorException.java",
+    "backend/src/main/java/com/globalavinsider/module/source/RssAutoQueueScheduler.java",
+    "backend/src/test/java/com/globalavinsider/module/content/ContentEventCursorCodecTest.java",
+    "backend/src/test/java/com/globalavinsider/module/source/RssAutoQueueSchedulerTest.java",
+    "backend/src/test/java/com/globalavinsider/module/understanding/localagent/LocalAgentBatchCursorContractTest.java",
+    "backend/src/test/locktest/fixtures/f4_schedule.sql",
+    "backend/target/classes/com/globalavinsider/module/content/ContentCursorCodec$Cursor.class",
+    "backend/target/classes/com/globalavinsider/module/content/ContentCursorCodec.class",
+    "backend/target/classes/com/globalavinsider/module/content/ContentEventCursorCodec.class",
+    "backend/target/classes/com/globalavinsider/module/content/ContentEventCursorException.class",
+    "backend/target/classes/com/globalavinsider/module/content/ContentExtractionQueryService$Cursor.class",
+    "backend/target/classes/com/globalavinsider/module/content/ContentExtractionQueryService$CursorPage.class",
+    "backend/target/classes/com/globalavinsider/module/content/ContentFeedCursorException.class",
+    "backend/target/classes/com/globalavinsider/module/content/ContentItemService$CursorPage.class",
+    "backend/target/classes/com/globalavinsider/module/discovery/ai/DiscoveryScanScheduler.class",
+    "backend/target/classes/com/globalavinsider/module/discovery/feed/ContentFeedPort$CursorPage.class",
+    "backend/target/classes/com/globalavinsider/module/discovery/feed/ExtractionFeedPort$CursorPage.class",
+    "backend/target/classes/com/globalavinsider/module/discovery/feed/InvalidFeedCursorException.class",
+    "backend/target/classes/com/globalavinsider/module/publishing/PublicationJobController$ScheduleRequest.class",
+    "backend/target/classes/com/globalavinsider/module/publishing/PublicationJobService$ScheduleCommand.class",
+    "backend/target/classes/com/globalavinsider/module/source/RssAutoQueueScheduler.class",
+    "backend/target/surefire-reports/TEST-com.globalavinsider.module.content.ContentEventCursorCodecTest.xml",
+    "backend/target/surefire-reports/TEST-com.globalavinsider.module.source.RssAutoQueueSchedulerTest.xml",
+    "backend/target/surefire-reports/TEST-com.globalavinsider.module.understanding.localagent.LocalAgentBatchCursorContractTest.xml",
+    "backend/target/surefire-reports/com.globalavinsider.module.content.ContentEventCursorCodecTest.txt",
+    "backend/target/surefire-reports/com.globalavinsider.module.source.RssAutoQueueSchedulerTest.txt",
+    "backend/target/surefire-reports/com.globalavinsider.module.understanding.localagent.LocalAgentBatchCursorContractTest.txt",
+    "backend/target/test-classes/com/globalavinsider/module/content/ContentEventCursorCodecTest.class",
+    "backend/target/test-classes/com/globalavinsider/module/source/RssAutoQueueSchedulerTest.class",
+    "backend/target/test-classes/com/globalavinsider/module/understanding/localagent/LocalAgentBatchCursorContractTest.class",
+    "docs/acceptance/evidence/2026-11-20-a2-r1/surefire-reports/TEST-com.globalavinsider.module.source.RssAutoQueueSchedulerTest.xml",
+    "docs/acceptance/evidence/2026-11-20-a2-r1/surefire-reports/com.globalavinsider.module.source.RssAutoQueueSchedulerTest.txt",
+    "docs/acceptance/evidence/2026-11-20-p0fix03/state.json",
+    "docs/acceptance/evidence/2026-11-20-p0fix03/steps/00-upstream-state.json",
+    "docs/acceptance/evidence/2026-11-20-p0fix03/steps/10-publication-schedule-a.json",
+    "docs/acceptance/evidence/2026-11-20-p0fix03/steps/10-schedule.log.txt",
+    "docs/acceptance/evidence/2026-11-20-p0fix03/steps/13-negative-duplicate-schedule.json"
+  ],
+  "rules": {
+    "hasCursor": true,
+    "hasProgressFile": true,
+    "hasFailureRecovery": true,
+    "hasBoundedRetries": true,
+    "hasTwiceDaily": true,
+    "lines": 83
+  },
+  "schedulerDocs": [
+    {
+      "file": "docs/ADJUDICATION-BACKFILL-20261130.md",
+      "hits": 2
+    },
+    {
+      "file": "docs/AI-ARCHITECTURE-UPDATE-20261128.md",
+      "hits": 8
+    },
+    {
+      "file": "docs/BASELINE-UNIFICATION-REPORT-20261130.md",
+      "hits": 1
+    },
+    {
+      "file": "docs/BOOTSTRAP-STATUS.md",
+      "hits": 1
+    },
+    {
+      "file": "docs/LOCAL-AGENT-NEWS-PROCESSING-PROTOCOL.md",
+      "hits": 1
+    },
+    {
+      "file": "docs/NEW-SUPERVISOR-TAKEOVER-BASELINE-20261204.md",
+      "hits": 1
+    },
+    {
+      "file": "docs/NEWS-PRIORITY-AND-INCREMENTAL-PROCESSING.md",
+      "hits": 1
+    },
+    {
+      "file": "docs/OWNER-RULING-20261130-REGISTER.md",
+      "hits": 8
+    },
+    {
+      "file": "docs/P0-COLLECTOR-SERVER-PERFORMANCE-DECOUPLING.md",
+      "hits": 7
+    },
+    {
+      "file": "docs/PHASE-A-OPERATOR-GUIDE.md",
+      "hits": 1
+    },
+    {
+      "file": "docs/PHASE3-CONSOLIDATION-REPORT.md",
+      "hits": 1
+    },
+    {
+      "file": "docs/PHASE3-FIRST-BATCH-20261204.md",
+      "hits": 2
+    },
+    {
+      "file": "docs/PROJECT-CONVERGED-STATE-20261204.md",
+      "hits": 1
+    },
+    {
+      "file": "docs/PROJECT-TASK-REGISTER.md",
+      "hits": 4
+    },
+    {
+      "file": "docs/RADAR-STRATEGY-SYNC-20261130.md",
+      "hits": 2
+    },
+    {
+      "file": "docs/SINGLE-SOURCE-RUNTIME-ALLOWLIST-DESIGN-20261130.md",
+      "hits": 7
+    },
+    {
+      "file": "docs/SUPERVISOR-RECOMMENDATIONS-20261130.md",
+      "hits": 4
+    },
+    {
+      "file": "docs/SUPERVISOR-TASK-MANAGEMENT-20261129.md",
+      "hits": 1
+    },
+    {
+      "file": "docs/TASK-ASSIGNMENT-AND-GATES-20261130.md",
+      "hits": 110
+    },
+    {
+      "file": "docs/TASK-BACKLOG-DEDUPLICATED-20261129.md",
+      "hits": 4
+    }
+  ],
+  "repos": {
+    "central": {
+      "head": "a42784c7fb71",
+      "status": []
+    },
+    "gavi": {
+      "head": "e3beff7c5254",
+      "status": [
+        "?? docs/acceptance/evidence/2026-12-06-browser-simulation/LOCAL-SIMULATION-20261206.md",
+        "?? docs/acceptance/evidence/2026-12-06-browser-simulation/content-list.png",
+        "?? docs/acceptance/evidence/2026-12-06-browser-simulation/render-evidence.json",
+        "?? frontend/e2e/content-list-simulation.spec.ts"
+      ]
+    }
+  }
+}

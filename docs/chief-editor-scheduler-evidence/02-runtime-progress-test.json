@@ -1,0 +1,53 @@
+{
+  "sampledUtc": "2026-12-11T02:55:58.066456+00:00",
+  "init": {
+    "rc": 0,
+    "out": "initialised: D:\\workspace\\company items\\media-operator\\.dispatch\\tmp\\gavi-ro-check\\fake_home\\.codebuddy\\chief-editor-runtime\\progress.json"
+  },
+  "initSecondTime": {
+    "rc": 0,
+    "out": "progress already exists (idempotent): D:\\workspace\\company items\\media-operator\\.dispatch\\tmp\\gavi-ro-check\\fake_home\\.codebuddy\\chief-editor-runtime\\progress.json"
+  },
+  "readInitial": {
+    "rc": 0,
+    "out": "{\n  \"path\": \"D:\\\\workspace\\\\company items\\\\media-operator\\\\.dispatch\\\\tmp\\\\gavi-ro-check\\\\fake_home\\\\.codebuddy\\\\chief-editor-runtime\\\\progress.json\",\n  \"last_run_at\": null,\n  \"cursor_urls\": 0,\n  \"processed_events\": 0,\n  \"watchlist\": 0,\n  \"run_history\": 0,\n  \"scheduler\": {\n    \"enabled\": false,\n    \"frequency\": null,\n    \"mode\": null\n  },\n  \"boundaries\": {\n    \"auto_publish\": false,\n    \"publish_level\": \"DRAFT_ONLY\",\n    \"no_new_collection\": true,\n    \"no_paid_api\": true,\n    \"no_access_control_bypass\": true,\n    \"bounded_retries\": 2\n  }\n}"
+  },
+  "begin": {
+    "rc": 0,
+    "out": "{\"run_id\": \"TEST-RUN-1\", \"status\": \"RUNNING\", \"progress\": \"D:\\\\workspace\\\\company items\\\\media-operator\\\\.dispatch\\\\tmp\\\\gavi-ro-check\\\\fake_home\\\\.codebuddy\\\\chief-editor-runtime\\\\progress.json\"}"
+  },
+  "duplicateRun": {
+    "rc": 1,
+    "out": "duplicate run_id; refusing to create a second history entry"
+  },
+  "end": {
+    "rc": 0,
+    "out": "{\"run_id\": \"TEST-RUN-1\", \"status\": \"OK\", \"cursor_after\": 1}"
+  },
+  "begin2": {
+    "rc": 0,
+    "out": "{\"run_id\": \"TEST-RUN-2\", \"status\": \"RUNNING\", \"progress\": \"D:\\\\workspace\\\\company items\\\\media-operator\\\\.dispatch\\\\tmp\\\\gavi-ro-check\\\\fake_home\\\\.codebuddy\\\\chief-editor-runtime\\\\progress.json\"}"
+  },
+  "end2": {
+    "rc": 0,
+    "out": "{\"run_id\": \"TEST-RUN-2\", \"status\": \"PARTIAL\", \"cursor_after\": 1}"
+  },
+  "readFinal": {
+    "rc": 0,
+    "out": "{\n  \"path\": \"D:\\\\workspace\\\\company items\\\\media-operator\\\\.dispatch\\\\tmp\\\\gavi-ro-check\\\\fake_home\\\\.codebuddy\\\\chief-editor-runtime\\\\progress.json\",\n  \"last_run_at\": \"2026-12-11T02:56:00.824029+00:00\",\n  \"cursor_urls\": 1,\n  \"processed_events\": 0,\n  \"watchlist\": 1,\n  \"run_history\": 2,\n  \"scheduler\": {\n    \"enabled\": false,\n    \"frequency\": null,\n    \"mode\": null\n  },\n  \"boundaries\": {\n    \"auto_publish\": false,\n    \"publish_level\": \"DRAFT_ONLY\",\n    \"no_new_collection\": true,\n    \"no_paid_api\": true,\n    \"no_access_control_bypass\": true,\n    \"bounded_retries\": 2\n  }\n}"
+  },
+  "assertions": {
+    "schema": true,
+    "twoRunHistory": true,
+    "appendOnly": true,
+    "cursorHasUrl": true,
+    "digestRecorded": true,
+    "boundedRetries": true,
+    "watchlist": true,
+    "gaps": true,
+    "autoPublishFalse": true,
+    "noNewCollection": true,
+    "schedulerInitiallyDisabled": true
+  },
+  "allPassed": true
+}

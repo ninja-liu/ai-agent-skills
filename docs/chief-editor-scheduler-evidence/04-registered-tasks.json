@@ -1,0 +1,48 @@
+{
+  "sampledUtc": "2026-12-11T02:55:10.541099+00:00",
+  "localTimezone": "China Standard Time (UTC+8)",
+  "mechanism": "Windows Task Scheduler (schtasks), user-level, no admin, reversible",
+  "create": [
+    {
+      "name": "GAVI-ChiefEditor-Morning",
+      "at": "08:00",
+      "slot": "morning",
+      "rc": 0,
+      "out": "SUCCESS: The scheduled task \"GAVI-ChiefEditor-Morning\" has successfully been created.",
+      "cmd": "schtasks /Create /TN GAVI-ChiefEditor-Morning /TR \"C:\\Program Files\\Python312\\python.exe\" \"D:\\workspace\\opensource\\ai-agent-skills\\scripts\\chief_editor_runtime.py\" --scheduled-cycle --slot morning /SC DAILY /ST 08:00 /F"
+    },
+    {
+      "name": "GAVI-ChiefEditor-Evening",
+      "at": "20:00",
+      "slot": "evening",
+      "rc": 0,
+      "out": "SUCCESS: The scheduled task \"GAVI-ChiefEditor-Evening\" has successfully been created.",
+      "cmd": "schtasks /Create /TN GAVI-ChiefEditor-Evening /TR \"C:\\Program Files\\Python312\\python.exe\" \"D:\\workspace\\opensource\\ai-agent-skills\\scripts\\chief_editor_runtime.py\" --scheduled-cycle --slot evening /SC DAILY /ST 20:00 /F"
+    }
+  ],
+  "verify": [
+    {
+      "name": "GAVI-ChiefEditor-Morning",
+      "rc": 0,
+      "taskName": "\\GAVI-ChiefEditor-Morning",
+      "status": "Ready",
+      "nextRun": "2026/12/12 8:00:00",
+      "schedule": "Daily",
+      "startTime": "8:00:00",
+      "taskToRun": "\"C:\\Program Files\\Python312\\python.exe\" \"D:\\workspace\\opensource\\ai-agent-skills\\scripts\\chief_editor_runtime.py\" --scheduled-cycle --slot morning",
+      "hasCorrectScript": true
+    },
+    {
+      "name": "GAVI-ChiefEditor-Evening",
+      "rc": 0,
+      "taskName": "\\GAVI-ChiefEditor-Evening",
+      "status": "Ready",
+      "nextRun": "2026/12/11 20:00:00",
+      "schedule": "Daily",
+      "startTime": "20:00:00",
+      "taskToRun": "\"C:\\Program Files\\Python312\\python.exe\" \"D:\\workspace\\opensource\\ai-agent-skills\\scripts\\chief_editor_runtime.py\" --scheduled-cycle --slot evening",
+      "hasCorrectScript": true
+    }
+  ],
+  "allPassed": true
+}
